@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T15:57:20.391682+00:00",
+  "last_updated": "2026-11-28T14:53:44.823614+00:00",
   "country": "us",
   "items": [
     {
@@ -3705,20 +3705,20 @@
       "genres": [
         "Comedy"
       ],
-      "overview": "​From Bill Lawrence (Shrinking, HBO Max's Clone High) and Matt Tarses (Scrubs, The Goldbergs), this comedy series centers on successful author Greg Russo (Steve Carell) as he arrives at Ludlow Coll...",
+      "overview": "​​From Bill Lawrence (Shrinking, HBO Max's Clone High) and Matt Tarses (Scrubs, The Goldbergs), this comedy series centers on successful author Greg Russo (Steve Carrell) as he arrives at Ludlow Co...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0HHK0IZHHNXN9OKTM071KVICX0",
-          "quality": "hd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/rooster/umc.cmc.6r73tybdwwc0dpd1jvffj70q6",
+          "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0HHK0IZHHNXN9OKTM071KVICX0",
           "quality": "hd"
         },
         "hbo": {
@@ -3729,7 +3729,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-21T14:00:00.340763+00:00",
+      "last_checked": "2026-11-28T14:53:23.802051+00:00",
       "season_count": 1,
       "episode_count": 10,
       "watched_seasons": 1
@@ -3750,7 +3750,7 @@
         "Comedy",
         "Thriller"
       ],
-      "overview": "This comedy about three best pals on a mystery-cracking mission is a \"bonkers brilliant return from the creator of Derry Girls,\" raves The Independent.",
+      "overview": "Three lifelong galpals attempt to crack a mystery and hide an old secret in this Irish crime caper set to a soundtrack packed with '90s and '00s bangers.",
       "streaming": {
         "netflix": {
           "service": "netflix",
@@ -3759,7 +3759,7 @@
           "link": "https://www.netflix.com/title/81758849"
         }
       },
-      "last_checked": "2026-11-21T14:00:08.393589+00:00",
+      "last_checked": "2026-11-28T14:53:25.705677+00:00",
       "season_count": 1,
       "episode_count": 8,
       "watched_seasons": 1
@@ -3790,7 +3790,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-21T14:00:12.391982+00:00",
+      "last_checked": "2026-11-28T14:53:27.490878+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -3811,18 +3811,18 @@
       ],
       "overview": "Executive produced by Tom Hanks and Gary Goetzman, this epic miniseries event profiles one of America’s Founding Fathers as he guides his country through the uncertainty of its first tumultuous years.",
       "streaming": {
+        "hbo": {
+          "service": "hbo",
+          "serviceName": "HBO Max",
+          "type": "subscription",
+          "link": "https://play.hbomax.com/mini-series/6437fc79-b0cf-4a1f-8fc0-f214c8c060d7"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "buy",
           "link": "https://www.amazon.com/gp/video/detail/0MF1HVP4J9JM25RQGP3AWDH6ZN",
           "quality": "hd"
-        },
-        "hbo": {
-          "service": "hbo",
-          "serviceName": "HBO Max",
-          "type": "subscription",
-          "link": "https://play.hbomax.com/show/6437fc79-b0cf-4a1f-8fc0-f214c8c060d7"
         },
         "apple": {
           "service": "apple",
@@ -3832,7 +3832,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-21T14:00:16.252467+00:00",
+      "last_checked": "2026-11-28T14:53:29.307347+00:00",
       "season_count": 1,
       "episode_count": 7
     },
@@ -3852,7 +3852,7 @@
         "Adventure",
         "Family"
       ],
-      "overview": "Percy Jackson takes on the Titan’s curse to save Annabeth and Olympus.",
+      "overview": "When Annabeth is captured by the forces of Kronos, Percy must embark on a perilous journey to rescue her. He must free a goddess in chains, confront the Titan’s curse, and avoid triggering the fall...",
       "streaming": {
         "netflix": {
           "service": "netflix",
@@ -3868,7 +3868,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-21T14:00:19.822353+00:00",
+      "last_checked": "2026-11-28T14:53:31.273094+00:00",
       "season_count": 3,
       "episode_count": 24
     },
@@ -3890,6 +3890,13 @@
       ],
       "overview": "The toys are back in Disney and Pixar's \"Toy Story 5,\" and this time it's Toy meets Tech. Woody, Buzz, Jessie and the rest of the gang's jobs are challenged when they come face-to-face with Lilypad...",
       "streaming": {
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-4a68b063-099b-452f-b428-b9b42be79b35",
+          "quality": "uhd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -3897,13 +3904,6 @@
           "link": "https://www.amazon.com/gp/video/detail/0KNYAG3INPNLW07GECG641G2I2?ref_=atv_dp",
           "quality": "uhd",
           "price": "5.99 USD"
-        },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-4a68b063-099b-452f-b428-b9b42be79b35",
-          "quality": "uhd"
         },
         "apple": {
           "service": "apple",
@@ -3914,7 +3914,7 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-11-21T14:00:20.416051+00:00",
+      "last_checked": "2026-11-28T14:53:32.362360+00:00",
       "runtime": 102,
       "release_date": "2026-06-19"
     },
@@ -3944,7 +3944,7 @@
           "price": "14.99 USD"
         }
       },
-      "last_checked": "2026-11-21T14:00:21.026017+00:00",
+      "last_checked": "2026-11-28T14:53:33.067898+00:00",
       "release_date": "2026-10-23",
       "runtime": 116
     },
@@ -3966,7 +3966,7 @@
       ],
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch ...",
       "streaming": {},
-      "last_checked": "2026-11-21T14:00:21.695157+00:00",
+      "last_checked": "2026-11-28T14:53:34.027225+00:00",
       "release_date": "2026-11-25",
       "runtime": 103
     },
@@ -3988,7 +3988,7 @@
       ],
       "overview": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco, a ruthless...",
       "streaming": {},
-      "last_checked": "2026-11-21T14:00:22.405440+00:00",
+      "last_checked": "2026-11-28T14:53:34.983219+00:00",
       "release_date": "2027-03-05"
     },
     {
@@ -4000,14 +4000,14 @@
         "family"
       ],
       "priority": {},
-      "poster": "https://image.tmdb.org/t/p/w300/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+      "poster": "https://cdn.movieofthenight.com/show/24600556/poster/vertical/en/240.jpg?Expires=1821596921&Signature=hybpzvnp4-muvmscm8A4cXMedUDTltM7wfcbDrVif31qRqb~lJkRY6Qkng2GrtWyYTArvq563gtagmiMhJGJne3eiryYTGHTVIrjnhR0dMeD6n7ryQhQZpTbjnMbaQbVuEbKgSvzGH3p2LOBOeay6h7HJX8swlnXjrUT4vZTycxYA2T3bzCsBeBT7pdK7NU-CU3FUdmTsyLjI9VQHeA9DoHsmyUlireLk2-rZUYKEFI8IHUU9jDsm5I3vL0kbyTQc1hpYeZLzEl2ACRMAKnruuSYVeHSUZ-336pirq8ZWMFpi4YFLDzDT-M4ruy0owNu796YFVb64J4NixWSuVUvEA__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
         "Animation",
         "Comedy"
       ],
-      "overview": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together t...",
+      "overview": "Illumination expands its joyful Minions universe with a riotous chapter featuring all-new characters in the biggest global animated franchise in history. This is the rambunctious, ridiculous and to...",
       "streaming": {
         "peacock": {
           "service": "peacock",
@@ -4033,9 +4033,9 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-11-21T14:00:23.233598+00:00",
-      "release_date": "2026-07-01",
-      "runtime": 90
+      "last_checked": "2026-11-28T14:53:36.008543+00:00",
+      "runtime": 90,
+      "release_date": "2026-07-01"
     },
     {
       "title": "Maximum Pleasure Guaranteed",
@@ -4062,7 +4062,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-21T14:00:29.714936+00:00",
+      "last_checked": "2026-11-28T14:53:37.644643+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -4091,7 +4091,7 @@
           "link": "https://www.netflix.com/title/81750702"
         }
       },
-      "last_checked": "2026-11-21T14:00:42.817453+00:00",
+      "last_checked": "2026-11-28T14:53:39.874885+00:00",
       "season_count": 2,
       "episode_count": 16,
       "watched_seasons": 2
@@ -4121,7 +4121,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-21T14:00:50.234999+00:00",
+      "last_checked": "2026-11-28T14:53:41.887666+00:00",
       "season_count": 5,
       "episode_count": 40
     },
@@ -4170,7 +4170,7 @@
       ],
       "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic int...",
       "streaming": {},
-      "last_checked": "2026-11-21T14:00:50.894039+00:00",
+      "last_checked": "2026-11-28T14:53:42.842700+00:00",
       "release_date": "2026-10-07",
       "runtime": 105
     },
@@ -4220,7 +4220,7 @@
       ],
       "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring...",
       "streaming": {},
-      "last_checked": "2026-11-21T14:00:51.552403+00:00",
+      "last_checked": "2026-11-28T14:53:43.793897+00:00",
       "release_date": "2027-02-12"
     },
     {
@@ -4232,13 +4232,13 @@
         "dad"
       ],
       "priority": {},
-      "poster": "https://image.tmdb.org/t/p/w300/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
+      "poster": "https://cdn.movieofthenight.com/show/25667191/poster/vertical/en/240.jpg?Expires=1816340136&Signature=SS6R-rUaqr310aclQz7MpvHiMFWOx7oFPiPbecazUJ-96NgyJnb7xTCx15o8pBlP~t7Fy7gb8MJHjTMT~~qsqJbria-d1h57dZWEuNpLUWU0cD8CRe5R4ah8YuVvAiPusDh8J3oIanZ0iUV-toaATfbJqHy3UFnik-tD9nA2hJ3ijPj8DofPRCX24L1grhDYih9CKVMwEzSzag~3xRYKm1FAM19GZJHd~t1jWgUpoSOXmF~FMjJjaUPRKlb7sIWkr~Z-nSfIzi5QtDus4fKr~eZEKCDlI~OwNnQEjezeP6gIuASmw17BSxAx4NU8GGf5jcWqxWFyJXJRUTntMfFcgQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "R",
       "genres": [
         "Drama",
         "History"
       ],
-      "overview": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The s...",
+      "overview": "Judy Heumann and a motley crew of activists organize a sit-in protest that helps pave the way for the Americans with Disabilities Act.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -4248,9 +4248,9 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-21T14:00:54.196216+00:00",
-      "release_date": "2026-10-24",
-      "runtime": 127
+      "last_checked": "2026-11-28T14:53:44.823578+00:00",
+      "runtime": 130,
+      "release_date": "2026-10-24"
     }
   ]
 }

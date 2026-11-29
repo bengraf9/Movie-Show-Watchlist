@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T14:53:44.823614+00:00",
+  "last_updated": "2026-11-29T14:53:03.357567+00:00",
   "country": "us",
   "items": [
     {
@@ -885,7 +885,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:53:46.921083+00:00",
+      "last_checked": "2026-11-29T14:52:42.285455+00:00",
       "season_count": 3,
       "episode_count": 39,
       "watched_seasons": 2
@@ -1012,7 +1012,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:53:49.082737+00:00",
+      "last_checked": "2026-11-29T14:52:44.279240+00:00",
       "season_count": 3,
       "episode_count": 33,
       "watched_seasons": 3
@@ -1538,7 +1538,7 @@
           "serviceName": "Prime Video",
           "type": "buy",
           "link": "https://www.amazon.com/gp/video/detail/0IV5WZ6TUSCYEZLQCQFKSN3Z8B",
-          "quality": "sd"
+          "quality": "hd"
         },
         "apple": {
           "service": "apple",
@@ -1548,7 +1548,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-22T13:53:50.812088+00:00",
+      "last_checked": "2026-11-29T14:52:46.058402+00:00",
       "season_count": 11,
       "episode_count": 250
     },
@@ -1571,7 +1571,7 @@
       ],
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up ...",
       "streaming": {},
-      "last_checked": "2026-11-22T13:53:52.643562+00:00",
+      "last_checked": "2026-11-29T14:52:47.815485+00:00",
       "season_count": 1,
       "episode_count": 1
     },
@@ -1600,7 +1600,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:53:54.334214+00:00",
+      "last_checked": "2026-11-29T14:52:49.442150+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -1632,7 +1632,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-22T13:53:55.236939+00:00",
+      "last_checked": "2026-11-29T14:52:50.346496+00:00",
       "runtime": 96,
       "release_date": "1990-04-07"
     },
@@ -1680,7 +1680,7 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-11-22T13:53:55.932075+00:00",
+      "last_checked": "2026-11-29T14:52:51.042501+00:00",
       "runtime": 96,
       "release_date": "2009-05-29"
     },
@@ -1712,6 +1712,13 @@
           "quality": "hd",
           "price": "5.99 USD"
         },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-367ee1b6-1a50-413a-96f6-655175166f38",
+          "quality": "uhd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -1719,17 +1726,10 @@
           "link": "https://www.amazon.com/gp/video/detail/0O7NE3VI07XP9B35NDN2HXZS7Q?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
-        },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-367ee1b6-1a50-413a-96f6-655175166f38",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:53:56.628896+00:00",
-      "runtime": 102,
+      "last_checked": "2026-11-29T14:52:51.765403+00:00",
+      "runtime": 98,
       "release_date": "2025-06-20"
     },
     {
@@ -1760,7 +1760,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-22T13:53:57.318999+00:00",
+      "last_checked": "2026-11-29T14:52:52.383600+00:00",
       "runtime": 96,
       "release_date": "1990-04-07"
     },
@@ -1793,7 +1793,7 @@
           "price": "14.99 USD"
         }
       },
-      "last_checked": "2026-11-22T13:53:57.945392+00:00",
+      "last_checked": "2026-11-29T14:52:53.004095+00:00",
       "runtime": 93,
       "release_date": "2007-11-16"
     },
@@ -1841,7 +1841,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:53:58.644898+00:00",
+      "last_checked": "2026-11-29T14:52:53.710897+00:00",
       "runtime": 98,
       "release_date": "1981-06-26"
     },
@@ -1889,7 +1889,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:53:59.377247+00:00",
+      "last_checked": "2026-11-29T14:52:54.399961+00:00",
       "runtime": 134,
       "release_date": "2018-05-25"
     },
@@ -1911,7 +1911,7 @@
         "Animation",
         "Comedy"
       ],
-      "overview": "Three friends set out on an adventure across China to reunite a yeti with its family.",
+      "overview": "Three teenagers must help a Yeti return to his family while avoiding a wealthy man and a zoologist who want him for their own needs.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -1930,7 +1930,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-22T13:54:00.037037+00:00",
+      "last_checked": "2026-11-29T14:52:55.054176+00:00",
       "runtime": 97,
       "release_date": "2019-09-27"
     },
@@ -1952,16 +1952,8 @@
         "Comedy",
         "Drama"
       ],
-      "overview": "A wrongfully convicted boy is sent to a harsh desert camp, where he joins others in digging endless holes, uncovering secrets and seeking redemption.",
+      "overview": "Prepare to be dazzled by the spectacular adaptation of Louis SacharÂ's acclaimed teen adventure Holes, featuring an all star cast including Sigourney Weaver, Jon Voight and Patricia Arquette. Wrong...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/holes/umc.cmc.3xfxm6sx6ax30et957pya3wa7?playableId=tvs.sbd.9001%3A353962173",
-          "quality": "hd",
-          "price": "3.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -1977,6 +1969,14 @@
           "link": "https://www.disneyplus.com/browse/entity-43fe9e3c-abbf-436b-b8af-9741bd8f732c",
           "quality": "hd"
         },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/holes/umc.cmc.3xfxm6sx6ax30et957pya3wa7?playableId=tvs.sbd.9001%3A353962173",
+          "quality": "hd",
+          "price": "3.99 USD"
+        },
         "paramount": {
           "service": "paramount",
           "serviceName": "Paramount+",
@@ -1984,7 +1984,7 @@
           "link": "https://therokuchannel.roku.com/details/e174f1efbb935aa191af7de462328790"
         }
       },
-      "last_checked": "2026-11-22T13:54:00.818991+00:00",
+      "last_checked": "2026-11-29T14:52:55.817269+00:00",
       "runtime": 118,
       "release_date": "2003-04-18"
     },
@@ -2006,7 +2006,7 @@
         "Animation",
         "Family"
       ],
-      "overview": "Cat is a solitary animal, but as his home is devastated by a great flood, he finds refuge on a boat populated by various species, and will have to team up with them despite their differences.",
+      "overview": "Following an intrepid cat on a heart-stopping journey through an animated world of wonder and peril, Gints Zilbalodis’s Oscar®-winner is a moving ode to friendship. With delightfully expressive ani...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -2025,7 +2025,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-22T13:54:01.515603+00:00",
+      "last_checked": "2026-11-29T14:52:56.508023+00:00",
       "runtime": 85,
       "release_date": "2024-12-06"
     },
@@ -2080,7 +2080,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-22T13:54:02.251591+00:00",
+      "last_checked": "2026-11-29T14:52:57.204753+00:00",
       "runtime": 136,
       "release_date": "2015-12-18"
     },
@@ -2128,7 +2128,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:54:02.949498+00:00",
+      "last_checked": "2026-11-29T14:52:57.894471+00:00",
       "runtime": 152,
       "release_date": "2017-12-15"
     },
@@ -2150,7 +2150,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "overview": "In STAR WARS: THE RISE OF SKYWALKER, the riveting conclusion of the landmark Skywalker saga, new legends will be born—and the final battle for freedom is yet to come. WARNING: SOME FLASHING-LIGHTS ...",
+      "overview": "In the riveting conclusion of the landmark Skywalker saga, new legends will be born-and the final battle for freedom is yet to come.",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -2176,7 +2176,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:54:03.643985+00:00",
+      "last_checked": "2026-11-29T14:52:58.620840+00:00",
       "runtime": 142,
       "release_date": "2019-12-20"
     },
@@ -2224,7 +2224,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-22T13:54:04.344896+00:00",
+      "last_checked": "2026-11-29T14:52:59.314538+00:00",
       "runtime": 95,
       "release_date": "2015-06-19"
     },
@@ -2263,7 +2263,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-22T13:54:04.993410+00:00",
+      "last_checked": "2026-11-29T14:52:59.927917+00:00",
       "runtime": 84,
       "release_date": "1993-02-12"
     },
@@ -2311,8 +2311,8 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:54:05.733079+00:00",
-      "runtime": 107,
+      "last_checked": "2026-11-29T14:53:00.620307+00:00",
+      "runtime": 102,
       "release_date": "2022-11-23"
     },
     {
@@ -2343,7 +2343,7 @@
           "price": "2.99 USD"
         }
       },
-      "last_checked": "2026-11-22T13:54:06.353591+00:00",
+      "last_checked": "2026-11-29T14:53:01.233384+00:00",
       "runtime": 90,
       "release_date": "1984-07-13"
     },
@@ -2376,7 +2376,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-22T13:54:07.049128+00:00",
+      "last_checked": "2026-11-29T14:53:01.963611+00:00",
       "runtime": 84,
       "release_date": "1999-07-14"
     },
@@ -2423,7 +2423,7 @@
           "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-11-22T13:54:07.750763+00:00",
+      "last_checked": "2026-11-29T14:53:02.658699+00:00",
       "runtime": 97,
       "release_date": "2021-11-24"
     },
@@ -2471,7 +2471,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-22T13:54:08.444499+00:00",
+      "last_checked": "2026-11-29T14:53:03.357329+00:00",
       "runtime": 140,
       "release_date": "2023-05-26"
     },

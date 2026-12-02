@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T18:00:42.224816+00:00",
+  "last_updated": "2026-12-02T00:53:01.458904+00:00",
   "country": "us",
   "items": [
     {
@@ -42,7 +42,7 @@
         "Drama",
         "Fantasy"
       ],
-      "overview": "Hank is stranded on a deserted island when a corpse washes ashore and the two go on an epic adventure to bring Hank back to the woman of his dreams.",
+      "overview": "A wholly original, enormously entertaining, and deeply heartfelt look at what it means to be human, SWISS ARMY MAN is the feature film debut of acclaimed music video directors Daniel Scheinert and ...",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -67,7 +67,7 @@
           "link": "https://www.netflix.com/title/80097389"
         }
       },
-      "last_checked": "2026-11-24T16:50:05.519570+00:00",
+      "last_checked": "2026-12-02T00:52:46.256995+00:00",
       "runtime": 97,
       "release_date": "2016-07-01"
     },
@@ -107,7 +107,7 @@
           "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-11-24T16:50:06.090133+00:00",
+      "last_checked": "2026-12-02T00:52:46.635131+00:00",
       "runtime": 94,
       "release_date": "1987-04-17"
     },
@@ -188,7 +188,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-24T16:50:06.736763+00:00",
+      "last_checked": "2026-12-02T00:52:47.027484+00:00",
       "runtime": 110,
       "release_date": "2025-06-13"
     },
@@ -218,6 +218,13 @@
           "quality": "hd",
           "price": "3.99 USD"
         },
+        "peacock": {
+          "service": "peacock",
+          "serviceName": "Peacock",
+          "type": "subscription",
+          "link": "https://www.peacocktv.com/watch/asset/movies/the-fabelmans/2a5217ac-bb12-3e04-8867-f88ae97c4660",
+          "quality": "uhd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -225,16 +232,9 @@
           "link": "https://www.amazon.com/gp/video/detail/0R5M89EX4U1ZPCJKFMDYU4SFEF?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
-        },
-        "peacock": {
-          "service": "peacock",
-          "serviceName": "Peacock",
-          "type": "subscription",
-          "link": "https://www.peacocktv.com/watch/asset/movies/the-fabelmans/2a5217ac-bb12-3e04-8867-f88ae97c4660",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-24T16:50:07.381710+00:00",
+      "last_checked": "2026-12-02T00:52:47.488590+00:00",
       "runtime": 150,
       "release_date": "2022-11-23"
     },
@@ -307,7 +307,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-24T16:50:07.943400+00:00",
+      "last_checked": "2026-12-02T00:52:47.875944+00:00",
       "runtime": 91,
       "release_date": "1991-02-08"
     },
@@ -339,7 +339,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-24T16:50:08.592092+00:00",
+      "last_checked": "2026-12-02T00:52:48.253767+00:00",
       "runtime": 124,
       "release_date": "1979-12-19"
     },
@@ -362,13 +362,6 @@
       ],
       "overview": "A look at the military commander's origins and his swift, ruthless climb to emperor, viewed through the prism of his addictive and often volatile relationship with his wife and one true love, Josep...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "subscription",
-          "link": "https://tv.apple.com/us/movie/napoleon-the-directors-cut/umc.cmc.gtk0q9t2mapcjs75d31vvrs2?playableId=tvs.sbd.4000%3AA0064201002",
-          "quality": "uhd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -376,9 +369,16 @@
           "link": "https://www.amazon.com/gp/video/detail/0GKJ06SJM9QAGM8UCSBTK6N4BH?ref_=atv_dp",
           "quality": "uhd",
           "price": "7.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "subscription",
+          "link": "https://tv.apple.com/us/movie/napoleon-the-directors-cut/umc.cmc.gtk0q9t2mapcjs75d31vvrs2?playableId=tvs.sbd.4000%3AA0064201002",
+          "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-24T16:50:09.228580+00:00",
+      "last_checked": "2026-12-02T00:52:48.723088+00:00",
       "runtime": 157,
       "release_date": "2023-11-22"
     },
@@ -398,16 +398,8 @@
       "genres": [
         "Drama"
       ],
-      "overview": "Divine G (Colman Domingo), imprisoned at Sing Sing for a crime he didn't commit, finds purpose by acting in a theatre group alongside other incarcerated men, including wary newcomer (Clarence Macli...",
+      "overview": "A stirring true story of resilience, Divine G (Colman Domingo) is imprisoned at Sing Sing for a crime he didn’t commit. Joined by a wary outsider, he finds purpose staging an original comedy with a...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/sing-sing/umc.cmc.atdj6ejkq02lhmynwhilukm0?playableId=tvs.sbd.9001%3A1758371307",
-          "quality": "hd",
-          "price": "5.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -415,9 +407,17 @@
           "link": "https://www.amazon.com/gp/video/detail/0H5E4XHCIMNB81SGDZ09LNQ6K6?ref_=atv_dp",
           "quality": "uhd",
           "price": "4.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/sing-sing/umc.cmc.atdj6ejkq02lhmynwhilukm0?playableId=tvs.sbd.9001%3A1758371307",
+          "quality": "hd",
+          "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-11-24T16:50:09.799219+00:00",
+      "last_checked": "2026-12-02T00:52:49.091470+00:00",
       "runtime": 106,
       "release_date": "2024-03-08"
     },
@@ -432,14 +432,22 @@
       "priority": {
         "dad-movie": 22
       },
-      "poster": "https://cdn.movieofthenight.com/show/17337939/poster/vertical/en/240.jpg?Expires=1811747422&Signature=M7D1VdZKugZ63AFQms952FEgDjTmF8DJeycHGfS950MVshF6htcqa2GckDcGx2duAW2xzp2lY8-39L9dA8WWdhhko3SZ2MKUyw8P9WUDpY59bWJ7Je85M61-MVr1uK7Iq4jhP3G4GJKt3wMjbL4QI6SyXPKtGMAtruGJV6EYh8qWUI12R3N0LtYIkjlm4aDZuZ7NseqBe7yb7TKnV6ezXVS~9kX67-3YFckl6T6dxPyhazQ2H3Bqm8sjWUn5sTSS7NHZLLuqeqQcT2-MwKKAtuvsBIuGc1HMJt8~pdLQgDBGTJzV17rrQq00Bt8~J~nBhD8JRRsz27zMYjP4KkbNCw__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/17337939/poster/vertical/en/240.jpg?Expires=1827305080&Signature=QKVM9iqPMKx5MsaCvmXU2NSHXCpTgOOua57EJn1P5vKHPKc38UvzYoaav97axam99IT2cTSjEWVtDYq~RO6PyucNyO6S2OKzrKpOHiKY61ajghXkXQ7vPbcEQf2DGJoG758hCAKMmvzWShIp9zaBgfMPu4dN4-ymaAaZZSkK1tXUfl9LBH-CNySmEzj5RPmTh0iXkwjk1Wcv9rKRdAIM1BoAujIjglJJDzRGAFZkQVcBszUyomAiYUByhhUxGj8tGD9KnIejNSuvZdXaqmYe6-ACqBKAzd-0WBl6ZYFz0AvDQLLMpJwAFt4OAJHRnm2TRPlCldFGOj17ZIBuZLdK7g__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "R",
       "genres": [
         "Comedy",
         "Music"
       ],
-      "overview": "Documentarian Marty DiBergi follows Spinal Tap as they prepare for a reunion concert in New Orleans.",
+      "overview": "Forty-one years after the release of the groundbreaking mockumentary This Is Spinal Tap, the now estranged bandmates David St. Hubbins, Nigel Tufnel, and Derek Smalls (Michael McKean, Christopher G...",
       "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0H73LH6SE5PM5NBZQ7OUDADBFG?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "0.99 USD"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -453,17 +461,9 @@
           "serviceName": "HBO Max",
           "type": "subscription",
           "link": "https://play.hbomax.com/movie/f3bf7c8f-1c44-4a35-9bb2-8f583c5e90bb"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0QX9MSTQ5UTFHCQBXO7E8AX24M?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-11-24T16:50:10.442103+00:00",
+      "last_checked": "2026-12-02T00:52:49.520952+00:00",
       "runtime": 83,
       "release_date": "2025-09-12"
     },
@@ -484,7 +484,7 @@
         "Crime",
         "Drama"
       ],
-      "overview": "Scout Finch, six, and her older brother, Jem, live in sleepy Maycomb, Alabama, spending much of their time with their friend Dill and spying on their reclusive and mysterious neighbour, Boo Radley....",
+      "overview": "Oscar-winning adaptation of Harper Lee's novel about events in a prejudiced Southern town in the 1930s. The story is told through the eyes of two children whose liberal lawyer father is defending a...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -503,7 +503,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-24T16:50:11.213949+00:00",
+      "last_checked": "2026-12-02T00:52:49.886934+00:00",
       "runtime": 129,
       "release_date": "1963-03-16"
     },
@@ -549,7 +549,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-24T16:50:11.789157+00:00",
+      "last_checked": "2026-12-02T00:52:50.279116+00:00",
       "runtime": 107,
       "release_date": "1982-01-01"
     },
@@ -577,8 +577,8 @@
           "serviceName": "Prime Video",
           "type": "rent",
           "link": "https://www.amazon.com/gp/video/detail/0SW6K30U5JU4SVI9MOO2RQ60CO?ref_=atv_dp",
-          "quality": "hd",
-          "price": "3.99 USD"
+          "quality": "sd",
+          "price": "2.99 USD"
         },
         "apple": {
           "service": "apple",
@@ -596,7 +596,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-24T16:50:12.429711+00:00",
+      "last_checked": "2026-12-02T00:52:50.669244+00:00",
       "runtime": 98,
       "release_date": "2024-06-21"
     },
@@ -650,7 +650,7 @@
         "Comedy",
         "Drama"
       ],
-      "overview": "An inspiring story about an ordinary man who leaps into the extraordinary adventure that is life.",
+      "overview": "A timid magazine photo manager who lives life vicariously through daydreams embarks on a true-life adventure when a negative goes missing.",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -675,7 +675,7 @@
           "link": "https://www.disneyplus.com/browse/entity-bbb4074c-5d7e-4528-aa21-7fd6fca7f41b"
         }
       },
-      "last_checked": "2026-11-24T16:50:13.072209+00:00",
+      "last_checked": "2026-12-02T00:52:51.029282+00:00",
       "runtime": 114,
       "release_date": "2013-12-25"
     },
@@ -695,15 +695,15 @@
       "genres": [
         "Mystery"
       ],
-      "overview": "From Director Steven Soderbergh, Black Bag is a gripping spy drama about legendary intelligence agents George Woodhouse (Michael Fassbender) and his beloved wife Kathryn (Cate Blanchett). When she ...",
+      "overview": "When his beloved wife, Kathryn, is suspected of betraying the nation, intelligence agent George Woodhouse faces the ultimate test -- loyalty to his marriage or his country.",
       "streaming": {
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0M5MTLMDHHYL8N4NTSF94IQ691?ref_=atv_dp",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0M5MTLMDHHYL8N4NTSF94IQ691?ref_=atv_dp",
           "quality": "uhd",
-          "price": "3.99 USD"
+          "price": "2.99 USD"
         },
         "apple": {
           "service": "apple",
@@ -712,9 +712,15 @@
           "link": "https://tv.apple.com/us/movie/black-bag/umc.cmc.3cqrp3l8k52szfzkxqkbzoqa6?playableId=tvs.sbd.9001%3A1798604604",
           "quality": "hd",
           "price": "3.99 USD"
+        },
+        "hulu": {
+          "service": "hulu",
+          "serviceName": "Hulu",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-b5b40c2e-697a-4b69-b4db-be8d11c23448"
         }
       },
-      "last_checked": "2026-11-24T16:50:14.668530+00:00",
+      "last_checked": "2026-12-02T00:52:51.442368+00:00",
       "runtime": 93,
       "release_date": "2025-03-14"
     },
@@ -852,7 +858,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-24T16:50:16.324542+00:00",
+      "last_checked": "2026-12-02T00:52:52.305596+00:00",
       "season_count": 2,
       "episode_count": 24,
       "watched_seasons": 1
@@ -915,7 +921,7 @@
           "link": "https://www.netflix.com/title/81122572"
         }
       },
-      "last_checked": "2026-11-24T16:50:17.810934+00:00",
+      "last_checked": "2026-12-02T00:52:53.551817+00:00",
       "season_count": 1,
       "episode_count": 3,
       "watched_seasons": 1
@@ -979,7 +985,7 @@
           "link": "https://www.netflix.com/title/81677257"
         }
       },
-      "last_checked": "2026-11-24T16:50:19.747135+00:00",
+      "last_checked": "2026-12-02T00:52:54.769745+00:00",
       "season_count": 2,
       "episode_count": 16,
       "watched_seasons": 2
@@ -1059,7 +1065,7 @@
           "quality": "sd"
         }
       },
-      "last_checked": "2026-11-24T16:50:21.574757+00:00",
+      "last_checked": "2026-12-02T00:52:55.849290+00:00",
       "season_count": 4,
       "episode_count": 40
     },
@@ -1105,7 +1111,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-24T16:50:23.227391+00:00",
+      "last_checked": "2026-12-02T00:52:56.942235+00:00",
       "season_count": 3,
       "episode_count": 30
     },
@@ -1208,12 +1214,19 @@
           "type": "subscription",
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.becfe3bb-aa35-4994-86b4-dbe233da0e7a"
         },
+        "tubi": {
+          "service": "tubi",
+          "serviceName": "Tubi",
+          "type": "free",
+          "link": "https://tubitv.com/series/0300017904/american-gods",
+          "quality": "hd"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/american-gods/umc.cmc.4o7hf0qe1ezickgfxxeppolqr",
-          "quality": "sd"
+          "quality": "hd"
         },
         "roku": {
           "service": "roku",
@@ -1221,16 +1234,9 @@
           "type": "free",
           "link": "https://therokuchannel.roku.com/details/61c636a6f9c959adbdcc0053c6e18597",
           "quality": "hd"
-        },
-        "tubi": {
-          "service": "tubi",
-          "serviceName": "Tubi",
-          "type": "free",
-          "link": "https://tubitv.com/series/0300017904/american-gods",
-          "quality": "hd"
         }
       },
-      "last_checked": "2026-11-24T16:50:25.230053+00:00",
+      "last_checked": "2026-12-02T00:52:58.925003+00:00",
       "season_count": 3,
       "episode_count": 26
     },
@@ -1250,7 +1256,7 @@
       "genres": [
         "Comedy"
       ],
-      "overview": "The documentary crew from Dunder Mifflin’s Scranton branch discovers a struggling Midwestern newspaper and the publisher trying to revive it.",
+      "overview": "A documentary crew focuses its efforts on 'The Truth Teller', a historic Midwestern newspaper.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -1258,13 +1264,6 @@
           "type": "buy",
           "link": "https://tv.apple.com/us/show/the-paper/umc.cmc.1maccnluzq1eucu5xvwr345hp",
           "quality": "sd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0U41UH674GU5A94PSQ75PF9M9M",
-          "quality": "hd"
         },
         "peacock": {
           "service": "peacock",
@@ -1274,7 +1273,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-24T16:50:27.267547+00:00",
+      "last_checked": "2026-12-02T00:53:00.150574+00:00",
       "season_count": 2,
       "episode_count": 20
     },
@@ -1294,8 +1293,15 @@
       "genres": [
         "Comedy"
       ],
-      "overview": "Disbarred lawyer Jeff Winger enrolls in a local community college. While there, he forms a study group who eventually learn more about themselves than their course work.",
+      "overview": "Students form a study group at a local community college.",
       "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0RZDRR4YJ51TRS4ISXB1JC1KTR",
+          "quality": "sd"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -1316,16 +1322,9 @@
           "type": "subscription",
           "link": "https://www.peacocktv.com/watch/asset/tv/community/8700597605358573112",
           "quality": "uhd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0RZDRR4YJ51TRS4ISXB1JC1KTR",
-          "quality": "sd"
         }
       },
-      "last_checked": "2026-11-24T16:50:28.987546+00:00",
+      "last_checked": "2026-12-02T00:53:01.249296+00:00",
       "season_count": 6,
       "episode_count": 110
     },

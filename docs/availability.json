@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T00:53:01.458904+00:00",
+  "last_updated": "2026-12-03T06:01:04.719797+00:00",
   "country": "us",
   "items": [
     {
@@ -3289,7 +3289,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-25T16:37:58.697861+00:00",
+      "last_checked": "2026-12-03T06:00:57.956615+00:00",
       "runtime": 107,
       "release_date": "2021-03-05"
     },
@@ -3308,7 +3308,7 @@
         "Adventure",
         "Family"
       ],
-      "overview": "The first-ever live-action Pokémon adventure, POKÉMON Detective Pikachu, stars Ryan Reynolds as Pikachu, the iconic face of the global Pokémon phenomenon.",
+      "overview": "In a world where humans and Pokémon coexist, an electrifying supersleuth teams with his missing partner's son to crack the case of his disappearance.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -3327,7 +3327,7 @@
           "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-11-25T16:37:59.470998+00:00",
+      "last_checked": "2026-12-03T06:00:58.786543+00:00",
       "runtime": 104,
       "release_date": "2019-05-10"
     },
@@ -3364,17 +3364,10 @@
           "link": "https://tv.apple.com/us/movie/spy-kids/umc.cmc.446wylnibtaa32i84yoip4rl1?playableId=tvs.sbd.9001%3A1520498443",
           "quality": "hd",
           "price": "3.99 USD"
-        },
-        "peacock": {
-          "service": "peacock",
-          "serviceName": "Peacock",
-          "type": "subscription",
-          "link": "https://www.peacocktv.com/watch/asset/movies/spy-kids/0c572bd8-afb6-3225-92f4-9451eb80c84b",
-          "quality": "hd"
         }
       },
-      "last_checked": "2026-11-25T16:38:00.239429+00:00",
-      "runtime": 84,
+      "last_checked": "2026-12-03T06:00:59.491160+00:00",
+      "runtime": 88,
       "release_date": "2001-03-18"
     },
     {
@@ -3393,7 +3386,7 @@
         "Animation",
         "Comedy"
       ],
-      "overview": "The free-spirited Moxy and her UglyDoll friends embark on a journey beyond the comfortable borders of Uglyville and discover Perfection - a town where more conventional dolls are trained before ent...",
+      "overview": "Unconventionality rules in this animated musical adventure starring the voices of Kelly Clarkson, Nick Jonas, Janelle Monáe, Blake Shelton, and Pitbull. The film is inspired by the unique and belov...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -3418,7 +3411,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-25T16:38:01.022399+00:00",
+      "last_checked": "2026-12-03T06:01:00.336317+00:00",
       "runtime": 87,
       "release_date": "2019-05-03"
     },
@@ -3438,20 +3431,20 @@
       ],
       "overview": "Trying to leave their troubled lives behind, twin brothers (Jordan) return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back. “You keep da...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0J21M9AM4CY8XJ74W902BIHZYM?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "5.99 USD"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/sinners/umc.cmc.tl0hc0j1vx7nrrz89gxzxsx9?playableId=tvs.sbd.9001%3A1803920888",
           "quality": "hd",
+          "price": "5.99 USD"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0J21M9AM4CY8XJ74W902BIHZYM?ref_=atv_dp",
+          "quality": "uhd",
           "price": "5.99 USD"
         },
         "hbo": {
@@ -3462,7 +3455,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-25T16:38:01.775725+00:00",
+      "last_checked": "2026-12-03T06:01:01.227668+00:00",
       "runtime": 137,
       "release_date": "2025-04-18"
     },
@@ -4138,7 +4131,7 @@
       "genres": [
         "Comedy"
       ],
-      "overview": "Best friends Matthew McConaughey and Woody Harrelson uncover a shocking family secret.",
+      "overview": "Hollywood actors Matthew McConaughey and Woody Harrelson have been best friends for years—but a shocking family secret suggests their connection might be closer.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -4148,7 +4141,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-25T16:38:03.656638+00:00",
+      "last_checked": "2026-12-03T06:01:03.344999+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -4187,7 +4180,7 @@
       "genres": [
         "Documentary"
       ],
-      "overview": "This documentary, directed by Judd Apatow, chronicles the chaotic and humorous — but always nonconformist — career of stand-up comedian Norm Macdonald.",
+      "overview": "Go down a wormhole in this documentary on master of deadpan humor Norm Macdonald, whose life and career were uncompromising yet full of contradictions.",
       "streaming": {
         "netflix": {
           "service": "netflix",
@@ -4196,7 +4189,7 @@
           "link": "https://www.netflix.com/title/81611105"
         }
       },
-      "last_checked": "2026-11-25T16:38:04.663535+00:00",
+      "last_checked": "2026-12-03T06:01:04.469892+00:00",
       "runtime": 126,
       "release_date": "2026-10-16"
     },

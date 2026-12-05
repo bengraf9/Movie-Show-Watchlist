@@ -1216,21 +1216,6 @@
     "release_date": "1995-01-27"
   },
   {
-    "title": "Before Sunset",
-    "type": "movie",
-    "lists": [
-      "dad",
-      "mom"
-    ],
-    "priority": {
-      "dad-movie": 6
-    },
-    "tmdb_id": "movie/80",
-    "year": 2004,
-    "rating": "R",
-    "release_date": "2004-07-30"
-  },
-  {
     "title": "Before Midnight",
     "type": "movie",
     "lists": [

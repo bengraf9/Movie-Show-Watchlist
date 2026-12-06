@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T15:00:56.708220+00:00",
+  "last_updated": "2026-12-06T15:00:52.415221+00:00",
   "country": "us",
   "items": [
     {
@@ -870,7 +870,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:52:42.285455+00:00",
+      "last_checked": "2026-12-06T15:00:39.730112+00:00",
       "season_count": 3,
       "episode_count": 39,
       "watched_seasons": 2
@@ -1003,7 +1003,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:52:44.279240+00:00",
+      "last_checked": "2026-12-06T15:00:41.161514+00:00",
       "season_count": 3,
       "episode_count": 33,
       "watched_seasons": 3
@@ -1411,7 +1411,7 @@
       "last_checked": "2026-12-04T14:11:02.029676+00:00",
       "season_count": 3,
       "episode_count": 24,
-      "watched_seasons": 1
+      "watched_seasons": 2
     },
     {
       "title": "Manhunt",
@@ -1503,11 +1503,11 @@
       ],
       "overview": "An honest, often hilarious window into a 21st-century American family spanning three generations.",
       "streaming": {
-        "peacock": {
-          "service": "peacock",
-          "serviceName": "Peacock",
-          "type": "subscription",
-          "link": "https://www.peacocktv.com/watch/asset/tv/modern-family/6158438733133910112",
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "buy",
+          "link": "https://tv.apple.com/us/show/modern-family/umc.cmc.cmw0vccgg7hpwfa3wgvvu5q0",
           "quality": "hd"
         },
         "hulu": {
@@ -1517,22 +1517,15 @@
           "link": "https://www.hulu.com/series/modern-family-883c414c-34a3-4fcc-b50a-0ad5a184c977",
           "quality": "hd"
         },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0IV5WZ6TUSCYEZLQCQFKSN3Z8B",
-          "quality": "hd"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "buy",
-          "link": "https://tv.apple.com/us/show/modern-family/umc.cmc.cmw0vccgg7hpwfa3wgvvu5q0",
+        "peacock": {
+          "service": "peacock",
+          "serviceName": "Peacock",
+          "type": "subscription",
+          "link": "https://www.peacocktv.com/watch/asset/tv/modern-family/6158438733133910112",
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-29T14:52:46.058402+00:00",
+      "last_checked": "2026-12-06T15:00:42.299304+00:00",
       "season_count": 11,
       "episode_count": 250
     },
@@ -1555,9 +1548,9 @@
       ],
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up ...",
       "streaming": {},
-      "last_checked": "2026-11-29T14:52:47.815485+00:00",
+      "last_checked": "2026-12-06T15:00:43.336079+00:00",
       "season_count": 1,
-      "episode_count": 1
+      "episode_count": 8
     },
     {
       "title": "Jury Duty",
@@ -1584,7 +1577,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:52:49.442150+00:00",
+      "last_checked": "2026-12-06T15:00:44.353375+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -1616,7 +1609,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-29T14:52:50.346496+00:00",
+      "last_checked": "2026-12-06T15:00:44.925882+00:00",
       "runtime": 96,
       "release_date": "1990-04-07"
     },
@@ -1664,7 +1657,7 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-11-29T14:52:51.042501+00:00",
+      "last_checked": "2026-12-06T15:00:45.285486+00:00",
       "runtime": 96,
       "release_date": "2009-05-29"
     },
@@ -1696,13 +1689,6 @@
           "quality": "hd",
           "price": "5.99 USD"
         },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-367ee1b6-1a50-413a-96f6-655175166f38",
-          "quality": "uhd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -1710,9 +1696,16 @@
           "link": "https://www.amazon.com/gp/video/detail/0O7NE3VI07XP9B35NDN2HXZS7Q?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
+        },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-367ee1b6-1a50-413a-96f6-655175166f38",
+          "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:52:51.765403+00:00",
+      "last_checked": "2026-12-06T15:00:45.648235+00:00",
       "runtime": 98,
       "release_date": "2025-06-20"
     },
@@ -1744,7 +1737,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-29T14:52:52.383600+00:00",
+      "last_checked": "2026-12-06T15:00:46.043880+00:00",
       "runtime": 96,
       "release_date": "1990-04-07"
     },
@@ -1777,8 +1770,8 @@
           "price": "14.99 USD"
         }
       },
-      "last_checked": "2026-11-29T14:52:53.004095+00:00",
-      "runtime": 93,
+      "last_checked": "2026-12-06T15:00:46.421735+00:00",
+      "runtime": 90,
       "release_date": "2007-11-16"
     },
     {
@@ -1825,7 +1818,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:52:53.710897+00:00",
+      "last_checked": "2026-12-06T15:00:46.783248+00:00",
       "runtime": 98,
       "release_date": "1981-06-26"
     },
@@ -1849,20 +1842,20 @@
       ],
       "overview": "Young Han Solo and his gang of smugglers devise a plan to steal coaxium from the planet Kessel.",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/solo-a-star-wars-story/umc.cmc.1skhjjrps93jxwc8w45mc4yyj?playableId=tvs.sbd.9001%3A1382545660",
-          "quality": "hd",
-          "price": "3.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "rent",
           "link": "https://www.amazon.com/gp/video/detail/0FSEHO8AO4JCQ58Y4IUU3PMCA9?ref_=atv_dp",
           "quality": "uhd",
+          "price": "3.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/solo-a-star-wars-story/umc.cmc.1skhjjrps93jxwc8w45mc4yyj?playableId=tvs.sbd.9001%3A1382545660",
+          "quality": "hd",
           "price": "3.99 USD"
         },
         "disney": {
@@ -1873,7 +1866,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:52:54.399961+00:00",
+      "last_checked": "2026-12-06T15:00:47.164508+00:00",
       "runtime": 134,
       "release_date": "2018-05-25"
     },
@@ -1895,7 +1888,7 @@
         "Animation",
         "Comedy"
       ],
-      "overview": "Three teenagers must help a Yeti return to his family while avoiding a wealthy man and a zoologist who want him for their own needs.",
+      "overview": "When teenage Yi (Chloe Bennet) encounters a young Yeti on the roof of her apartment building in a modern Chinese city, she and her mischievous friends, Jin (Tenzing Norgay Trainor) and Peng (Albert...",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -1914,7 +1907,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-29T14:52:55.054176+00:00",
+      "last_checked": "2026-12-06T15:00:47.600471+00:00",
       "runtime": 97,
       "release_date": "2019-09-27"
     },
@@ -1938,6 +1931,12 @@
       ],
       "overview": "Prepare to be dazzled by the spectacular adaptation of Louis SacharÂ's acclaimed teen adventure Holes, featuring an all star cast including Sigourney Weaver, Jon Voight and Patricia Arquette. Wrong...",
       "streaming": {
+        "netflix": {
+          "service": "netflix",
+          "serviceName": "Netflix",
+          "type": "subscription",
+          "link": "https://www.netflix.com/title/60027593"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -1968,7 +1967,7 @@
           "link": "https://therokuchannel.roku.com/details/e174f1efbb935aa191af7de462328790"
         }
       },
-      "last_checked": "2026-11-29T14:52:55.817269+00:00",
+      "last_checked": "2026-12-06T15:00:48.091826+00:00",
       "runtime": 118,
       "release_date": "2003-04-18"
     },
@@ -1990,7 +1989,7 @@
         "Animation",
         "Family"
       ],
-      "overview": "Following an intrepid cat on a heart-stopping journey through an animated world of wonder and peril, Gints Zilbalodis’s Oscar®-winner is a moving ode to friendship. With delightfully expressive ani...",
+      "overview": "When a flood of biblical proportions washes its home away, a solitary cat must seek refuge with a motley crew of animals (including a dog, a capybara, a lemur and a secretarybird), who gradually le...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -2009,7 +2008,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-29T14:52:56.508023+00:00",
+      "last_checked": "2026-12-06T15:00:48.503388+00:00",
       "runtime": 85,
       "release_date": "2024-12-06"
     },
@@ -2033,20 +2032,20 @@
       ],
       "overview": "As a new threat to the galaxy rises, Rey, a desert scavenger, and Finn, an ex-stormtrooper, must join Han Solo and Chewbacca to search for the one hope of restoring peace. Experience the motion pic...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/star-wars-the-force-awakens/umc.cmc.61i3yveu7xby4chfkqved19ka?playableId=tvs.sbd.9001%3A1063466898",
-          "quality": "hd",
-          "price": "3.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "rent",
           "link": "https://www.amazon.com/gp/video/detail/0HK9XPVWNZ64U1ES6OJKN2P9Z8?ref_=atv_dp",
           "quality": "uhd",
+          "price": "3.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/star-wars-the-force-awakens/umc.cmc.61i3yveu7xby4chfkqved19ka?playableId=tvs.sbd.9001%3A1063466898",
+          "quality": "hd",
           "price": "3.99 USD"
         },
         "disney": {
@@ -2064,7 +2063,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-29T14:52:57.204753+00:00",
+      "last_checked": "2026-12-06T15:00:48.882100+00:00",
       "runtime": 136,
       "release_date": "2015-12-18"
     },
@@ -2086,7 +2085,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "overview": "Luke Skywalker comes to a crossroad when he meets a woman who wants to learn the ways of the Jedi.",
+      "overview": "In Lucasfilm’s Star Wars: The Last Jedi, the Skywalker saga continues as the heroes of The Force Awakens join the galactic legends in an epic adventure that unlocks new mysteries of the Force and s...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -2096,6 +2095,13 @@
           "quality": "hd",
           "price": "3.99 USD"
         },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-50c1aff5-3051-4839-9ebf-e332c635e216",
+          "quality": "uhd"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -2103,16 +2109,9 @@
           "link": "https://tv.apple.com/us/movie/star-wars-the-last-jedi/umc.cmc.7f19yhpg0i8vk8of1ydhs7g1v?playableId=tvs.sbd.9001%3A1316280891",
           "quality": "hd",
           "price": "3.99 USD"
-        },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-50c1aff5-3051-4839-9ebf-e332c635e216",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:52:57.894471+00:00",
+      "last_checked": "2026-12-06T15:00:49.244478+00:00",
       "runtime": 152,
       "release_date": "2017-12-15"
     },
@@ -2134,7 +2133,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "overview": "In the riveting conclusion of the landmark Skywalker saga, new legends will be born-and the final battle for freedom is yet to come.",
+      "overview": "In STAR WARS: THE RISE OF SKYWALKER, the riveting conclusion of the landmark Skywalker saga, new legends will be born—and the final battle for freedom is yet to come.",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -2160,7 +2159,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:52:58.620840+00:00",
+      "last_checked": "2026-12-06T15:00:49.653482+00:00",
       "runtime": 142,
       "release_date": "2019-12-20"
     },
@@ -2208,7 +2207,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-29T14:52:59.314538+00:00",
+      "last_checked": "2026-12-06T15:00:50.017265+00:00",
       "runtime": 95,
       "release_date": "2015-06-19"
     },
@@ -2229,7 +2228,7 @@
         "Adventure",
         "Comedy"
       ],
-      "overview": "Two dogs and a cat set out across America to find their owners.",
+      "overview": "This remake of the classic Disney film is a tear-jerking tale of two dogs and a cat and their amazing trek across America. They face all sorts of adventures on the way in their quest to be reunited...",
       "streaming": {
         "disney": {
           "service": "disney",
@@ -2247,7 +2246,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-29T14:52:59.927917+00:00",
+      "last_checked": "2026-12-06T15:00:50.386053+00:00",
       "runtime": 84,
       "release_date": "1993-02-12"
     },
@@ -2295,7 +2294,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:53:00.620307+00:00",
+      "last_checked": "2026-12-06T15:00:50.806206+00:00",
       "runtime": 102,
       "release_date": "2022-11-23"
     },
@@ -2327,7 +2326,7 @@
           "price": "2.99 USD"
         }
       },
-      "last_checked": "2026-11-29T14:53:01.233384+00:00",
+      "last_checked": "2026-12-06T15:00:51.261839+00:00",
       "runtime": 90,
       "release_date": "1984-07-13"
     },
@@ -2349,7 +2348,7 @@
         "Comedy",
         "Family"
       ],
-      "overview": "The Muppets are back in the hilarious family comedy MUPPETS FROM SPACE, an action-packed adventure about the search for Gonzo's past! Will Kermit, Miss Piggy and Fozzie be able to rescue their belo...",
+      "overview": "In an out-of-this-world Muppet caper, Gonzo attempts to find his long-lost family, assisted by Kermit, Fozzie, and the rest of the gang. (1999)(84 mins)",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -2360,7 +2359,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-11-29T14:53:01.963611+00:00",
+      "last_checked": "2026-12-06T15:00:51.638514+00:00",
       "runtime": 84,
       "release_date": "1999-07-14"
     },
@@ -2381,8 +2380,16 @@
         "Comedy",
         "Family"
       ],
-      "overview": "In 1980s Chicago, a ten-year-old sets out on a quest to get the Christmas gift of his generation - the latest and greatest video game system.",
+      "overview": "A humorous and heartfelt look back at the adventures of childhood. Set in suburban Chicago in the late 1980s, the story centers on ten‐year‐old Jake Doyle’s (Fegley) herculean quest to get the late...",
       "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0FCO4Z9G8KI4R1CXC5E3Y3F46Z?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "4.99 USD"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -2397,17 +2404,9 @@
           "type": "subscription",
           "link": "https://play.hbomax.com/movie/01d3fe24-a0ec-432f-bdd5-4c513472b528",
           "quality": "uhd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0FCO4Z9G8KI4R1CXC5E3Y3F46Z?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-11-29T14:53:02.658699+00:00",
+      "last_checked": "2026-12-06T15:00:52.006193+00:00",
       "runtime": 97,
       "release_date": "2021-11-24"
     },
@@ -2455,7 +2454,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-29T14:53:03.357329+00:00",
+      "last_checked": "2026-12-06T15:00:52.414938+00:00",
       "runtime": 140,
       "release_date": "2023-05-26"
     },
@@ -3564,61 +3563,6 @@
       "last_checked": "2026-12-05T15:00:55.934782+00:00",
       "runtime": 100,
       "release_date": "1995-01-27"
-    },
-    {
-      "title": "Before Sunset",
-      "year": 2004,
-      "type": "movie",
-      "tmdb_id": "movie/80",
-      "lists": [
-        "dad",
-        "mom"
-      ],
-      "priority": {
-        "dad-movie": 6
-      },
-      "poster": "https://cdn.movieofthenight.com/show/1546/poster/vertical/en/240.jpg?Expires=1813732142&Signature=Z~OFbR7P~7HRjxjUv2k9UcKv1ZFsQ4UfYuCU8hL31YTOIigLPXz2-MqSS94DNlO-H5y28cDD3uSuo2pWQCHRn6FZDadRwW8zr8njSBho0WI0KOhKy4No27iGCPAIs8q1f~lW2bn2u-Xvc6~IrRo57cwiFCN12FLikQtV2Rg2Ox0qbt4H1zbKHLu4i1m83v5I8Ge0Z--j6X7stSUrwULNP~z38Jy4iQzlG61BPTy~4o1BmCk0sfiiYB1KblYD8R2LpiWhei~XY27CsHYcOJgfyl8ixKof58QUfE3jkJj2~y9fwNFii9316lH6-2hCRgyspOTNXRiB0G5vMvinrY8Rbg__&Key-Pair-Id=KK4HN3OO4AT5R",
-      "rating": "R",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "overview": "An American author and a French woman reunite in Paris years after a brief, unforgettable night in Vienna, exploring what remains between them.",
-      "streaming": {
-        "roku": {
-          "service": "roku",
-          "serviceName": "Roku",
-          "type": "free",
-          "link": "https://therokuchannel.roku.com/details/089967581fcf5d4d8fbb1ca30fd00439",
-          "quality": "hd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0Q7FZBU04NNPFZ83QGUG9UX9MM?ref_=atv_dp",
-          "quality": "hd",
-          "price": "5.99 USD"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/before-sunset/umc.cmc.6ybvbqfmbxp9upda7hzyvf03z?playableId=tvs.sbd.9001%3A295621095",
-          "quality": "hd",
-          "price": "5.99 USD"
-        },
-        "tubi": {
-          "service": "tubi",
-          "serviceName": "Tubi",
-          "type": "free",
-          "link": "https://tubitv.com/movies/100055408/before-sunset",
-          "quality": "hd"
-        }
-      },
-      "last_checked": "2026-12-05T15:00:56.318125+00:00",
-      "runtime": 80,
-      "release_date": "2004-07-30"
     },
     {
       "title": "Before Midnight",

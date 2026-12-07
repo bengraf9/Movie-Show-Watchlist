@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T15:00:52.415221+00:00",
+  "last_updated": "2026-12-07T18:07:21.599241+00:00",
   "country": "us",
   "items": [
     {
@@ -3612,20 +3612,20 @@
       "genres": [
         "Comedy"
       ],
-      "overview": "​​From Bill Lawrence (Shrinking, HBO Max's Clone High) and Matt Tarses (Scrubs, The Goldbergs), this comedy series centers on successful author Greg Russo (Steve Carrell) as he arrives at Ludlow Co...",
+      "overview": "Set on a college campus centering on an author's complicated relationship with his daughter.",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "buy",
-          "link": "https://tv.apple.com/us/show/rooster/umc.cmc.6r73tybdwwc0dpd1jvffj70q6",
-          "quality": "hd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "buy",
           "link": "https://www.amazon.com/gp/video/detail/0HHK0IZHHNXN9OKTM071KVICX0",
+          "quality": "hd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "buy",
+          "link": "https://tv.apple.com/us/show/rooster/umc.cmc.6r73tybdwwc0dpd1jvffj70q6",
           "quality": "hd"
         },
         "hbo": {
@@ -3636,7 +3636,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-28T14:53:23.802051+00:00",
+      "last_checked": "2026-12-07T18:07:11.536735+00:00",
       "season_count": 1,
       "episode_count": 10,
       "watched_seasons": 1
@@ -3666,7 +3666,7 @@
           "link": "https://www.netflix.com/title/81758849"
         }
       },
-      "last_checked": "2026-11-28T14:53:25.705677+00:00",
+      "last_checked": "2026-12-07T18:07:12.511962+00:00",
       "season_count": 1,
       "episode_count": 8,
       "watched_seasons": 1
@@ -3697,7 +3697,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-28T14:53:27.490878+00:00",
+      "last_checked": "2026-12-07T18:07:13.402970+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -3716,7 +3716,7 @@
         "Drama",
         "History"
       ],
-      "overview": "Executive produced by Tom Hanks and Gary Goetzman, this epic miniseries event profiles one of America’s Founding Fathers as he guides his country through the uncertainty of its first tumultuous years.",
+      "overview": "2008 TV mini-series portraying the lives of John Adams (Paul Giamatti), the first Vice President and second President of the United States and his wife Abigail (Laura Kinney). Set during and after ...",
       "streaming": {
         "hbo": {
           "service": "hbo",
@@ -3739,7 +3739,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-11-28T14:53:29.307347+00:00",
+      "last_checked": "2026-12-07T18:07:14.295464+00:00",
       "season_count": 1,
       "episode_count": 7
     },
@@ -3759,13 +3759,20 @@
         "Adventure",
         "Family"
       ],
-      "overview": "When Annabeth is captured by the forces of Kronos, Percy must embark on a perilous journey to rescue her. He must free a goddess in chains, confront the Titan’s curse, and avoid triggering the fall...",
+      "overview": "When Percy Jackson discovers he's the son of a Greek god, he must learn to harness his powers and embark on a quest to prevent a war among the gods.",
       "streaming": {
         "netflix": {
           "service": "netflix",
           "serviceName": "Netflix",
           "type": "subscription",
           "link": "https://www.netflix.com/title/81598066"
+        },
+        "hulu": {
+          "service": "hulu",
+          "serviceName": "Hulu",
+          "type": "subscription",
+          "link": "https://www.hulu.com/series/percy-jackson-and-the-olympians-f1c31566-ec05-4d30-b23f-3177442233f4",
+          "quality": "uhd"
         },
         "disney": {
           "service": "disney",
@@ -3775,7 +3782,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-28T14:53:31.273094+00:00",
+      "last_checked": "2026-12-07T18:07:15.245871+00:00",
       "season_count": 3,
       "episode_count": 24
     },
@@ -3795,8 +3802,16 @@
         "Animation",
         "Comedy"
       ],
-      "overview": "The toys are back in Disney and Pixar's \"Toy Story 5,\" and this time it's Toy meets Tech. Woody, Buzz, Jessie and the rest of the gang's jobs are challenged when they come face-to-face with Lilypad...",
+      "overview": "The toys are back in Disney and Pixar’s \"Toy Story 5,\" and this time it’s Toy meets Tech. Woody, Buzz, Jessie and the rest of the gang’s jobs are challenged when they come face-to-face with Lilypad...",
       "streaming": {
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/toy-story-5/umc.cmc.1kglq78ta10an5gbdv55t7myw?playableId=tvs.sbd.9001%3A6791110621",
+          "quality": "hd",
+          "price": "5.99 USD"
+        },
         "disney": {
           "service": "disney",
           "serviceName": "Disney+",
@@ -3811,17 +3826,9 @@
           "link": "https://www.amazon.com/gp/video/detail/0KNYAG3INPNLW07GECG641G2I2?ref_=atv_dp",
           "quality": "uhd",
           "price": "5.99 USD"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/toy-story-5/umc.cmc.1kglq78ta10an5gbdv55t7myw?playableId=tvs.sbd.9001%3A6791110621",
-          "quality": "hd",
-          "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-11-28T14:53:32.362360+00:00",
+      "last_checked": "2026-12-07T18:07:15.756012+00:00",
       "runtime": 102,
       "release_date": "2026-06-19"
     },
@@ -3834,13 +3841,13 @@
         "dad"
       ],
       "priority": {},
-      "poster": "https://image.tmdb.org/t/p/w300/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "poster": "https://cdn.movieofthenight.com/show/24977380/poster/vertical/en/240.jpg?Expires=1827388494&Signature=MD25ybq1wjjFnSpHsv~xWm7AkC2mFJilzk1IwkfuX26MswPmfvF1F~c6pGUBHchBwCg7FN1n9x2H4VsLPsJFEHS9TX0AApwElIMoHl4IWEUbk-aOOjdPUqneQIg~d89ql~sgpQcn6dL6Ec1vjrtSGTihrB~6DUEqkOJWnTr3ZTxH~P75GjcImQ9R3q7qXnoMfmnvbwNMm~C46t~J29oRlPwWRwYhMNm7X9yBmbO41ttkSwzGdPLSexwUhbz91yMi89NjOALP6w-VRpe3WSvyqNwaxDwoMzIjdBMgdkQzm5hT22GHvmsHdtBsC4NfshWc4BzRtu8n4E3zDr~2BPqX8A__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG-13",
       "genres": [
         "Drama",
         "Science Fiction"
       ],
-      "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her ...",
+      "overview": "An artificial friend watches people's actions from her perch in a store, hoping someone will soon come in and choose her.",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -3851,9 +3858,9 @@
           "price": "14.99 USD"
         }
       },
-      "last_checked": "2026-11-28T14:53:33.067898+00:00",
-      "release_date": "2026-10-23",
-      "runtime": 116
+      "last_checked": "2026-12-07T18:07:16.104416+00:00",
+      "runtime": 116,
+      "release_date": "2026-10-23"
     },
     {
       "title": "Hexed",
@@ -3873,7 +3880,7 @@
       ],
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch ...",
       "streaming": {},
-      "last_checked": "2026-11-28T14:53:34.027225+00:00",
+      "last_checked": "2026-12-07T18:07:16.446932+00:00",
       "release_date": "2026-11-25",
       "runtime": 103
     },
@@ -3895,7 +3902,7 @@
       ],
       "overview": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco, a ruthless...",
       "streaming": {},
-      "last_checked": "2026-11-28T14:53:34.983219+00:00",
+      "last_checked": "2026-12-07T18:07:16.964065+00:00",
       "release_date": "2027-03-05"
     },
     {
@@ -3916,13 +3923,6 @@
       ],
       "overview": "Illumination expands its joyful Minions universe with a riotous chapter featuring all-new characters in the biggest global animated franchise in history. This is the rambunctious, ridiculous and to...",
       "streaming": {
-        "peacock": {
-          "service": "peacock",
-          "serviceName": "Peacock",
-          "type": "subscription",
-          "link": "https://www.peacocktv.com/watch/asset/movies/minions-and-monsters/91887a50-e9d8-3d0e-9c3a-e213d25bd260",
-          "quality": "uhd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -3930,6 +3930,13 @@
           "link": "https://tv.apple.com/us/movie/minions--monsters/umc.cmc.32e1ob3wfgxzlephbejpyvycu?playableId=tvs.sbd.9001%3A6779829484",
           "quality": "hd",
           "price": "5.99 USD"
+        },
+        "peacock": {
+          "service": "peacock",
+          "serviceName": "Peacock",
+          "type": "subscription",
+          "link": "https://www.peacocktv.com/watch/asset/movies/minions-and-monsters/91887a50-e9d8-3d0e-9c3a-e213d25bd260",
+          "quality": "uhd"
         },
         "prime": {
           "service": "prime",
@@ -3940,7 +3947,7 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-11-28T14:53:36.008543+00:00",
+      "last_checked": "2026-12-07T18:07:17.474863+00:00",
       "runtime": 90,
       "release_date": "2026-07-01"
     },
@@ -3959,7 +3966,7 @@
         "Comedy",
         "Crime"
       ],
-      "overview": "Newly divorced mom Paula falls down a rabbit hole of blackmail, murder and youth soccer; convinced she witnessed a crime, while struggling through a custody battle and an identity crisis, Paula beg...",
+      "overview": "A newly divorced mum falls down a dangerous rabbit hole of blackmail, murder and youth soccer.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -3969,7 +3976,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-28T14:53:37.644643+00:00",
+      "last_checked": "2026-12-07T18:07:18.206632+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -3998,7 +4005,7 @@
           "link": "https://www.netflix.com/title/81750702"
         }
       },
-      "last_checked": "2026-11-28T14:53:39.874885+00:00",
+      "last_checked": "2026-12-07T18:07:19.148867+00:00",
       "season_count": 2,
       "episode_count": 16,
       "watched_seasons": 2
@@ -4018,7 +4025,7 @@
         "Comedy",
         "Romance"
       ],
-      "overview": "Nikki and Jason face new parenting challenges in this heartfelt family comedy.",
+      "overview": "All Nikki and Jason want is a baby—the one thing they can’t have. So they decide to adopt. With their dysfunctional friends, dramatic relatives, and chaotic lives, will the couple succeed in buildi...",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -4028,7 +4035,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-28T14:53:41.887666+00:00",
+      "last_checked": "2026-12-07T18:07:20.063751+00:00",
       "season_count": 5,
       "episode_count": 40
     },
@@ -4077,7 +4084,7 @@
       ],
       "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic int...",
       "streaming": {},
-      "last_checked": "2026-11-28T14:53:42.842700+00:00",
+      "last_checked": "2026-12-07T18:07:20.576719+00:00",
       "release_date": "2026-10-07",
       "runtime": 105
     },
@@ -4127,7 +4134,7 @@
       ],
       "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring...",
       "streaming": {},
-      "last_checked": "2026-11-28T14:53:43.793897+00:00",
+      "last_checked": "2026-12-07T18:07:21.090383+00:00",
       "release_date": "2027-02-12"
     },
     {
@@ -4155,7 +4162,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-11-28T14:53:44.823578+00:00",
+      "last_checked": "2026-12-07T18:07:21.599199+00:00",
       "runtime": 130,
       "release_date": "2026-10-24"
     }

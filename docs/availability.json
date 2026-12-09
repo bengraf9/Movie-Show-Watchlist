@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T17:31:03.695928+00:00",
+  "last_updated": "2026-12-09T19:49:18.225644+00:00",
   "country": "us",
   "items": [
     {
@@ -44,14 +44,14 @@
         "Drama",
         "Fantasy"
       ],
-      "overview": "A wholly original, enormously entertaining, and deeply heartfelt look at what it means to be human, SWISS ARMY MAN is the feature film debut of acclaimed music video directors Daniel Scheinert and ...",
+      "overview": "Hank is stranded on a deserted island and given up all hope. Everything changes when a corpse named Manny washes ashore. The two become fast friends, and go on an epic adventure to bring Hank back ...",
       "streaming": {
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/swiss-army-man/umc.cmc.6bo2uwa3ktpxhxx4pg3qsczi6?playableId=tvs.sbd.9001%3A1120876026",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         },
         "prime": {
@@ -69,7 +69,7 @@
           "link": "https://www.netflix.com/title/80097389"
         }
       },
-      "last_checked": "2026-12-02T00:52:46.256995+00:00",
+      "last_checked": "2026-12-09T19:49:02.524551+00:00",
       "runtime": 97,
       "release_date": "2016-07-01"
     },
@@ -90,7 +90,7 @@
         "Comedy",
         "Crime"
       ],
-      "overview": "A childless couple decide to help themselves to one of another family's quintuplets.",
+      "overview": "When a childless couple consisting of an ex-con and an ex-cop decide to help themselves to one of another family's quintupelets, their lives get more complicated than they anticipated.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -109,7 +109,7 @@
           "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-12-02T00:52:46.635131+00:00",
+      "last_checked": "2026-12-09T19:49:03.009695+00:00",
       "runtime": 94,
       "release_date": "1987-04-17"
     },
@@ -155,16 +155,8 @@
         "Fantasy",
         "Science Fiction"
       ],
-      "overview": "Based on Stephen King's novella and brought to the screen by acclaimed director Mike Flanagan (Doctor Sleep), THE LIFE OF CHUCK is the tale of a seemingly unremarkable man called Charles Kranz (Tom...",
+      "overview": "THE LIFE OF CHUCK is the tale of a seemingly unremarkable man called Charles Kranz (Tom Hiddleston). Told in reverse order, Chuck's life story unfolds over three chapters, reminding us that even th...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/the-life-of-chuck/umc.cmc.68ijj0xcn2bzwkt7tua8pqz5z?playableId=tvs.sbd.9001%3A1811679810",
-          "quality": "hd",
-          "price": "4.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -172,6 +164,14 @@
           "link": "https://www.amazon.com/gp/video/detail/0RHJNKCIHVBMCKBLWYROYYYIO1?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/the-life-of-chuck/umc.cmc.68ijj0xcn2bzwkt7tua8pqz5z?playableId=tvs.sbd.9001%3A1811679810",
+          "quality": "uhd",
+          "price": "4.99 USD"
         },
         "hulu": {
           "service": "hulu",
@@ -181,7 +181,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-02T00:52:47.027484+00:00",
+      "last_checked": "2026-12-09T19:49:03.456714+00:00",
       "runtime": 110,
       "release_date": "2025-06-13"
     },
@@ -201,14 +201,22 @@
       "genres": [
         "Drama"
       ],
-      "overview": "Young Sammy Fabelman falls in love with filmmaking after watching \"The Greatest Show on Earth.\"",
+      "overview": "Inspired by Steven Spielberg’s own childhood, rediscover the magic of movies in The Fabelmans, a coming-of-age story about a young man uncovering a shattering family secret and the power of film an...",
       "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0R5M89EX4U1ZPCJKFMDYU4SFEF?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "3.99 USD"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/the-fabelmans/umc.cmc.4lgvd75jcuqp79fuar3e9p9zh?playableId=tvs.sbd.9001%3A1655490626",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         },
         "peacock": {
@@ -217,17 +225,9 @@
           "type": "subscription",
           "link": "https://www.peacocktv.com/watch/asset/movies/the-fabelmans/2a5217ac-bb12-3e04-8867-f88ae97c4660",
           "quality": "uhd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0R5M89EX4U1ZPCJKFMDYU4SFEF?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-02T00:52:47.488590+00:00",
+      "last_checked": "2026-12-09T19:49:03.908760+00:00",
       "runtime": 150,
       "release_date": "2022-11-23"
     },
@@ -292,7 +292,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-02T00:52:47.875944+00:00",
+      "last_checked": "2026-12-09T19:49:04.419196+00:00",
       "runtime": 91,
       "release_date": "1991-02-08"
     },
@@ -313,18 +313,9 @@
         "Comedy",
         "Drama"
       ],
-      "overview": "Chance, a simple gardener, has never left the estate until his employer dies. His simple TV-informed utterances are mistaken for profundity.",
-      "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0N0CRCT95JOS7MUTAFSH7ZJ9YI?ref_=atv_dp",
-          "quality": "hd",
-          "price": "3.99 USD"
-        }
-      },
-      "last_checked": "2026-12-02T00:52:48.253767+00:00",
+      "overview": "Political pundits mistake an illiterate gardener for a media genius and turn him into a national hero.",
+      "streaming": {},
+      "last_checked": "2026-12-09T19:49:04.844063+00:00",
       "runtime": 124,
       "release_date": "1979-12-19"
     },
@@ -345,7 +336,7 @@
         "Action",
         "Adventure"
       ],
-      "overview": "A look at the military commander's origins and his swift, ruthless climb to emperor, viewed through the prism of his addictive and often volatile relationship with his wife and one true love, Josep...",
+      "overview": "An epic that details the chequered rise and fall of French Emperor Napoleon Bonaparte and his relentless journey to power through the prism of his addictive, volatile relationship with his wife, Jo...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -353,7 +344,7 @@
           "type": "buy",
           "link": "https://www.amazon.com/gp/video/detail/0GKJ06SJM9QAGM8UCSBTK6N4BH?ref_=atv_dp",
           "quality": "uhd",
-          "price": "7.99 USD"
+          "price": "12.99 USD"
         },
         "apple": {
           "service": "apple",
@@ -363,8 +354,8 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-02T00:52:48.723088+00:00",
-      "runtime": 157,
+      "last_checked": "2026-12-09T19:49:05.317965+00:00",
+      "runtime": 158,
       "release_date": "2023-11-22"
     },
     {
@@ -383,7 +374,7 @@
       "genres": [
         "Drama"
       ],
-      "overview": "A stirring true story of resilience, Divine G (Colman Domingo) is imprisoned at Sing Sing for a crime he didn’t commit. Joined by a wary outsider, he finds purpose staging an original comedy with a...",
+      "overview": "Divine G (Colman Domingo), imprisoned at Sing Sing for a crime he didn't commit, finds purpose by acting in a theatre group alongside other incarcerated men, including wary newcomer (Clarence Macli...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -398,11 +389,11 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/sing-sing/umc.cmc.atdj6ejkq02lhmynwhilukm0?playableId=tvs.sbd.9001%3A1758371307",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-02T00:52:49.091470+00:00",
+      "last_checked": "2026-12-09T19:49:05.757690+00:00",
       "runtime": 106,
       "release_date": "2024-03-08"
     },
@@ -423,32 +414,32 @@
         "Comedy",
         "Music"
       ],
-      "overview": "Forty-one years after the release of the groundbreaking mockumentary This Is Spinal Tap, the now estranged bandmates David St. Hubbins, Nigel Tufnel, and Derek Smalls (Michael McKean, Christopher G...",
+      "overview": "The band reunite after a 15-year break for one final concert.",
       "streaming": {
+        "hbo": {
+          "service": "hbo",
+          "serviceName": "HBO Max",
+          "type": "subscription",
+          "link": "https://play.hbomax.com/movie/f3bf7c8f-1c44-4a35-9bb2-8f583c5e90bb"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "rent",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0H73LH6SE5PM5NBZQ7OUDADBFG?ref_=atv_dp",
+          "link": "https://www.amazon.com/gp/video/detail/0QX9MSTQ5UTFHCQBXO7E8AX24M?ref_=atv_dp",
           "quality": "uhd",
-          "price": "0.99 USD"
+          "price": "4.99 USD"
         },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/spinal-tap-ii-the-end-continues/umc.cmc.2ekv47beio4duo806nhq652bv?playableId=tvs.sbd.9001%3A6784416386",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "4.99 USD"
-        },
-        "hbo": {
-          "service": "hbo",
-          "serviceName": "HBO Max",
-          "type": "subscription",
-          "link": "https://play.hbomax.com/movie/f3bf7c8f-1c44-4a35-9bb2-8f583c5e90bb"
         }
       },
-      "last_checked": "2026-12-02T00:52:49.520952+00:00",
+      "last_checked": "2026-12-09T19:49:06.203365+00:00",
       "runtime": 83,
       "release_date": "2025-09-12"
     },
@@ -469,7 +460,7 @@
         "Crime",
         "Drama"
       ],
-      "overview": "Oscar-winning adaptation of Harper Lee's novel about events in a prejudiced Southern town in the 1930s. The story is told through the eyes of two children whose liberal lawyer father is defending a...",
+      "overview": "Screen legend Gregory Peck earned an Oscar® for his performance in this seminal look at racism in a small, segregated Southern town. Peck plays a lawyer and single father who defends a black man ac...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -488,7 +479,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-02T00:52:49.886934+00:00",
+      "last_checked": "2026-12-09T19:49:06.613114+00:00",
       "runtime": 129,
       "release_date": "1963-03-16"
     },
@@ -511,6 +502,14 @@
       ],
       "overview": "A struggling salesman and lonely teacher escape into a fantasy world of Depression-era music, only to be confronted by the crushing weight of reality.",
       "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0RV4BHVKN4HY8PM9MNGAC0S7SB?ref_=atv_dp",
+          "quality": "hd",
+          "price": "3.99 USD"
+        },
         "roku": {
           "service": "roku",
           "serviceName": "Roku",
@@ -524,17 +523,9 @@
           "type": "free",
           "link": "https://tubitv.com/movies/100046335/pennies-from-heaven",
           "quality": "hd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0RV4BHVKN4HY8PM9MNGAC0S7SB?ref_=atv_dp",
-          "quality": "hd",
-          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-02T00:52:50.279116+00:00",
+      "last_checked": "2026-12-09T19:49:07.029258+00:00",
       "runtime": 107,
       "release_date": "1982-01-01"
     },
@@ -555,7 +546,7 @@
         "Action",
         "Comedy"
       ],
-      "overview": "Thelma isn’t your average 93-year-old grandmother – she’s tenacious, determined, and on a mission. After getting conned by a scammer, she teams up with a friend and his motorized scooter on a wild ...",
+      "overview": "When 93-year-old Thelma Post gets duped by a phone scammer pretending to be her grandson, she sets out on a treacherous quest across the city to reclaim what was taken from her. Based on a real-lif...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -581,7 +572,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-02T00:52:50.669244+00:00",
+      "last_checked": "2026-12-09T19:49:07.502023+00:00",
       "runtime": 98,
       "release_date": "2024-06-21"
     },
@@ -635,7 +626,7 @@
         "Comedy",
         "Drama"
       ],
-      "overview": "A timid magazine photo manager who lives life vicariously through daydreams embarks on a true-life adventure when a negative goes missing.",
+      "overview": "Ben Stiller directs and stars in THE SECRET LIFE OF WALTER MITTY, James Thurber's classic story of a day-dreamer who escapes his anonymous life by disappearing into a world of fantasies filled with...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -645,6 +636,13 @@
           "quality": "hd",
           "price": "3.99 USD"
         },
+        "hulu": {
+          "service": "hulu",
+          "serviceName": "Hulu",
+          "type": "subscription",
+          "link": "https://www.hulu.com/movie/the-secret-life-of-walter-mitty-bbb4074c-5d7e-4528-aa21-7fd6fca7f41b",
+          "quality": "hd"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -652,15 +650,9 @@
           "link": "https://tv.apple.com/us/movie/the-secret-life-of-walter-mitty/umc.cmc.pw6qkwfo6ppbm0q2zkp07a3f?playableId=tvs.sbd.9001%3A772093232",
           "quality": "hd",
           "price": "3.99 USD"
-        },
-        "hulu": {
-          "service": "hulu",
-          "serviceName": "Hulu",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-bbb4074c-5d7e-4528-aa21-7fd6fca7f41b"
         }
       },
-      "last_checked": "2026-12-02T00:52:51.029282+00:00",
+      "last_checked": "2026-12-09T19:49:07.949994+00:00",
       "runtime": 114,
       "release_date": "2013-12-25"
     },
@@ -680,32 +672,33 @@
       "genres": [
         "Mystery"
       ],
-      "overview": "When his beloved wife, Kathryn, is suspected of betraying the nation, intelligence agent George Woodhouse faces the ultimate test -- loyalty to his marriage or his country.",
+      "overview": "From Director Steven Soderbergh, BLACK BAG is a gripping spy drama about legendary intelligence agents George Woodhouse and his beloved wife Kathryn. When she is suspected of betraying the nation, ...",
       "streaming": {
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "rent",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0M5MTLMDHHYL8N4NTSF94IQ691?ref_=atv_dp",
+          "link": "https://www.amazon.com/gp/video/detail/0M5MTLMDHHYL8N4NTSF94IQ691?ref_=atv_dp",
           "quality": "uhd",
-          "price": "2.99 USD"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/black-bag/umc.cmc.3cqrp3l8k52szfzkxqkbzoqa6?playableId=tvs.sbd.9001%3A1798604604",
-          "quality": "hd",
           "price": "3.99 USD"
         },
         "hulu": {
           "service": "hulu",
           "serviceName": "Hulu",
           "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-b5b40c2e-697a-4b69-b4db-be8d11c23448"
+          "link": "https://www.hulu.com/movie/black-bag-b5b40c2e-697a-4b69-b4db-be8d11c23448",
+          "quality": "uhd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/black-bag/umc.cmc.3cqrp3l8k52szfzkxqkbzoqa6?playableId=tvs.sbd.9001%3A1798604604",
+          "quality": "uhd",
+          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-02T00:52:51.442368+00:00",
+      "last_checked": "2026-12-09T19:49:08.372639+00:00",
       "runtime": 93,
       "release_date": "2025-03-14"
     },
@@ -837,7 +830,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-02T00:52:52.305596+00:00",
+      "last_checked": "2026-12-09T19:49:09.355545+00:00",
       "season_count": 2,
       "episode_count": 24,
       "watched_seasons": 1
@@ -900,7 +893,7 @@
           "link": "https://www.netflix.com/title/81122572"
         }
       },
-      "last_checked": "2026-12-02T00:52:53.551817+00:00",
+      "last_checked": "2026-12-09T19:49:10.558932+00:00",
       "season_count": 1,
       "episode_count": 3,
       "watched_seasons": 1
@@ -970,7 +963,7 @@
           "link": "https://www.netflix.com/title/81677257"
         }
       },
-      "last_checked": "2026-12-02T00:52:54.769745+00:00",
+      "last_checked": "2026-12-09T19:49:11.881445+00:00",
       "season_count": 2,
       "episode_count": 16,
       "watched_seasons": 2
@@ -1026,7 +1019,7 @@
         "Adventure",
         "Science Fiction"
       ],
-      "overview": "STAR TREK: STRANGE NEW WORLDS is based on the years Captain Christopher Pike manned the helm of the U.S.S. Enterprise. The series will follow Captain Pike, Officer Spock and Number One in the years...",
+      "overview": "The series will follow Captain Pike, Science Officer Spock and Number One in the decade before Captain Kirk boarded the U.S.S. Enterprise, as they explore new worlds around the galaxy.",
       "streaming": {
         "paramount": {
           "service": "paramount",
@@ -1047,10 +1040,10 @@
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/star-trek-strange-new-worlds/umc.cmc.1o10sclnk0t945h2mtuolocip",
-          "quality": "sd"
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-02T00:52:55.849290+00:00",
+      "last_checked": "2026-12-09T19:49:13.030987+00:00",
       "season_count": 4,
       "episode_count": 40
     },
@@ -1081,22 +1074,22 @@
           "link": "https://www.paramountplus.com/shows/star-trek-picard/",
           "quality": "hd"
         },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "buy",
-          "link": "https://tv.apple.com/us/show/star-trek-picard/umc.cmc.2tqufhly635jf1fnuonxojax",
-          "quality": "sd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "buy",
           "link": "https://www.amazon.com/gp/video/detail/0S4PHJ50UWJJMEE08SOKDCOI6E",
           "quality": "uhd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "buy",
+          "link": "https://tv.apple.com/us/show/star-trek-picard/umc.cmc.2tqufhly635jf1fnuonxojax",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-02T00:52:56.942235+00:00",
+      "last_checked": "2026-12-09T19:49:14.205634+00:00",
       "season_count": 3,
       "episode_count": 30
     },
@@ -1193,19 +1186,6 @@
       ],
       "overview": "Fresh out of prison, Shadow Moon meets the enigmatic Mr. Wednesday—and is swept into a gathering storm that will upend the course of his life.",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "subscription",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.becfe3bb-aa35-4994-86b4-dbe233da0e7a"
-        },
-        "tubi": {
-          "service": "tubi",
-          "serviceName": "Tubi",
-          "type": "free",
-          "link": "https://tubitv.com/series/0300017904/american-gods",
-          "quality": "hd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -1219,9 +1199,22 @@
           "type": "free",
           "link": "https://therokuchannel.roku.com/details/61c636a6f9c959adbdcc0053c6e18597",
           "quality": "hd"
+        },
+        "tubi": {
+          "service": "tubi",
+          "serviceName": "Tubi",
+          "type": "free",
+          "link": "https://tubitv.com/series/300017904/american-gods",
+          "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "subscription",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.becfe3bb-aa35-4994-86b4-dbe233da0e7a"
         }
       },
-      "last_checked": "2026-12-02T00:52:58.925003+00:00",
+      "last_checked": "2026-12-09T19:49:15.487810+00:00",
       "season_count": 3,
       "episode_count": 26
     },
@@ -1241,24 +1234,31 @@
       "genres": [
         "Comedy"
       ],
-      "overview": "A documentary crew focuses its efforts on 'The Truth Teller', a historic Midwestern newspaper.",
+      "overview": "The documentary crew from Dunder Mifflin’s Scranton branch discovers a struggling Midwestern newspaper and the publisher trying to revive it.",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "buy",
-          "link": "https://tv.apple.com/us/show/the-paper/umc.cmc.1maccnluzq1eucu5xvwr345hp",
-          "quality": "sd"
-        },
         "peacock": {
           "service": "peacock",
           "serviceName": "Peacock",
           "type": "subscription",
           "link": "https://www.peacocktv.com/watch/asset/tv/the-paper/4873123615239886112",
           "quality": "uhd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0U41UH674GU5A94PSQ75PF9M9M",
+          "quality": "hd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "buy",
+          "link": "https://tv.apple.com/us/show/the-paper/umc.cmc.1maccnluzq1eucu5xvwr345hp",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-02T00:53:00.150574+00:00",
+      "last_checked": "2026-12-09T19:49:16.844902+00:00",
       "season_count": 2,
       "episode_count": 20
     },
@@ -1280,18 +1280,18 @@
       ],
       "overview": "Students form a study group at a local community college.",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0RZDRR4YJ51TRS4ISXB1JC1KTR",
-          "quality": "sd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/community/umc.cmc.4nernxq22u93vwrjpt6kfk3m5",
+          "quality": "sd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0RZDRR4YJ51TRS4ISXB1JC1KTR",
           "quality": "hd"
         },
         "hulu": {
@@ -1309,7 +1309,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-02T00:53:01.249296+00:00",
+      "last_checked": "2026-12-09T19:49:18.032013+00:00",
       "season_count": 6,
       "episode_count": 110
     },

@@ -1271,17 +1271,6 @@
     "rating": "TV-PG"
   },
   {
-    "title": "Toy Story 5",
-    "type": "movie",
-    "lists": [
-      "family"
-    ],
-    "tmdb_id": "movie/1084244",
-    "year": 2026,
-    "rating": "PG",
-    "release_date": "2026-06-19"
-  },
-  {
     "title": "Klara and the Sun",
     "type": "movie",
     "lists": [

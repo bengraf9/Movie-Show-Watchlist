@@ -239,20 +239,6 @@
     "release_date": "2013-12-25"
   },
   {
-    "title": "Black Bag",
-    "year": 2025,
-    "type": "movie",
-    "lists": [
-      "dad"
-    ],
-    "priority": {
-      "dad-movie": 17
-    },
-    "tmdb_id": "movie/1233575",
-    "rating": "R",
-    "release_date": "2025-03-14"
-  },
-  {
     "title": "Real Genius",
     "year": 1985,
     "type": "movie",

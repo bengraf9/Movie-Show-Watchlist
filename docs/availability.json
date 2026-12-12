@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T22:44:07.725503+00:00",
+  "last_updated": "2026-12-12T21:25:00.456724+00:00",
   "country": "us",
   "items": [
     {
@@ -655,52 +655,6 @@
       "last_checked": "2026-12-09T19:49:07.949994+00:00",
       "runtime": 114,
       "release_date": "2013-12-25"
-    },
-    {
-      "title": "Black Bag",
-      "year": 2025,
-      "type": "movie",
-      "tmdb_id": "movie/1233575",
-      "lists": [
-        "dad"
-      ],
-      "priority": {
-        "dad-movie": 17
-      },
-      "poster": "https://cdn.movieofthenight.com/show/14625489/poster/vertical/en/240.jpg?Expires=1826449632&Signature=lSa5NRmCJs1yqLKfd~JT1YuCeOyt5jnD922beZ83UbhFM0zAi9MH-rDJ-e8c-xzWIVoPAY0zAJ2qkIo9Ff~smO4wIR7RlSKfCspuCp3q~UJhAs0PcGUa5xHpbiDPmjcNu7TCjVUqEmIX35lyHENl36NquCdXkqApXK-MAJnanmIbKevVaBfgt8ZOgQzEH4sg8~n3fEmmmeqNwjzfc2Gu46VN6T6jgSikHIu3aaU9w1UarrgE659mJiuQH-sINDmwrYaMc3053jYl0qoV4PlRQc9UaiXTPgwRoojNtZwiWr2JxnOv5hEPvkln66DknSHYxVHWjh1nTmktNo9tyw7dYQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-      "rating": "R",
-      "genres": [
-        "Mystery"
-      ],
-      "overview": "From Director Steven Soderbergh, BLACK BAG is a gripping spy drama about legendary intelligence agents George Woodhouse and his beloved wife Kathryn. When she is suspected of betraying the nation, ...",
-      "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0M5MTLMDHHYL8N4NTSF94IQ691?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "3.99 USD"
-        },
-        "hulu": {
-          "service": "hulu",
-          "serviceName": "Hulu",
-          "type": "subscription",
-          "link": "https://www.hulu.com/movie/black-bag-b5b40c2e-697a-4b69-b4db-be8d11c23448",
-          "quality": "uhd"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/black-bag/umc.cmc.3cqrp3l8k52szfzkxqkbzoqa6?playableId=tvs.sbd.9001%3A1798604604",
-          "quality": "uhd",
-          "price": "3.99 USD"
-        }
-      },
-      "last_checked": "2026-12-09T19:49:08.372639+00:00",
-      "runtime": 93,
-      "release_date": "2025-03-14"
     },
     {
       "title": "Real Genius",
@@ -2589,7 +2543,7 @@
           "link": "https://www.netflix.com/title/81028343"
         }
       },
-      "last_checked": "2026-12-05T15:00:43.130320+00:00",
+      "last_checked": "2026-12-12T21:24:48.503547+00:00",
       "season_count": 1,
       "episode_count": 4
     },
@@ -2615,9 +2569,15 @@
           "serviceName": "Netflix",
           "type": "subscription",
           "link": "https://www.netflix.com/title/80078037"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "subscription",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58b902d8-ce5b-0c91-ba80-b19951e39b65"
         }
       },
-      "last_checked": "2026-12-05T15:00:44.376653+00:00",
+      "last_checked": "2026-12-12T21:24:49.535248+00:00",
       "season_count": 1,
       "episode_count": 26
     },
@@ -2645,7 +2605,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-05T15:00:45.514902+00:00",
+      "last_checked": "2026-12-12T21:24:50.485787+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -2665,16 +2625,8 @@
         "Animation",
         "Comedy"
       ],
-      "overview": "Sing along with Branch and Poppy as they embark on an emotional journey to reunite his siblings and save his brother from a pair of pop-star villains.",
+      "overview": "After two box office blockbusters, the popular \"Trolls\" franchise returns for a highly anticipated third movie that will strike the perfect harmony. Anna Kendrick and Justin Timberlake return to st...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/trolls-band-together/umc.cmc.2bmeu6ga7thdfrxwd93knucrh?playableId=tvs.sbd.9001%3A1714838821",
-          "quality": "hd",
-          "price": "3.99 USD"
-        },
         "peacock": {
           "service": "peacock",
           "serviceName": "Peacock",
@@ -2686,12 +2638,20 @@
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0Q3MS7A4QUQMJWY0D8KVW1WF3Z?ref_=atv_dp",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0Q3MS7A4QUQMJWY0D8KVW1WF3Z?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "2.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/trolls-band-together/umc.cmc.2bmeu6ga7thdfrxwd93knucrh?playableId=tvs.sbd.9001%3A1714838821",
           "quality": "uhd",
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-05T15:00:46.085900+00:00",
+      "last_checked": "2026-12-12T21:24:51.014916+00:00",
       "runtime": 91,
       "release_date": "2023-11-17"
     },
@@ -2719,7 +2679,7 @@
           "link": "https://www.netflix.com/title/81276049"
         }
       },
-      "last_checked": "2026-12-05T15:00:46.462937+00:00",
+      "last_checked": "2026-12-12T21:24:51.356009+00:00",
       "runtime": 59,
       "release_date": "2021-10-01"
     },
@@ -2758,8 +2718,8 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-05T15:00:46.829381+00:00",
-      "runtime": 95,
+      "last_checked": "2026-12-12T21:24:51.767267+00:00",
+      "runtime": 94,
       "release_date": "2020-08-21"
     },
     {
@@ -2795,7 +2755,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-05T15:00:47.248629+00:00",
+      "last_checked": "2026-12-12T21:24:52.142249+00:00",
       "runtime": 76,
       "release_date": "2019-04-17"
     },
@@ -2815,7 +2775,7 @@
         "Animation",
         "Comedy"
       ],
-      "overview": "When the Primm family moves to New York City, their young son Josh struggles to adapt to his new school and new friends. All of that changes when he discovers Lyle —a singing crocodile who loves ba...",
+      "overview": "Follows the title reptile who lives in a house on East 88th Street in New York City. Lyle enjoys helping the Primm family with everyday chores and playing with the neighborhood kids but one neighbo...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -2841,7 +2801,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-05T15:00:47.664752+00:00",
+      "last_checked": "2026-12-12T21:24:52.486701+00:00",
       "runtime": 106,
       "release_date": "2022-10-07"
     },
@@ -2860,15 +2820,8 @@
         "Adventure",
         "Family"
       ],
-      "overview": "When her family moves, Ida transfers to a new school where the students are given magical animal companions and learn about the power of friendship.",
+      "overview": "Ida must transfer to a new school, where she soon realizes the students are unkind to each other. However, that all changes when a new teacher, Miss Cornfield, begins to educate them on the value o...",
       "streaming": {
-        "tubi": {
-          "service": "tubi",
-          "serviceName": "Tubi",
-          "type": "free",
-          "link": "https://tubitv.com/movies/100033317/school-of-magical-animals",
-          "quality": "hd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -2881,9 +2834,16 @@
           "type": "free",
           "link": "https://therokuchannel.roku.com/details/85c45a8e011a5968aff315c7dcd53017",
           "quality": "hd"
+        },
+        "tubi": {
+          "service": "tubi",
+          "serviceName": "Tubi",
+          "type": "free",
+          "link": "https://tubitv.com/movies/100033317/school-of-magical-animals",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-05T15:00:48.075585+00:00",
+      "last_checked": "2026-12-12T21:24:52.885853+00:00",
       "runtime": 93,
       "release_date": "2023-03-24"
     },
@@ -2911,7 +2871,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-05T15:00:48.657456+00:00",
+      "last_checked": "2026-12-12T21:24:53.433423+00:00",
       "runtime": 89,
       "release_date": "2024-04-22"
     },
@@ -2939,7 +2899,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-05T15:00:49.068450+00:00",
+      "last_checked": "2026-12-12T21:24:53.788764+00:00",
       "runtime": 77,
       "release_date": "2024-04-22"
     },
@@ -2959,7 +2919,7 @@
         "Animation",
         "Comedy"
       ],
-      "overview": "Harold embarks on an adventure with a purple crayon that can bring anything to life.",
+      "overview": "Inside of his book, adventurous Harold (Zachary Levi) can make anything come to life simply by drawing it. After he grows up and draws himself off the book's pages and into the physical world, Haro...",
       "streaming": {
         "hulu": {
           "service": "hulu",
@@ -2968,14 +2928,6 @@
           "link": "https://www.hulu.com/movie/harold-and-the-purple-crayon-cae0a85a-0f85-4116-9f71-9aaef9b00c80",
           "quality": "uhd"
         },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/harold-and-the-purple-crayon/umc.cmc.14od4d7iieq4rnvg3a3imaa45?playableId=tvs.sbd.9001%3A1757516758",
-          "quality": "hd",
-          "price": "3.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -2983,9 +2935,17 @@
           "link": "https://www.amazon.com/gp/video/detail/0NB8QGC6DG5QQHZ5J3DQN13H4W?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/harold-and-the-purple-crayon/umc.cmc.14od4d7iieq4rnvg3a3imaa45?playableId=tvs.sbd.9001%3A1757516758",
+          "quality": "uhd",
+          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-05T15:00:49.508810+00:00",
+      "last_checked": "2026-12-12T21:24:54.145356+00:00",
       "runtime": 90,
       "release_date": "2024-08-02"
     },
@@ -3005,23 +2965,23 @@
         "Adventure",
         "Comedy"
       ],
-      "overview": "Sonic races across the globe to stop evil genius Dr. Robotnik from achieving world domination.",
+      "overview": "The world needed a hero, we got a hedgehog. Powered with incredible speed, Sonic The Hedgehog, aka The Blue Blur, embraces his new home on Earth. That is, until he accidentally knocks out the power...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0GWHD9BUOIMVK3Q3TQPUNO38BY?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "3.99 USD"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/sonic-the-hedgehog/umc.cmc.6gkyrgaoool7s2u24tratknbi?playableId=tvs.sbd.9001%3A1496058930",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "4.99 USD"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0GWHD9BUOIMVK3Q3TQPUNO38BY?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "2.99 USD"
         },
         "paramount": {
           "service": "paramount",
@@ -3031,7 +2991,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-05T15:00:49.877804+00:00",
+      "last_checked": "2026-12-12T21:24:54.514355+00:00",
       "runtime": 98,
       "release_date": "2020-02-14"
     },
@@ -3069,7 +3029,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-05T15:00:50.256299+00:00",
+      "last_checked": "2026-12-12T21:24:54.860184+00:00",
       "runtime": 99,
       "release_date": "2020-01-25"
     },
@@ -3087,7 +3047,7 @@
       "genres": [
         "Documentary"
       ],
-      "overview": "There’s no place like home. Hosted by Will Smith, ONE STRANGE ROCK reveals the twists of fate that allow life to thrive on Earth.",
+      "overview": "From filmmaker Darren Aronofsky, producer Jane Root, and host Will Smith, One Strange Rock reveals the magical twists of fate that have allowed life to thrive only on Earth. This is a story told by...",
       "streaming": {
         "disney": {
           "service": "disney",
@@ -3101,7 +3061,7 @@
           "serviceName": "Prime Video",
           "type": "buy",
           "link": "https://www.amazon.com/gp/video/detail/0MVL2ARWLQ41SGLTLHAG1LXLXJ",
-          "quality": "sd"
+          "quality": "hd"
         },
         "apple": {
           "service": "apple",
@@ -3111,7 +3071,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-05T15:00:51.088783+00:00",
+      "last_checked": "2026-12-12T21:24:55.626956+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -3140,7 +3100,7 @@
           "price": "2.99 USD"
         }
       },
-      "last_checked": "2026-12-05T15:00:51.693717+00:00",
+      "last_checked": "2026-12-12T21:24:56.153742+00:00",
       "runtime": 72,
       "release_date": "2024-02-21"
     },
@@ -3159,8 +3119,15 @@
         "Adventure",
         "Animation"
       ],
-      "overview": "Shipwrecked and alone, Michael struggles to survive on a remote island, where hidden dangers, stark beauty, and an unexpected presence await.",
+      "overview": "A young boy and his family set off on a sailing trip of a lifetime. Excitement turns to terror when a violent storm erupts and Michael and his dog, Stella, are swept overboard. They are washed up o...",
       "streaming": {
+        "roku": {
+          "service": "roku",
+          "serviceName": "Roku",
+          "type": "free",
+          "link": "https://therokuchannel.roku.com/details/c5e604d90fe95155bb68f0337408fcb1",
+          "quality": "hd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -3173,16 +3140,9 @@
           "type": "free",
           "link": "https://tubitv.com/movies/100051804/kensuke-s-kingdom",
           "quality": "hd"
-        },
-        "roku": {
-          "service": "roku",
-          "serviceName": "Roku",
-          "type": "free",
-          "link": "https://therokuchannel.roku.com/details/c5e604d90fe95155bb68f0337408fcb1",
-          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-05T15:00:52.244968+00:00",
+      "last_checked": "2026-12-12T21:24:56.688608+00:00",
       "runtime": 84,
       "release_date": "2024-10-18"
     },
@@ -3202,7 +3162,7 @@
         "Adventure",
         "Animation"
       ],
-      "overview": "Tom Lee discovers he is part of a long lineage of magical protectors known as the Guardians. With guidance from the mythical tiger (Henry Golding) Hu, and the other Zodiac animal warriors, Tom trai...",
+      "overview": "After the death of his grandmother, Tom Lee discovers he is part of a long lineage of magical protectors known as the Guardians. With guidance from a mythical tiger named Hu and the other Zodiac an...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -3213,7 +3173,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-05T15:00:52.839591+00:00",
+      "last_checked": "2026-12-12T21:24:57.208880+00:00",
       "runtime": 83,
       "release_date": "2024-02-02"
     },
@@ -3468,7 +3428,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-05T15:00:53.712727+00:00",
+      "last_checked": "2026-12-12T21:24:58.036351+00:00",
       "season_count": 1,
       "episode_count": 6
     },
@@ -3483,7 +3443,7 @@
       "priority": {
         "dad-movie": 15
       },
-      "poster": "https://image.tmdb.org/t/p/w300/9usPcpMm8GhzkHIXqiklhPrflY3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg",
       "rating": "",
       "genres": [
         "Comedy",
@@ -3491,7 +3451,7 @@
       ],
       "overview": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to brin...",
       "streaming": {},
-      "last_checked": "2026-12-05T15:00:54.374129+00:00",
+      "last_checked": "2026-12-12T21:24:58.563464+00:00",
       "release_date": "2027-04-23"
     },
     {
@@ -3520,7 +3480,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-05T15:00:55.345747+00:00",
+      "last_checked": "2026-12-12T21:24:59.572816+00:00",
       "season_count": 4,
       "episode_count": 44,
       "watched_seasons": 4
@@ -3560,8 +3520,8 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-05T15:00:55.934782+00:00",
-      "runtime": 100,
+      "last_checked": "2026-12-12T21:25:00.102186+00:00",
+      "runtime": 97,
       "release_date": "1995-01-27"
     },
     {
@@ -3582,7 +3542,7 @@
         "Drama",
         "Romance"
       ],
-      "overview": "Jesse (Ethan Hawke) and Céline (Julie Delpy) first met in their twenties in BEFORE SUNRISE, reunited in their thirties in BEFORE SUNSET, and now, in BEFORE MIDNIGHT, they face the past, present and...",
+      "overview": "We meet Jesse and Celine nine years on in Greece. Almost two decades have passed since their first meeting on that train bound for Vienna.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -3593,7 +3553,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-05T15:00:56.708092+00:00",
+      "last_checked": "2026-12-12T21:25:00.456586+00:00",
       "runtime": 104,
       "release_date": "2013-06-14"
     },
@@ -3785,52 +3745,6 @@
       "last_checked": "2026-12-07T18:07:15.245871+00:00",
       "season_count": 3,
       "episode_count": 24
-    },
-    {
-      "title": "Toy Story 5",
-      "year": 2026,
-      "type": "movie",
-      "tmdb_id": "movie/1084244",
-      "lists": [
-        "family"
-      ],
-      "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/24600638/poster/vertical/en/240.jpg?Expires=1821375674&Signature=J500859-Ayvs7PwvPmT6YBoQ1y8J3bark9yAQviL4Sl9EUw2emomY~jhDlpcfG3dQjFBYFaAxqS1Gjyab~Mc~Ty3a022p4nfUihTBfMDGs2O7iyJvvhm8pRVZ-GD82uuzLB36KaFSLf8yPmPf1FocWthsheh~Z4R7SGH9m-RrNWoQ2jMn20TNpj5CDRlVmdiSgclUctDkVzdshqGL9smrNAhXgDbg6fIFfsn6OOt0WdxyNqnpyvTH3TvZiBdqRO8owWcmN2NcK2fx5cBHa3QF3TSqSvN3ek9Cq2CYaEcwEZrv9fL~qC9E5CNRcayW7CRjNIyXMYEiYwLmOAPQtZRTQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-      "rating": "PG",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy"
-      ],
-      "overview": "The toys are back in Disney and Pixar’s \"Toy Story 5,\" and this time it’s Toy meets Tech. Woody, Buzz, Jessie and the rest of the gang’s jobs are challenged when they come face-to-face with Lilypad...",
-      "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/toy-story-5/umc.cmc.1kglq78ta10an5gbdv55t7myw?playableId=tvs.sbd.9001%3A6791110621",
-          "quality": "hd",
-          "price": "5.99 USD"
-        },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-4a68b063-099b-452f-b428-b9b42be79b35",
-          "quality": "uhd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0KNYAG3INPNLW07GECG641G2I2?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "5.99 USD"
-        }
-      },
-      "last_checked": "2026-12-07T18:07:15.756012+00:00",
-      "runtime": 102,
-      "release_date": "2026-06-19"
     },
     {
       "title": "Klara and the Sun",

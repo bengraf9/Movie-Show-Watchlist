@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:25:00.456724+00:00",
+  "last_updated": "2026-12-13T20:44:30.316687+00:00",
   "country": "us",
   "items": [
     {
@@ -817,7 +817,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-06T15:00:39.730112+00:00",
+      "last_checked": "2026-12-13T20:44:16.573637+00:00",
       "season_count": 3,
       "episode_count": 39,
       "watched_seasons": 2
@@ -950,7 +950,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-06T15:00:41.161514+00:00",
+      "last_checked": "2026-12-13T20:44:17.784333+00:00",
       "season_count": 3,
       "episode_count": 33,
       "watched_seasons": 3
@@ -1455,20 +1455,27 @@
         "Comedy",
         "Romance"
       ],
-      "overview": "An honest, often hilarious window into a 21st-century American family spanning three generations.",
+      "overview": "Modern Family views three families through a documentary-style lens.",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "buy",
-          "link": "https://tv.apple.com/us/show/modern-family/umc.cmc.cmw0vccgg7hpwfa3wgvvu5q0",
-          "quality": "hd"
-        },
         "hulu": {
           "service": "hulu",
           "serviceName": "Hulu",
           "type": "subscription",
           "link": "https://www.hulu.com/series/modern-family-883c414c-34a3-4fcc-b50a-0ad5a184c977",
+          "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0IV5WZ6TUSCYEZLQCQFKSN3Z8B",
+          "quality": "hd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "buy",
+          "link": "https://tv.apple.com/us/show/modern-family/umc.cmc.cmw0vccgg7hpwfa3wgvvu5q0",
           "quality": "hd"
         },
         "peacock": {
@@ -1479,7 +1486,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-06T15:00:42.299304+00:00",
+      "last_checked": "2026-12-13T20:44:19.030539+00:00",
       "season_count": 11,
       "episode_count": 250
     },
@@ -1502,7 +1509,7 @@
       ],
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up ...",
       "streaming": {},
-      "last_checked": "2026-12-06T15:00:43.336079+00:00",
+      "last_checked": "2026-12-13T20:44:20.202866+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -1531,7 +1538,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-06T15:00:44.353375+00:00",
+      "last_checked": "2026-12-13T20:44:21.298535+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -1563,7 +1570,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-06T15:00:44.925882+00:00",
+      "last_checked": "2026-12-13T20:44:21.966023+00:00",
       "runtime": 96,
       "release_date": "1990-04-07"
     },
@@ -1585,16 +1592,8 @@
         "Animation",
         "Comedy"
       ],
-      "overview": "Retired balloon salesman Carl Fredrickson, part rascal and part dreamer, takes to the sky by tying thousands of balloons to his house. Unbeknownst to Carl, a young Wildnerness Explorer named Russel...",
+      "overview": "Carl Fredricksen, a retired balloon salesman, is part rascal, part dreamer who is ready for his last chance at high-flying excitement. Tying thousands of balloons to his house, Carl sets off to the...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0KIU948OY9VO8VMM4DJ5GFL95J?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "3.99 USD"
-        },
         "disney": {
           "service": "disney",
           "serviceName": "Disney+",
@@ -1602,16 +1601,24 @@
           "link": "https://www.disneyplus.com/browse/entity-f820c0a3-e646-4b75-8dd1-87f6d776c32b",
           "quality": "uhd"
         },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0TABLNPBTRG498WFPDZBLU256X?ref_=atv_dp",
+          "quality": "hd",
+          "price": "3.99 USD"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/up/umc.cmc.7hyl1e1p1ihe8aiij3fzjwwyc?playableId=tvs.sbd.9001%3A322447599",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:45.285486+00:00",
+      "last_checked": "2026-12-13T20:44:22.414145+00:00",
       "runtime": 96,
       "release_date": "2009-05-29"
     },
@@ -1633,16 +1640,8 @@
         "Animation",
         "Comedy"
       ],
-      "overview": "In this fun-filled, action-packed cosmic misadventure, Elio, a space fanatic with an active imagination, is beamed up to an interplanetary organization with members from galaxies far and wide. Mist...",
+      "overview": "For centuries, people have called out to the universe looking for answers. In this fun-filled, action-packed feature film from Disney and Pixar, the universe calls back! The cosmic misadventure int...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/elio/umc.cmc.2pwi96m6gp3ir1vvusjzyc0p4?playableId=tvs.sbd.9001%3A1829021601",
-          "quality": "hd",
-          "price": "5.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -1657,9 +1656,17 @@
           "type": "subscription",
           "link": "https://www.disneyplus.com/browse/entity-367ee1b6-1a50-413a-96f6-655175166f38",
           "quality": "uhd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/elio/umc.cmc.2pwi96m6gp3ir1vvusjzyc0p4?playableId=tvs.sbd.9001%3A1829021601",
+          "quality": "uhd",
+          "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:45.648235+00:00",
+      "last_checked": "2026-12-13T20:44:22.859799+00:00",
       "runtime": 98,
       "release_date": "2025-06-20"
     },
@@ -1691,7 +1698,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-06T15:00:46.043880+00:00",
+      "last_checked": "2026-12-13T20:44:23.322769+00:00",
       "runtime": 96,
       "release_date": "1990-04-07"
     },
@@ -1713,7 +1720,7 @@
         "Family",
         "Fantasy"
       ],
-      "overview": "Molly Mahoney is the awkward and insecure manager of Mr. Magorium's Wonder Emporium, the strangest, most fantastic, most wonderful toy store in the world. But when Mr. Magorium, the 243 year-old ec...",
+      "overview": "Mr. Magorium's Wonder Emporium is the strangest, most fantastic, most wonderful toy shop in the world. In fact, it's a magic toy shop and everything in it comes to life, including the shop itself. ...",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -1724,7 +1731,7 @@
           "price": "14.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:46.421735+00:00",
+      "last_checked": "2026-12-13T20:44:23.731548+00:00",
       "runtime": 90,
       "release_date": "2007-11-16"
     },
@@ -1746,7 +1753,7 @@
         "Comedy",
         "Crime"
       ],
-      "overview": "Kermit and the gang investigate when Miss Piggy is framed for burglary.",
+      "overview": "Stop the presses! The crime of the century has occurred, and investigative reporters Kermit, Fozzie and Gonzo are out to crack the case in this song-filled, star-studded extravaganza directed by th...",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -1772,7 +1779,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-06T15:00:46.783248+00:00",
+      "last_checked": "2026-12-13T20:44:24.177518+00:00",
       "runtime": 98,
       "release_date": "1981-06-26"
     },
@@ -1794,7 +1801,7 @@
         "Adventure",
         "Science Fiction"
       ],
-      "overview": "Young Han Solo and his gang of smugglers devise a plan to steal coaxium from the planet Kessel.",
+      "overview": "Buckle up for the ride of your life aboard the Millennium Falcon! Through a series of daring escapades, Han Solo befriends his mighty future copilot Chewbacca, forging a bond that will alter the fa...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -1804,23 +1811,23 @@
           "quality": "uhd",
           "price": "3.99 USD"
         },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/solo-a-star-wars-story/umc.cmc.1skhjjrps93jxwc8w45mc4yyj?playableId=tvs.sbd.9001%3A1382545660",
-          "quality": "hd",
-          "price": "3.99 USD"
-        },
         "disney": {
           "service": "disney",
           "serviceName": "Disney+",
           "type": "subscription",
           "link": "https://www.disneyplus.com/browse/entity-791bc772-d930-40c9-83ec-5ef85923573e",
           "quality": "uhd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/solo-a-star-wars-story/umc.cmc.1skhjjrps93jxwc8w45mc4yyj?playableId=tvs.sbd.9001%3A1382545660",
+          "quality": "uhd",
+          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:47.164508+00:00",
+      "last_checked": "2026-12-13T20:44:24.615589+00:00",
       "runtime": 134,
       "release_date": "2018-05-25"
     },
@@ -1849,7 +1856,7 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/abominable/umc.cmc.6jrpb1ce9hpllxklhnomuiipz?playableId=tvs.sbd.9001%3A1480468378",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         },
         "prime": {
@@ -1861,7 +1868,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:47.600471+00:00",
+      "last_checked": "2026-12-13T20:44:25.026448+00:00",
       "runtime": 97,
       "release_date": "2019-09-27"
     },
@@ -1883,7 +1890,7 @@
         "Comedy",
         "Drama"
       ],
-      "overview": "Prepare to be dazzled by the spectacular adaptation of Louis SacharÂ's acclaimed teen adventure Holes, featuring an all star cast including Sigourney Weaver, Jon Voight and Patricia Arquette. Wrong...",
+      "overview": "Walt Disney Pictures presents HOLES, the fun-filled adventure starring an amazing ensemble cast, including newcomer Shia LaBeouf and Sigourney Weaver (Galaxy Quest), Jon Voight (Pearl Harbor), Patr...",
       "streaming": {
         "netflix": {
           "service": "netflix",
@@ -1921,7 +1928,7 @@
           "link": "https://therokuchannel.roku.com/details/e174f1efbb935aa191af7de462328790"
         }
       },
-      "last_checked": "2026-12-06T15:00:48.091826+00:00",
+      "last_checked": "2026-12-13T20:44:25.444699+00:00",
       "runtime": 118,
       "release_date": "2003-04-18"
     },
@@ -1958,11 +1965,11 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/flow/umc.cmc.22galt2spi1jlic15bdjvf1mz?playableId=tvs.sbd.9001%3A1783709215",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:48.503388+00:00",
+      "last_checked": "2026-12-13T20:44:25.886239+00:00",
       "runtime": 85,
       "release_date": "2024-12-06"
     },
@@ -1984,7 +1991,7 @@
         "Adventure",
         "Science Fiction"
       ],
-      "overview": "As a new threat to the galaxy rises, Rey, a desert scavenger, and Finn, an ex-stormtrooper, must join Han Solo and Chewbacca to search for the one hope of restoring peace. Experience the motion pic...",
+      "overview": "Discover the complete story behind the film’s making in Secrets of The Force Awakens: A Cinematic Journey, revealed through in-depth footage and exclusive interviews with the actors and filmmakers ...",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -1994,20 +2001,20 @@
           "quality": "uhd",
           "price": "3.99 USD"
         },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/star-wars-the-force-awakens/umc.cmc.61i3yveu7xby4chfkqved19ka?playableId=tvs.sbd.9001%3A1063466898",
-          "quality": "hd",
-          "price": "3.99 USD"
-        },
         "disney": {
           "service": "disney",
           "serviceName": "Disney+",
           "type": "subscription",
           "link": "https://www.disneyplus.com/browse/entity-438ec2e9-a05c-4b01-84f4-18960b363868",
           "quality": "uhd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/star-wars-the-force-awakens/umc.cmc.61i3yveu7xby4chfkqved19ka?playableId=tvs.sbd.9001%3A1063466898",
+          "quality": "uhd",
+          "price": "3.99 USD"
         },
         "starz": {
           "service": "starz",
@@ -2017,7 +2024,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-06T15:00:48.882100+00:00",
+      "last_checked": "2026-12-13T20:44:26.307137+00:00",
       "runtime": 136,
       "release_date": "2015-12-18"
     },
@@ -2041,6 +2048,13 @@
       ],
       "overview": "In Lucasfilm’s Star Wars: The Last Jedi, the Skywalker saga continues as the heroes of The Force Awakens join the galactic legends in an epic adventure that unlocks new mysteries of the Force and s...",
       "streaming": {
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-4c622e6e-6237-44e7-9aaf-db94de0edc3b",
+          "quality": "uhd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -2049,23 +2063,16 @@
           "quality": "hd",
           "price": "3.99 USD"
         },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-50c1aff5-3051-4839-9ebf-e332c635e216",
-          "quality": "uhd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/star-wars-the-last-jedi/umc.cmc.7f19yhpg0i8vk8of1ydhs7g1v?playableId=tvs.sbd.9001%3A1316280891",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:49.244478+00:00",
+      "last_checked": "2026-12-13T20:44:26.728740+00:00",
       "runtime": 152,
       "release_date": "2017-12-15"
     },
@@ -2087,8 +2094,15 @@
         "Adventure",
         "Fantasy"
       ],
-      "overview": "In STAR WARS: THE RISE OF SKYWALKER, the riveting conclusion of the landmark Skywalker saga, new legends will be born—and the final battle for freedom is yet to come.",
+      "overview": "Lucasfilm and director J.J. Abrams join forces once more to take viewers on an epic journey to a galaxy far, far away with STAR WARS: THE RISE OF SKYWALKER. Experience the riveting conclusion of th...",
       "streaming": {
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-3183e62a-47d7-4df0-9e10-6315a56a3bb7",
+          "quality": "uhd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -2102,19 +2116,12 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/star-wars-the-rise-of-skywalker/umc.cmc.71hlilqgd8utz8c4nlpl6ol7m?playableId=tvs.sbd.9001%3A1490359713",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "5.99 USD"
-        },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-3183e62a-47d7-4df0-9e10-6315a56a3bb7",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-06T15:00:49.653482+00:00",
-      "runtime": 142,
+      "last_checked": "2026-12-13T20:44:27.155649+00:00",
+      "runtime": 141,
       "release_date": "2019-12-20"
     },
     {
@@ -2157,12 +2164,12 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/inside-out/umc.cmc.e8rnwzv7klnnt9d5gq9m45nv?playableId=tvs.sbd.9001%3A999607190",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:50.017265+00:00",
-      "runtime": 95,
+      "last_checked": "2026-12-13T20:44:27.633431+00:00",
+      "runtime": 91,
       "release_date": "2015-06-19"
     },
     {
@@ -2200,7 +2207,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:50.386053+00:00",
+      "last_checked": "2026-12-13T20:44:28.175446+00:00",
       "runtime": 84,
       "release_date": "1993-02-12"
     },
@@ -2222,8 +2229,15 @@
         "Adventure",
         "Animation"
       ],
-      "overview": "Walt Disney Animation Studios’ original action-packed comedy adventure, Strange World, introduces us to three generations of the legendary Clade family as they attempt to band together and navigate...",
+      "overview": "Walt Disney Animation Studios’ original action-packed comedy adventure, “Strange World,” introduces us to three generations of the legendary Clade family as they attempt to band together and naviga...",
       "streaming": {
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-30c7bfa8-63f8-4bfe-b257-e64fa816c8da",
+          "quality": "uhd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -2237,18 +2251,11 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/strange-world/umc.cmc.3shrkgkhsjs1ypmfvag6fwmlw?playableId=tvs.sbd.9001%3A1657659907",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
-        },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-30c7bfa8-63f8-4bfe-b257-e64fa816c8da",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-06T15:00:50.806206+00:00",
+      "last_checked": "2026-12-13T20:44:28.581800+00:00",
       "runtime": 102,
       "release_date": "2022-11-23"
     },
@@ -2269,7 +2276,7 @@
         "Adventure",
         "Comedy"
       ],
-      "overview": "Fresh out od drama school, Kermit, Fozzie Bear and the entire cast of Kermit's musical - Manhattan Melodies - head for the Big Apple with plans to turn their small play into a broadway hit! All the...",
+      "overview": "Kermit and company try to take their variety show to Broadway. Meanwhile, Miss Piggy grows jealous of a friendly waitress.",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -2280,7 +2287,7 @@
           "price": "2.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:51.261839+00:00",
+      "last_checked": "2026-12-13T20:44:29.019732+00:00",
       "runtime": 90,
       "release_date": "1984-07-13"
     },
@@ -2302,7 +2309,7 @@
         "Comedy",
         "Family"
       ],
-      "overview": "In an out-of-this-world Muppet caper, Gonzo attempts to find his long-lost family, assisted by Kermit, Fozzie, and the rest of the gang. (1999)(84 mins)",
+      "overview": "After learning of his origins, Gonzo must decide whether to seek out his own kind or stay with his friends.",
       "streaming": {
         "prime": {
           "service": "prime",
@@ -2313,7 +2320,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:51.638514+00:00",
+      "last_checked": "2026-12-13T20:44:29.436663+00:00",
       "runtime": 84,
       "release_date": "1999-07-14"
     },
@@ -2344,23 +2351,23 @@
           "quality": "uhd",
           "price": "4.99 USD"
         },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/8-bit-christmas/umc.cmc.73z3l84b8o1irv4b7rqtjwkgp?playableId=tvs.sbd.9001%3A1594733564",
-          "quality": "hd",
-          "price": "4.99 USD"
-        },
         "hbo": {
           "service": "hbo",
           "serviceName": "HBO Max",
           "type": "subscription",
           "link": "https://play.hbomax.com/movie/01d3fe24-a0ec-432f-bdd5-4c513472b528",
           "quality": "uhd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/8-bit-christmas/umc.cmc.73z3l84b8o1irv4b7rqtjwkgp?playableId=tvs.sbd.9001%3A1594733564",
+          "quality": "uhd",
+          "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:52.006193+00:00",
+      "last_checked": "2026-12-13T20:44:29.864126+00:00",
       "runtime": 97,
       "release_date": "2021-11-24"
     },
@@ -2382,15 +2389,14 @@
         "Family",
         "Fantasy"
       ],
-      "overview": "In this breathtaking live-action reimagining of the beloved animated musical classic, a spirited young mermaid must follow her heart. She makes a deal with an evil sea witch that allows her to expe...",
+      "overview": "“The Little Mermaid” is visionary filmmaker Rob Marshall’s live-action reimagining of Disney’s beloved animated musical classic, the story of Ariel, a beautiful and spirited young mermaid with a th...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/the-little-mermaid/umc.cmc.gto5t9phvu7dpajarqglrfmh?playableId=tvs.sbd.9001%3A1694118353",
-          "quality": "hd",
-          "price": "3.99 USD"
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-50d2a9c6-3c88-4329-8ba8-29f87d8ee3b1",
+          "quality": "uhd"
         },
         "prime": {
           "service": "prime",
@@ -2400,15 +2406,16 @@
           "quality": "uhd",
           "price": "3.99 USD"
         },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-50d2a9c6-3c88-4329-8ba8-29f87d8ee3b1",
-          "quality": "uhd"
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/the-little-mermaid/umc.cmc.gto5t9phvu7dpajarqglrfmh?playableId=tvs.sbd.9001%3A1694118353",
+          "quality": "uhd",
+          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-06T15:00:52.414938+00:00",
+      "last_checked": "2026-12-13T20:44:30.316362+00:00",
       "runtime": 140,
       "release_date": "2023-05-26"
     },

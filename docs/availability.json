@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T20:44:30.316687+00:00",
+  "last_updated": "2026-12-15T00:08:59.715382+00:00",
   "country": "us",
   "items": [
     {
@@ -3579,14 +3579,14 @@
       "genres": [
         "Comedy"
       ],
-      "overview": "Set on a college campus centering on an author's complicated relationship with his daughter.",
+      "overview": "​​From Bill Lawrence (Shrinking, HBO Max's Clone High) and Matt Tarses (Scrubs, The Goldbergs), this comedy series centers on successful author Greg Russo (Steve Carrell) as he arrives at Ludlow Co...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0HHK0IZHHNXN9OKTM071KVICX0",
-          "quality": "hd"
+        "hbo": {
+          "service": "hbo",
+          "serviceName": "HBO Max",
+          "type": "subscription",
+          "link": "https://play.hbomax.com/show/c775cd23-a526-4c5f-a34c-30e831edf6e4",
+          "quality": "uhd"
         },
         "apple": {
           "service": "apple",
@@ -3595,15 +3595,15 @@
           "link": "https://tv.apple.com/us/show/rooster/umc.cmc.6r73tybdwwc0dpd1jvffj70q6",
           "quality": "hd"
         },
-        "hbo": {
-          "service": "hbo",
-          "serviceName": "HBO Max",
-          "type": "subscription",
-          "link": "https://play.hbomax.com/show/c775cd23-a526-4c5f-a34c-30e831edf6e4",
-          "quality": "uhd"
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0HHK0IZHHNXN9OKTM071KVICX0",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-07T18:07:11.536735+00:00",
+      "last_checked": "2026-12-15T00:08:48.329510+00:00",
       "season_count": 1,
       "episode_count": 10,
       "watched_seasons": 1
@@ -3633,7 +3633,7 @@
           "link": "https://www.netflix.com/title/81758849"
         }
       },
-      "last_checked": "2026-12-07T18:07:12.511962+00:00",
+      "last_checked": "2026-12-15T00:08:49.771352+00:00",
       "season_count": 1,
       "episode_count": 8,
       "watched_seasons": 1
@@ -3664,7 +3664,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-07T18:07:13.402970+00:00",
+      "last_checked": "2026-12-15T00:08:50.798567+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -3683,7 +3683,7 @@
         "Drama",
         "History"
       ],
-      "overview": "2008 TV mini-series portraying the lives of John Adams (Paul Giamatti), the first Vice President and second President of the United States and his wife Abigail (Laura Kinney). Set during and after ...",
+      "overview": "Executive produced by Tom Hanks and Gary Goetzman, this epic miniseries event profiles one of America's Founding Fathers as he guides his country through the uncertainty of its first tumultuous years.",
       "streaming": {
         "hbo": {
           "service": "hbo",
@@ -3706,7 +3706,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-07T18:07:14.295464+00:00",
+      "last_checked": "2026-12-15T00:08:51.800692+00:00",
       "season_count": 1,
       "episode_count": 7
     },
@@ -3749,7 +3749,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-07T18:07:15.245871+00:00",
+      "last_checked": "2026-12-15T00:08:52.898631+00:00",
       "season_count": 3,
       "episode_count": 24
     },
@@ -3773,13 +3773,21 @@
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
-          "type": "buy",
+          "type": "rent",
           "link": "https://www.amazon.com/gp/video/detail/0H5ZUWNLPEIQZIMPM2ZCJGJ2S6?ref_=atv_dp",
           "quality": "uhd",
-          "price": "14.99 USD"
+          "price": "9.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/klara-and-the-sun/umc.cmc.2yvc7n3zexxmzqe6ss6elncrt?playableId=tvs.sbd.9001%3A6820325770",
+          "quality": "uhd",
+          "price": "9.99 USD"
         }
       },
-      "last_checked": "2026-12-07T18:07:16.104416+00:00",
+      "last_checked": "2026-12-15T00:08:53.535351+00:00",
       "runtime": 116,
       "release_date": "2026-10-23"
     },
@@ -3801,7 +3809,7 @@
       ],
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch ...",
       "streaming": {},
-      "last_checked": "2026-12-07T18:07:16.446932+00:00",
+      "last_checked": "2026-12-15T00:08:53.912321+00:00",
       "release_date": "2026-11-25",
       "runtime": 103
     },
@@ -3823,7 +3831,7 @@
       ],
       "overview": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco, a ruthless...",
       "streaming": {},
-      "last_checked": "2026-12-07T18:07:16.964065+00:00",
+      "last_checked": "2026-12-15T00:08:54.504376+00:00",
       "release_date": "2027-03-05"
     },
     {
@@ -3844,14 +3852,6 @@
       ],
       "overview": "Illumination expands its joyful Minions universe with a riotous chapter featuring all-new characters in the biggest global animated franchise in history. This is the rambunctious, ridiculous and to...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/minions--monsters/umc.cmc.32e1ob3wfgxzlephbejpyvycu?playableId=tvs.sbd.9001%3A6779829484",
-          "quality": "hd",
-          "price": "5.99 USD"
-        },
         "peacock": {
           "service": "peacock",
           "serviceName": "Peacock",
@@ -3866,9 +3866,17 @@
           "link": "https://www.amazon.com/gp/video/detail/0Q3VAOUAIPMBYOV70KCJTSNZ6O?ref_=atv_dp",
           "quality": "uhd",
           "price": "5.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/minions--monsters/umc.cmc.32e1ob3wfgxzlephbejpyvycu?playableId=tvs.sbd.9001%3A6779829484",
+          "quality": "uhd",
+          "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-07T18:07:17.474863+00:00",
+      "last_checked": "2026-12-15T00:08:55.057493+00:00",
       "runtime": 90,
       "release_date": "2026-07-01"
     },
@@ -3897,7 +3905,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-07T18:07:18.206632+00:00",
+      "last_checked": "2026-12-15T00:08:55.876421+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -3926,7 +3934,7 @@
           "link": "https://www.netflix.com/title/81750702"
         }
       },
-      "last_checked": "2026-12-07T18:07:19.148867+00:00",
+      "last_checked": "2026-12-15T00:08:56.991166+00:00",
       "season_count": 2,
       "episode_count": 16,
       "watched_seasons": 2
@@ -3946,7 +3954,7 @@
         "Comedy",
         "Romance"
       ],
-      "overview": "All Nikki and Jason want is a baby—the one thing they can’t have. So they decide to adopt. With their dysfunctional friends, dramatic relatives, and chaotic lives, will the couple succeed in buildi...",
+      "overview": "Nikki and Jason face new parenting challenges in this heartfelt family comedy.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -3956,7 +3964,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-07T18:07:20.063751+00:00",
+      "last_checked": "2026-12-15T00:08:58.009715+00:00",
       "season_count": 5,
       "episode_count": 40
     },
@@ -4005,7 +4013,7 @@
       ],
       "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic int...",
       "streaming": {},
-      "last_checked": "2026-12-07T18:07:20.576719+00:00",
+      "last_checked": "2026-12-15T00:08:58.573951+00:00",
       "release_date": "2026-10-07",
       "runtime": 105
     },
@@ -4055,7 +4063,7 @@
       ],
       "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring...",
       "streaming": {},
-      "last_checked": "2026-12-07T18:07:21.090383+00:00",
+      "last_checked": "2026-12-15T00:08:59.149478+00:00",
       "release_date": "2027-02-12"
     },
     {
@@ -4083,7 +4091,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-07T18:07:21.599199+00:00",
+      "last_checked": "2026-12-15T00:08:59.715342+00:00",
       "runtime": 130,
       "release_date": "2026-10-24"
     }

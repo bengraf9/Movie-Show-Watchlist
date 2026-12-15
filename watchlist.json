@@ -836,20 +836,6 @@
     "release_date": "1999-07-14"
   },
   {
-    "title": "8-Bit Christmas",
-    "year": 2021,
-    "type": "movie",
-    "lists": [
-      "family"
-    ],
-    "priority": {
-      "family-movie": 26
-    },
-    "tmdb_id": "movie/802217",
-    "rating": "PG",
-    "release_date": "2021-11-24"
-  },
-  {
     "title": "The Little Mermaid",
     "year": 2023,
     "type": "movie",
@@ -1398,5 +1384,14 @@
     "year": 2026,
     "rating": "R",
     "release_date": "2026-10-24"
+  },
+  {
+    "title": "The Lord of the Rings: The Hunt for Gollum",
+    "type": "movie",
+    "lists": [
+      "dad"
+    ],
+    "tmdb_id": "movie/1090869",
+    "year": 2027
   }
 ]

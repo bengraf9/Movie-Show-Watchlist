@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:08:59.715382+00:00",
+  "last_updated": "2026-12-16T01:48:23.931744+00:00",
   "country": "us",
   "items": [
     {
@@ -2325,53 +2325,6 @@
       "release_date": "1999-07-14"
     },
     {
-      "title": "8-Bit Christmas",
-      "year": 2021,
-      "type": "movie",
-      "tmdb_id": "movie/802217",
-      "lists": [
-        "family"
-      ],
-      "priority": {
-        "family-movie": 26
-      },
-      "poster": "https://cdn.movieofthenight.com/show/14936/poster/vertical/en/240.jpg?Expires=1819904369&Signature=KeuOlz-~3yhp2khwlunXQ3Bd6nuzgZRmXDYZPHmso7K54DMryBTtoId0WXnXldQgT61LthVJ5CoYABDrh~RIovtY8XG7zGyQAoLawO8bd1d8qYv1Yz82L4qH-qeHcHE8bQYhgCxAv1gg7adLJl6YIEWDfYvN6LpLXXHxzwgBAEDNLAu2ZsxKVpGAKsGHiYLgqJ4WC~lkP0Ep2~Zb-JEgEsQyIfG1T9V9MXbGWSRGU1r3lq1CL8XSW-13rQIzURU5w-6Nyi2oWlLfHNQe8HtSNDH1Jacs7VF4CFjDml7JF4rvAJiz6C2MZIoZg3T42CLvUUFQIzGd-wQsz2DAT43MXw__&Key-Pair-Id=KK4HN3OO4AT5R",
-      "rating": "PG",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "overview": "A humorous and heartfelt look back at the adventures of childhood. Set in suburban Chicago in the late 1980s, the story centers on ten‐year‐old Jake Doyle’s (Fegley) herculean quest to get the late...",
-      "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0FCO4Z9G8KI4R1CXC5E3Y3F46Z?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "4.99 USD"
-        },
-        "hbo": {
-          "service": "hbo",
-          "serviceName": "HBO Max",
-          "type": "subscription",
-          "link": "https://play.hbomax.com/movie/01d3fe24-a0ec-432f-bdd5-4c513472b528",
-          "quality": "uhd"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/8-bit-christmas/umc.cmc.73z3l84b8o1irv4b7rqtjwkgp?playableId=tvs.sbd.9001%3A1594733564",
-          "quality": "uhd",
-          "price": "4.99 USD"
-        }
-      },
-      "last_checked": "2026-12-13T20:44:29.864126+00:00",
-      "runtime": 97,
-      "release_date": "2021-11-24"
-    },
-    {
       "title": "The Little Mermaid",
       "year": 2023,
       "type": "movie",
@@ -4094,6 +4047,27 @@
       "last_checked": "2026-12-15T00:08:59.715342+00:00",
       "runtime": 130,
       "release_date": "2026-10-24"
+    },
+    {
+      "title": "The Lord of the Rings: The Hunt for Gollum",
+      "year": 2027,
+      "type": "movie",
+      "tmdb_id": "movie/1090869",
+      "lists": [
+        "dad"
+      ],
+      "priority": {},
+      "poster": "https://image.tmdb.org/t/p/w300/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
+      "rating": "",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "overview": "Set between The Hobbit and The Lord of the Rings trilogies, Strider and Gandalf search for the corrupted Hobbit Gollum to learn more information about Bilbo Baggins' ring.",
+      "streaming": {},
+      "last_checked": "2026-12-16T01:48:23.735478+00:00",
+      "runtime": 192,
+      "release_date": "2027-12-17"
     }
   ]
 }

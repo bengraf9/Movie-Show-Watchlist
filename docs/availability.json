@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T16:35:15.744116+00:00",
+  "last_updated": "2026-12-17T12:13:23.666591+00:00",
   "country": "us",
   "items": [
     {
@@ -46,14 +46,6 @@
       ],
       "overview": "Hank is stranded on a deserted island and given up all hope. Everything changes when a corpse named Manny washes ashore. The two become fast friends, and go on an epic adventure to bring Hank back ...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/swiss-army-man/umc.cmc.6bo2uwa3ktpxhxx4pg3qsczi6?playableId=tvs.sbd.9001%3A1120876026",
-          "quality": "uhd",
-          "price": "3.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -67,9 +59,17 @@
           "serviceName": "Netflix",
           "type": "subscription",
           "link": "https://www.netflix.com/title/80097389"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/swiss-army-man/umc.cmc.6bo2uwa3ktpxhxx4pg3qsczi6?playableId=tvs.sbd.9001%3A1120876026",
+          "quality": "uhd",
+          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-09T19:49:02.524551+00:00",
+      "last_checked": "2026-12-17T12:12:56.400154+00:00",
       "runtime": 97,
       "release_date": "2016-07-01"
     },
@@ -109,7 +109,7 @@
           "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-12-09T19:49:03.009695+00:00",
+      "last_checked": "2026-12-17T12:12:57.221453+00:00",
       "runtime": 94,
       "release_date": "1987-04-17"
     },
@@ -157,6 +157,13 @@
       ],
       "overview": "THE LIFE OF CHUCK is the tale of a seemingly unremarkable man called Charles Kranz (Tom Hiddleston). Told in reverse order, Chuck's life story unfolds over three chapters, reminding us that even th...",
       "streaming": {
+        "hulu": {
+          "service": "hulu",
+          "serviceName": "Hulu",
+          "type": "subscription",
+          "link": "https://www.hulu.com/movie/the-life-of-chuck-aa6086a7-681c-47c3-8f3f-1461e60afffc",
+          "quality": "uhd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -172,16 +179,9 @@
           "link": "https://tv.apple.com/us/movie/the-life-of-chuck/umc.cmc.68ijj0xcn2bzwkt7tua8pqz5z?playableId=tvs.sbd.9001%3A1811679810",
           "quality": "uhd",
           "price": "4.99 USD"
-        },
-        "hulu": {
-          "service": "hulu",
-          "serviceName": "Hulu",
-          "type": "subscription",
-          "link": "https://www.hulu.com/movie/the-life-of-chuck-aa6086a7-681c-47c3-8f3f-1461e60afffc",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-09T19:49:03.456714+00:00",
+      "last_checked": "2026-12-17T12:12:58.081116+00:00",
       "runtime": 110,
       "release_date": "2025-06-13"
     },
@@ -201,15 +201,13 @@
       "genres": [
         "Drama"
       ],
-      "overview": "Inspired by Steven Spielberg’s own childhood, rediscover the magic of movies in The Fabelmans, a coming-of-age story about a young man uncovering a shattering family secret and the power of film an...",
+      "overview": "Rediscover the magic of movies in Steven Spielberg's coming-of-age story about a young man's love of film and the power it has to reveal the truth in ourselves and others.",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0R5M89EX4U1ZPCJKFMDYU4SFEF?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "3.99 USD"
+        "netflix": {
+          "service": "netflix",
+          "serviceName": "Netflix",
+          "type": "subscription",
+          "link": "https://www.netflix.com/title/81602896"
         },
         "apple": {
           "service": "apple",
@@ -219,15 +217,16 @@
           "quality": "uhd",
           "price": "3.99 USD"
         },
-        "peacock": {
-          "service": "peacock",
-          "serviceName": "Peacock",
-          "type": "subscription",
-          "link": "https://www.peacocktv.com/watch/asset/movies/the-fabelmans/2a5217ac-bb12-3e04-8867-f88ae97c4660",
-          "quality": "uhd"
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0R5M89EX4U1ZPCJKFMDYU4SFEF?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-09T19:49:03.908760+00:00",
+      "last_checked": "2026-12-17T12:12:58.903662+00:00",
       "runtime": 150,
       "release_date": "2022-11-23"
     },
@@ -282,17 +281,8 @@
         "Fantasy"
       ],
       "overview": "A wacky TV weatherman loses his job after taking off yet another weekend - after all, he figures, L.A. weather never changes, does it? His personal life is a mess too, his relationship with his lon...",
-      "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0IMN0EAZL047C4MTV9C2BUUCD5?ref_=atv_dp",
-          "quality": "hd",
-          "price": "3.99 USD"
-        }
-      },
-      "last_checked": "2026-12-09T19:49:04.419196+00:00",
+      "streaming": {},
+      "last_checked": "2026-12-17T12:12:59.655251+00:00",
       "runtime": 91,
       "release_date": "1991-02-08"
     },
@@ -315,7 +305,7 @@
       ],
       "overview": "Political pundits mistake an illiterate gardener for a media genius and turn him into a national hero.",
       "streaming": {},
-      "last_checked": "2026-12-09T19:49:04.844063+00:00",
+      "last_checked": "2026-12-17T12:13:00.398540+00:00",
       "runtime": 124,
       "release_date": "1979-12-19"
     },
@@ -336,8 +326,15 @@
         "Action",
         "Adventure"
       ],
-      "overview": "An epic that details the chequered rise and fall of French Emperor Napoleon Bonaparte and his relentless journey to power through the prism of his addictive, volatile relationship with his wife, Jo...",
+      "overview": "Napoleon is a spectacle-filled action epic that details the checkered rise and fall of the iconic French Emperor Napoleon Bonaparte, played by Oscar®-winner Joaquin Phoenix (Best Actor, Joker, 2020).",
       "streaming": {
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "subscription",
+          "link": "https://tv.apple.com/us/movie/napoleon/umc.cmc.25k80oxl3vo69c8rimk8v81s1?playableId=tvs.sbd.4000%3AA0064201001",
+          "quality": "uhd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -345,16 +342,9 @@
           "link": "https://www.amazon.com/gp/video/detail/0GKJ06SJM9QAGM8UCSBTK6N4BH?ref_=atv_dp",
           "quality": "uhd",
           "price": "12.99 USD"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "subscription",
-          "link": "https://tv.apple.com/us/movie/napoleon-the-directors-cut/umc.cmc.gtk0q9t2mapcjs75d31vvrs2?playableId=tvs.sbd.4000%3AA0064201002",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-09T19:49:05.317965+00:00",
+      "last_checked": "2026-12-17T12:13:01.226922+00:00",
       "runtime": 158,
       "release_date": "2023-11-22"
     },
@@ -393,7 +383,7 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-09T19:49:05.757690+00:00",
+      "last_checked": "2026-12-17T12:13:02.045335+00:00",
       "runtime": 106,
       "release_date": "2024-03-08"
     },
@@ -416,19 +406,11 @@
       ],
       "overview": "The band reunite after a 15-year break for one final concert.",
       "streaming": {
-        "hbo": {
-          "service": "hbo",
-          "serviceName": "HBO Max",
+        "netflix": {
+          "service": "netflix",
+          "serviceName": "Netflix",
           "type": "subscription",
-          "link": "https://play.hbomax.com/movie/f3bf7c8f-1c44-4a35-9bb2-8f583c5e90bb"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0QX9MSTQ5UTFHCQBXO7E8AX24M?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "4.99 USD"
+          "link": "https://www.netflix.com/title/82064525"
         },
         "apple": {
           "service": "apple",
@@ -439,7 +421,7 @@
           "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-12-09T19:49:06.203365+00:00",
+      "last_checked": "2026-12-17T12:13:02.833589+00:00",
       "runtime": 83,
       "release_date": "2025-09-12"
     },
@@ -475,11 +457,11 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/to-kill-a-mockingbird/umc.cmc.4gv4yhd3qrt6e4vdg7whlq3n4?playableId=tvs.sbd.9001%3A283068031",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-09T19:49:06.613114+00:00",
+      "last_checked": "2026-12-17T12:13:03.667968+00:00",
       "runtime": 129,
       "release_date": "1963-03-16"
     },
@@ -502,14 +484,6 @@
       ],
       "overview": "A struggling salesman and lonely teacher escape into a fantasy world of Depression-era music, only to be confronted by the crushing weight of reality.",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0RV4BHVKN4HY8PM9MNGAC0S7SB?ref_=atv_dp",
-          "quality": "hd",
-          "price": "3.99 USD"
-        },
         "roku": {
           "service": "roku",
           "serviceName": "Roku",
@@ -525,7 +499,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-09T19:49:07.029258+00:00",
+      "last_checked": "2026-12-17T12:13:04.390990+00:00",
       "runtime": 107,
       "release_date": "1982-01-01"
     },
@@ -572,7 +546,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-09T19:49:07.502023+00:00",
+      "last_checked": "2026-12-17T12:13:05.525395+00:00",
       "runtime": 98,
       "release_date": "2024-06-21"
     },
@@ -652,7 +626,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-09T19:49:07.949994+00:00",
+      "last_checked": "2026-12-17T12:13:06.318474+00:00",
       "runtime": 114,
       "release_date": "2013-12-25"
     },
@@ -784,7 +758,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-09T19:49:09.355545+00:00",
+      "last_checked": "2026-12-17T12:13:08.356066+00:00",
       "season_count": 2,
       "episode_count": 24,
       "watched_seasons": 1
@@ -847,7 +821,7 @@
           "link": "https://www.netflix.com/title/81122572"
         }
       },
-      "last_checked": "2026-12-09T19:49:10.558932+00:00",
+      "last_checked": "2026-12-17T12:13:10.141339+00:00",
       "season_count": 1,
       "episode_count": 3,
       "watched_seasons": 1
@@ -917,7 +891,7 @@
           "link": "https://www.netflix.com/title/81677257"
         }
       },
-      "last_checked": "2026-12-09T19:49:11.881445+00:00",
+      "last_checked": "2026-12-17T12:13:12.495296+00:00",
       "season_count": 2,
       "episode_count": 16,
       "watched_seasons": 2
@@ -997,7 +971,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-09T19:49:13.030987+00:00",
+      "last_checked": "2026-12-17T12:13:14.423068+00:00",
       "season_count": 4,
       "episode_count": 40
     },
@@ -1025,15 +999,14 @@
           "service": "paramount",
           "serviceName": "Paramount+",
           "type": "subscription",
-          "link": "https://www.paramountplus.com/shows/star-trek-picard/",
-          "quality": "hd"
+          "link": "https://www.paramountplus.com/shows/star-trek-picard/"
         },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "buy",
           "link": "https://www.amazon.com/gp/video/detail/0S4PHJ50UWJJMEE08SOKDCOI6E",
-          "quality": "uhd"
+          "quality": "sd"
         },
         "apple": {
           "service": "apple",
@@ -1043,7 +1016,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-09T19:49:14.205634+00:00",
+      "last_checked": "2026-12-17T12:13:16.451536+00:00",
       "season_count": 3,
       "episode_count": 30
     },
@@ -1147,13 +1120,6 @@
           "link": "https://tv.apple.com/us/show/american-gods/umc.cmc.4o7hf0qe1ezickgfxxeppolqr",
           "quality": "hd"
         },
-        "roku": {
-          "service": "roku",
-          "serviceName": "Roku",
-          "type": "free",
-          "link": "https://therokuchannel.roku.com/details/61c636a6f9c959adbdcc0053c6e18597",
-          "quality": "hd"
-        },
         "tubi": {
           "service": "tubi",
           "serviceName": "Tubi",
@@ -1166,9 +1132,16 @@
           "serviceName": "Prime Video",
           "type": "subscription",
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.becfe3bb-aa35-4994-86b4-dbe233da0e7a"
+        },
+        "roku": {
+          "service": "roku",
+          "serviceName": "Roku",
+          "type": "free",
+          "link": "https://app.roku.com/details/61c636a6f9c959adbdcc0053c6e18597",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-09T19:49:15.487810+00:00",
+      "last_checked": "2026-12-17T12:13:18.777055+00:00",
       "season_count": 3,
       "episode_count": 26
     },
@@ -1188,7 +1161,7 @@
       "genres": [
         "Comedy"
       ],
-      "overview": "The documentary crew from Dunder Mifflin’s Scranton branch discovers a struggling Midwestern newspaper and the publisher trying to revive it.",
+      "overview": "A documentary crew follow a historic Midwestern newspaper and the publisher trying to revive it.",
       "streaming": {
         "peacock": {
           "service": "peacock",
@@ -1212,7 +1185,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-09T19:49:16.844902+00:00",
+      "last_checked": "2026-12-17T12:13:21.235350+00:00",
       "season_count": 2,
       "episode_count": 20
     },
@@ -1239,13 +1212,6 @@
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/community/umc.cmc.4nernxq22u93vwrjpt6kfk3m5",
-          "quality": "sd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0RZDRR4YJ51TRS4ISXB1JC1KTR",
           "quality": "hd"
         },
         "hulu": {
@@ -1253,6 +1219,13 @@
           "serviceName": "Hulu",
           "type": "subscription",
           "link": "https://www.hulu.com/series/community-200c56d4-124c-41a1-b7d2-688f86f432bf",
+          "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0RZDRR4YJ51TRS4ISXB1JC1KTR",
           "quality": "hd"
         },
         "peacock": {
@@ -1263,7 +1236,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-09T19:49:18.032013+00:00",
+      "last_checked": "2026-12-17T12:13:23.418982+00:00",
       "season_count": 6,
       "episode_count": 110
     },

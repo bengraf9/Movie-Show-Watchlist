@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T12:13:23.666591+00:00",
+  "last_updated": "2026-12-18T11:51:49.622969+00:00",
   "country": "us",
   "items": [
     {
@@ -3128,6 +3128,13 @@
       ],
       "overview": "Long ago, humans and dragons lived together harmoniously in the world of Kumandra. But when evil threatened the land, the dragons sacrificed themselves to save humanity. Now, 500 years later, lone ...",
       "streaming": {
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-72aceacd-23df-4fc2-89fb-0b9595a764ca",
+          "quality": "uhd"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -3143,16 +3150,9 @@
           "link": "https://www.amazon.com/gp/video/detail/0FBFRB46ZO50J8MEMCJK7TWOGM?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
-        },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-72aceacd-23df-4fc2-89fb-0b9595a764ca",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-10T21:46:22.582297+00:00",
+      "last_checked": "2026-12-18T11:51:45.204637+00:00",
       "runtime": 107,
       "release_date": "2021-03-05"
     },
@@ -3171,7 +3171,7 @@
         "Adventure",
         "Family"
       ],
-      "overview": "In a world where people collect Pokémon to do battle, a boy comes across an intelligent talking Pikachu who seeks to be a detective.",
+      "overview": "When ace detective Harry Goodman goes mysteriously missing, his son Tim (Justice Smith) embarks on a journey to find out what happened. Aiding in the investigation is Harry’s former Pokémon partner...",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -3190,7 +3190,7 @@
           "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-12-10T21:46:23.040826+00:00",
+      "last_checked": "2026-12-18T11:51:45.762471+00:00",
       "runtime": 104,
       "release_date": "2019-05-10"
     },
@@ -3229,7 +3229,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-10T21:46:23.419591+00:00",
+      "last_checked": "2026-12-18T11:51:46.262397+00:00",
       "runtime": 88,
       "release_date": "2001-03-18"
     },
@@ -3251,20 +3251,20 @@
       ],
       "overview": "An animated adventure in which the free-spirited UglyDolls confront what it means to be different, struggle with a desire to be loved, and ultimately discover who you truly are is what matters most.",
       "streaming": {
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/uglydolls/umc.cmc.4lu8wo536mycez1alx3ugxoi5?playableId=tvs.sbd.9001%3A1701666869",
+          "quality": "uhd",
+          "price": "4.99 USD"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "subscription",
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b3c4f292-015a-4bf8-a94f-5c21bb40c729",
           "quality": "uhd"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/uglydolls/umc.cmc.4lu8wo536mycez1alx3ugxoi5?playableId=tvs.sbd.9001%3A1701666869",
-          "quality": "hd",
-          "price": "4.99 USD"
         },
         "peacock": {
           "service": "peacock",
@@ -3274,7 +3274,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-10T21:46:23.817030+00:00",
+      "last_checked": "2026-12-18T11:51:46.765837+00:00",
       "runtime": 87,
       "release_date": "2019-05-03"
     },
@@ -3294,6 +3294,14 @@
       ],
       "overview": "Trying to leave their troubled lives behind, twin brothers (Jordan) return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back. “You keep da...",
       "streaming": {
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/sinners/umc.cmc.tl0hc0j1vx7nrrz89gxzxsx9?playableId=tvs.sbd.9001%3A1803920888",
+          "quality": "uhd",
+          "price": "5.99 USD"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -3308,17 +3316,9 @@
           "type": "subscription",
           "link": "https://play.hbomax.com/movie/25a3be72-9dec-4544-b825-105ef41d6314",
           "quality": "uhd"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/sinners/umc.cmc.tl0hc0j1vx7nrrz89gxzxsx9?playableId=tvs.sbd.9001%3A1803920888",
-          "quality": "uhd",
-          "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-10T21:46:24.196466+00:00",
+      "last_checked": "2026-12-18T11:51:47.235827+00:00",
       "runtime": 137,
       "release_date": "2025-04-18"
     },
@@ -3918,7 +3918,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-10T21:46:25.903839+00:00",
+      "last_checked": "2026-12-18T11:51:48.470443+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -3966,7 +3966,7 @@
           "link": "https://www.netflix.com/title/81611105"
         }
       },
-      "last_checked": "2026-12-10T21:46:26.784430+00:00",
+      "last_checked": "2026-12-18T11:51:49.391186+00:00",
       "runtime": 126,
       "release_date": "2026-10-16"
     },

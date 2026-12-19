@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T11:51:49.622969+00:00",
+  "last_updated": "2026-12-19T11:21:10.637651+00:00",
   "country": "us",
   "items": [
     {
@@ -22,7 +22,7 @@
       ],
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "streaming": {},
-      "last_checked": "2026-12-11T22:43:52.859217+00:00",
+      "last_checked": "2026-12-19T11:20:52.935121+00:00",
       "release_date": "2026-12-18",
       "runtime": 152
     },
@@ -125,15 +125,24 @@
       "priority": {
         "dad-movie": 9
       },
-      "poster": "https://image.tmdb.org/t/p/w300/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "rating": "PG-13",
       "genres": [
         "Action",
         "Adventure"
       ],
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge,...",
-      "streaming": {},
-      "last_checked": "2026-12-11T22:43:53.620409+00:00",
+      "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0G1VIGGK1D754CSC91KCEZWLJE?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "29.99 USD"
+        }
+      },
+      "last_checked": "2026-12-19T11:20:53.841586+00:00",
       "runtime": 155,
       "release_date": "20-12-18"
     },
@@ -259,7 +268,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-11T22:43:54.158128+00:00",
+      "last_checked": "2026-12-19T11:20:54.443374+00:00",
       "runtime": 103,
       "release_date": "1992-09-25"
     },
@@ -561,7 +570,7 @@
       "priority": {
         "dad-movie": 20
       },
-      "poster": "https://cdn.movieofthenight.com/show/24600708/poster/vertical/en/240.jpg?Expires=1821376180&Signature=NKgMOOQw5cS9s2XIPYlIDJJi9v7Aa1hhxD8ANf0Q2pcxJYVsXLm5N2MQYBW4QTaoWlRFDv1MSFZysk9r-h2q~6PudfnG123i1OWQbwE6uwAuBTf7~oH94W~wZv-2DwPmHUNU~uoCqAsvs3Ou2mFCwBe5Y-M3D-2qKfVNfJNuZs3SYB9Q2QMX7tC9gi7mTJuwEB8JQrUyi-EnLrH-f~IQjkW~KHNGcAqXLELoRZGrey6lv5Lri5NlOjlRuya06EyNxjkgT3dWqRLm-IFDlJLdsxAvORcnWEBeXEVheRWd1i3Xt8XMCQJYCulqqRnNlZAJ8hiRHKyYaeaes2D0EfbOrQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/24600708/poster/vertical/en/240.jpg?Expires=1844942346&Signature=JrTZ3SEmM3hdsuXRxhnGHHw2F9zlQp1WnoCYk0RDYcXETzVm7cT9bMeMeDLAR6kOW9RDuZ2oRRoGDSbcHjKcZGpjb031dHfXDYSPbEBRAiVQb0XsbHYYdL2ZrJ9Axgnf0RUH1EWC6Y69XPj0MhTpqzLVDGWj4dN4bqdDIWct6wcjlJgHDuX5gxlTigF0E5E0R8TYWBFZQ0S1Yt2ac2h8bXqc-zsHJlZgN0YbybbmnCUDUu4aXczvFZUIxmFcg~171EVxCqCk0bLMKonGqVbFxl4qgm9F3PSipViR3vNggJmYhXGYYEBgh4ywX3hmzjYo3Y5FTFEhMR49ZYfPVXdK9g__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG-13",
       "genres": [
         "Action",
@@ -576,9 +585,17 @@
           "type": "subscription",
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b114d3d0-114d-4873-ba9f-71d446cc9fd2",
           "quality": "uhd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "buy",
+          "link": "https://tv.apple.com/us/movie/masters-of-the-universe/umc.cmc.3uk5t0cl12ftu03kv47z7jhf3?playableId=tvs.sbd.9001%3A6823322910",
+          "quality": "uhd",
+          "price": "14.99 USD"
         }
       },
-      "last_checked": "2026-12-11T22:43:54.511069+00:00",
+      "last_checked": "2026-12-19T11:20:54.964972+00:00",
       "runtime": 143,
       "release_date": "20-06-05"
     },
@@ -654,12 +671,12 @@
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0SYQ17EFL51VTDUNWI5XPTGXWJ?ref_=atv_dp",
-          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0PDLTA7PPVYN5D7LTHQPDZYTQ8?ref_=atv_dp",
+          "quality": "uhd",
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-11T22:43:54.869684+00:00",
+      "last_checked": "2026-12-19T11:20:55.406861+00:00",
       "runtime": 101,
       "release_date": "1985-08-07"
     },
@@ -692,7 +709,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-11T22:43:55.680807+00:00",
+      "last_checked": "2026-12-19T11:20:56.307315+00:00",
       "season_count": 2,
       "episode_count": 19,
       "watched_seasons": 2
@@ -725,7 +742,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-11T22:43:56.748624+00:00",
+      "last_checked": "2026-12-19T11:20:57.459470+00:00",
       "season_count": 6,
       "episode_count": 60,
       "watched_seasons": 5
@@ -845,21 +862,21 @@
       ],
       "overview": "The Pizazz company is putting on a brand-new musical, The Trojan Horse. Directed by the legendary Adrian Templeton, the show will have it all--dancing soldiers, special effects, amazing vocals and ...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "subscription",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.57432f9a-fa80-4b5b-a293-b37e8a6731ae"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/happiness/umc.cmc.427uoo2a4g6bbfnjjjk1xygg8",
           "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "subscription",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.57432f9a-fa80-4b5b-a293-b37e8a6731ae"
         }
       },
-      "last_checked": "2026-12-11T22:43:57.746125+00:00",
+      "last_checked": "2026-12-19T11:20:58.604917+00:00",
       "season_count": 2,
       "episode_count": 12,
       "watched_seasons": 1
@@ -1049,7 +1066,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-11T22:43:58.909081+00:00",
+      "last_checked": "2026-12-19T11:20:59.791547+00:00",
       "season_count": 1,
       "episode_count": 10,
       "watched_seasons": 1
@@ -1074,22 +1091,22 @@
       ],
       "overview": "The disappearance of rich-girl-turned-political-activist Julie Mao links the lives of Ceres detective Joe Miller (Thomas Jane), accidental ship captain James Holden (Steven Strait) and U.N. politic...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "subscription",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.329c3ebd-3571-4416-8060-f662cc1106d5",
-          "quality": "uhd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/the-expanse/umc.cmc.1ixz96nx5fk3uz3huu99vqpbs",
           "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "subscription",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32302d41-95a7-40e0-bd3d-c6e9ba58c03f",
+          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-11T22:43:59.855790+00:00",
+      "last_checked": "2026-12-19T11:21:00.903915+00:00",
       "season_count": 6,
       "episode_count": 62
     },
@@ -1265,7 +1282,7 @@
           "link": "https://play.hbomax.com/mini-series/c967b1a4-d0e2-491e-967e-ae09f88fef62"
         }
       },
-      "last_checked": "2026-12-11T22:44:00.919628+00:00",
+      "last_checked": "2026-12-19T11:21:02.001530+00:00",
       "season_count": 1,
       "episode_count": 2
     },
@@ -1294,16 +1311,9 @@
           "type": "subscription",
           "link": "https://tv.apple.com/us/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o",
           "quality": "uhd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "free",
-          "link": "https://www.amazon.com/gp/video/detail/0MEYJKN34E2DBOY4OY7Z31N4Q4",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-11T22:44:01.872283+00:00",
+      "last_checked": "2026-12-19T11:21:03.082530+00:00",
       "season_count": 6,
       "episode_count": 36
     },
@@ -1335,7 +1345,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-11T22:44:02.867400+00:00",
+      "last_checked": "2026-12-19T11:21:04.985271+00:00",
       "season_count": 3,
       "episode_count": 24,
       "watched_seasons": 2
@@ -1360,22 +1370,22 @@
       ],
       "overview": "Plunge into a conspiracy thriller about the astonishing hunt for John Wilkes Booth in the aftermath of Abraham Lincoln's assassination.",
       "streaming": {
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-2a63c87a-471f-4edd-9af2-4c5f988ce3ef",
-          "quality": "hd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "subscription",
           "link": "https://tv.apple.com/us/show/manhunt/umc.cmc.3uqhvdplroersd5p2l72udkal",
           "quality": "uhd"
+        },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-2a63c87a-471f-4edd-9af2-4c5f988ce3ef",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-11T22:44:03.885381+00:00",
+      "last_checked": "2026-12-19T11:21:06.062015+00:00",
       "season_count": 1,
       "episode_count": 7
     },
@@ -1397,7 +1407,7 @@
         "Adventure",
         "Science Fiction"
       ],
-      "overview": "During the reign of the Empire, Obi-Wan Kenobi embarks on a crucial mission.\n\nThere are certain scenes in this fictional series that some viewers may find upsetting.\n\nSome flashing lights sequences...",
+      "overview": "During the reign of the Empire, Obi-Wan Kenobi embarks on a crucial mission.",
       "streaming": {
         "disney": {
           "service": "disney",
@@ -1407,7 +1417,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-11T22:44:04.803291+00:00",
+      "last_checked": "2026-12-19T11:21:07.086457+00:00",
       "season_count": 1,
       "episode_count": 6
     },
@@ -2370,7 +2380,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-11T22:44:05.341005+00:00",
+      "last_checked": "2026-12-19T11:21:07.706571+00:00",
       "runtime": 89,
       "release_date": "2020-03-14"
     },
@@ -2398,7 +2408,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-11T22:44:05.697792+00:00",
+      "last_checked": "2026-12-19T11:21:08.367744+00:00",
       "runtime": 38,
       "release_date": "2022-04-14"
     },
@@ -2426,7 +2436,7 @@
           "link": "https://www.netflix.com/title/81128389"
         }
       },
-      "last_checked": "2026-12-11T22:44:06.495859+00:00",
+      "last_checked": "2026-12-19T11:21:09.265851+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -2447,7 +2457,7 @@
       ],
       "overview": "It's the land we love and the land we think we know. We see America's breathtaking landscapes and wildlife as timeless, but the truth is very different. Its unique geography drives the forces of na...",
       "streaming": {},
-      "last_checked": "2026-12-11T22:44:07.546619+00:00",
+      "last_checked": "2026-12-19T11:21:10.447619+00:00",
       "season_count": 1,
       "episode_count": 6
     },

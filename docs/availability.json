@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T11:21:10.637651+00:00",
+  "last_updated": "2026-12-20T11:28:37.546460+00:00",
   "country": "us",
   "items": [
     {
@@ -2486,7 +2486,7 @@
           "link": "https://www.netflix.com/title/81028343"
         }
       },
-      "last_checked": "2026-12-12T21:24:48.503547+00:00",
+      "last_checked": "2026-12-20T11:28:25.232747+00:00",
       "season_count": 1,
       "episode_count": 4
     },
@@ -2520,7 +2520,7 @@
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58b902d8-ce5b-0c91-ba80-b19951e39b65"
         }
       },
-      "last_checked": "2026-12-12T21:24:49.535248+00:00",
+      "last_checked": "2026-12-20T11:28:26.332590+00:00",
       "season_count": 1,
       "episode_count": 26
     },
@@ -2548,7 +2548,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-12T21:24:50.485787+00:00",
+      "last_checked": "2026-12-20T11:28:27.386560+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -2561,7 +2561,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/5039254/poster/vertical/en/240.jpg?Expires=1821353823&Signature=M2EBX5X5y6NKk~8QDVSzj66Y4J4GFh4Bh-0EOwRREj4eJIjXc~wvK8nw0l2~knp8tEO6DkV3-9dn3sKwVg5DMjghUA5iX6okRziRvnD4c0jSeKo01fsZqnNWl~f9OKaGf9WKXcauBxfI6YwjkegabnBIVD6~c7N4CC6Cn3azUAx7kEz0L-3dZK9i7KRyXzb4D7gp9zrj4VZ56Be-6TxMjzdd3W7KhtmnupH5DhfLjwIQ0W6Y1UJLzh3RFA4pe8pwa14QufoXmpvSPZlhskzd4F69uvJ-TrM2C3Ber4UAwZ7bBnSLsBnBXk83Ali02jql5uEGfR~~KfPJejfnHAYQMA__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/5039254/poster/vertical/en/240.jpg?Expires=1844942355&Signature=iNS2t6CYp-8lDi2pkTNwfXIIHvGfGTTgz3tTZO-Wg4HMvb3tbGJAsJmTzMQPIPXgYrgs5RZ~gXUgLcQk04hOm4Mw7a-OjqWc4GBbRNZUaRhEbbM8W~N~ZsU3w~2qUtf4JhuZTXxEl7d--54f5Oe4DgHCQkWKnenwQszhdvlmPuZfdm6VT2F7BXkACsPDcLKx1NC9XjJ09gBNnjC~bqp1yiCPbHMRPgQACO~bNghr4MC2Fc-kRZ8ncbYQet4TISh5aYy3abLXrHycGz~leaoCRazJ9V64dFracPku-ZHpWJV7FnNofVLzFY26Z5w7hdMLv5476YDc814VpDTmNp-aiw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -2574,16 +2574,16 @@
           "service": "peacock",
           "serviceName": "Peacock",
           "type": "subscription",
-          "link": "https://www.peacocktv.com/watch/asset/movies/trolls-band-together-sing-along/660f625b-8edb-3ad8-b581-8502c5a40583",
+          "link": "https://www.peacocktv.com/watch/asset/movies/trolls-band-together/df48990f-e335-360a-bac0-fdfaedd6dbd7",
           "quality": "uhd"
         },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "rent",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0Q3MS7A4QUQMJWY0D8KVW1WF3Z?ref_=atv_dp",
+          "link": "https://www.amazon.com/gp/video/detail/0Q3MS7A4QUQMJWY0D8KVW1WF3Z?ref_=atv_dp",
           "quality": "uhd",
-          "price": "2.99 USD"
+          "price": "3.99 USD"
         },
         "apple": {
           "service": "apple",
@@ -2594,7 +2594,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-12T21:24:51.014916+00:00",
+      "last_checked": "2026-12-20T11:28:27.975903+00:00",
       "runtime": 91,
       "release_date": "2023-11-17"
     },
@@ -2607,7 +2607,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/94822/poster/vertical/en/240.jpg?Expires=1819916656&Signature=hUnzZlGYHZ9JNve~WoQdw5n35In3rQ8bgQrUh3e~pSjhxAMb1Z7k9JAm1uRJgI9ilSYWtpqAl4cQ7xNMKX9IWlAi4bsebpDJxXCklRVmgoZrbrKFjkYR11FkMnnCTpffzQf1iUEOnvP38BNrMKHHdb88S2082cXHYWkt8oUn9H3X9QOgtR8LnG2ARVk5A6p8LVtwP5WoI4eXW3DwmAaAy53uUMVoL3lyCKwrABcS~Bi5GF3jIsE9~J4bPVjM6ElPKlkrrvV~Ru5yE5uE78TfC0cvi~KASF3inb4gPrVXfZddnUqStj960EPksMd9AquDA1iA3eephx0eVmWtcKPhsQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/94822/poster/vertical/en/240.jpg?Expires=1845084970&Signature=IH09k0BB-H~mOFVp4sEEvmTSpDU31glqN4rAi54JYwQU4y1q7A4VzNlSwqOLkhmqEP2jSzJSnXCMDZe5xutvl10BWfNAbj~-ICg~My~OPA3PnVVCj4mffYuurouoZCd2DfBYr~iaJiuJlA2Rj4EVrQ7UW90bVbUx4~JL7t1qwBZKcUcYxcN~bFNQlYd-HbPGK56nJOHVlEIWtmnA74HvPKZwqULEKFK2HnzDLt4sUIGZlJmuhGow8jjOPvdEX1Av3wlAv3zfPE0uQnkg9bTAPhT8vyuqr2Ff~I4mhSM5JBPOTqRzwn5aWRg3dQ8nD3EtBAixr5IqyaLVk4awaM~3zw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Documentary",
@@ -2622,7 +2622,7 @@
           "link": "https://www.netflix.com/title/81276049"
         }
       },
-      "last_checked": "2026-12-12T21:24:51.356009+00:00",
+      "last_checked": "2026-12-20T11:28:28.345136+00:00",
       "runtime": 59,
       "release_date": "2021-10-01"
     },
@@ -2635,7 +2635,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/19128/poster/vertical/en/240.jpg?Expires=1819359045&Signature=Mg4Ov-bejnlizS5uMckXCRoZ4AYaEC6P3fw0slnjfaJ-KoZPT26AYKu2Dwl~39vuw5q7jYFlGrZ0TurHyVaxK~c3ytdNQuUxD~8EDADdQbD~8gh~zfHAJddUc1GimGZ47XCK-jSIwdlNg9v96gbGIadS8s2vRpcjlrvyJiLLvwHPREkenWmwM7tnV0YaJ5ziQzBXXI6ausKaoYHwEafHXDpN087qApzAt2a3ZPg0ewHr7LKOCiRmT8kEixqmOjpO5R9k5eSQrLWwIGxFOsGEfSeo~qi3grxLApg4HgRBGhKHoL8T6iqiSVNRjyx~Qcadeyaj09IHeH6C9MmJ~L0dOg__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/19128/poster/vertical/en/240.jpg?Expires=1845081391&Signature=QlOBgbC5cx6g~tBGhTnhQe8AM4PnXWCFouW7GvBU-0frTvjAdrp06SSVwGYYUDEi9KNeKekn59qwjNxOxx4Vs77c3QQ90Pp4PYksAjZByjJ4kAuLBYeXo7gTaqyKBRDqQANbQwp33-58XkipIYMdSeZZ-kl2vmtJmbPwG6RI2prU29aLfybpebZ0-IIv-jSY-7LLPaIpKQOxXUy81fXsOm7sx0hBeaUyWI1afjD3m4q1VG1M-ixJS7ZugVZBCn9hGmywr~~8f-efdpBNHdALf3jA7Yvt~-0f1EiFZuxXoPVaK5n7UT0n3k7Y8V5G2ToDrlxPrxFZbdOolmqjiGnvXQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -2649,7 +2649,7 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/the-one-and-only-ivan/umc.cmc.3kb63szvnqf6wuppj5z69amme?playableId=tvs.sbd.9001%3A1708718808",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         },
         "prime": {
@@ -2661,7 +2661,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-12T21:24:51.767267+00:00",
+      "last_checked": "2026-12-20T11:28:28.701542+00:00",
       "runtime": 94,
       "release_date": "2020-08-21"
     },
@@ -2674,7 +2674,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/65111/poster/vertical/en/240.jpg?Expires=1820739029&Signature=et-g03Eboe10AVY-p88IphWtxsuRHuMXCaU-OWFJG8luthgYvWvPsvFVJD~c30wY7jzpeS0TJW7OKsuFhkUtSYJOW~PbDc5t2PmDguu0L8oEoFmFQnZrI4YNsmrTEOR242HFk~i3wZmhrqZsVmPJxxAix2PYi3XQNP6YbaOUe63RLj~RzhJJmo4Qsuuxktc9Wxmw3T-nVTnlWihIfAqmeMwaByztRt8IICSJiXjx4X70gu5uZKV8bCjvP88Dl-6Rd1RrMkcSZ3Nl2O2eX0qNOO8ANQv2eiRBBZEMrdfxCscWlPEL8sT4hHzF0lX-s4o0ChnHO-DWTcrX8Lv6LUSWFw__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/65111/poster/vertical/en/240.jpg?Expires=1845093180&Signature=gmSySp72tYTrix48aTYbDrbDIn-Mpc1-mR-NpsgJ6NFta81qv~B1zhoxUu6DWXjziOuTGEN3QFjhKxXboJNZg4qnOc7txLOghO6N8T5hLs~2vHeQTEK5EAuPKEUAqrG-XWX22xkAm2Fbm8xiTVzs8lPR725o3SnCGNEH5Oz~m~0aZtkWPv4k1hpmTrcNsWVynoBqH77Rj~wgThfoqS~nvl4wR2iFSyhkAOSK2b5CaYZ7Ct4z2b-6fKNXJ4ppZ0nGRepuD9~66zYKSrNeVmORUWaFU6JnxrzLWRlwV63BuaJBSXYQ1h-BWKvnH~L1pE59xSAm5Z70chmyy~~AjQ211w__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "G",
       "genres": [
         "Documentary",
@@ -2698,7 +2698,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-12T21:24:52.142249+00:00",
+      "last_checked": "2026-12-20T11:28:29.075906+00:00",
       "runtime": 76,
       "release_date": "2019-04-17"
     },
@@ -2711,7 +2711,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/28819/poster/vertical/en/240.jpg?Expires=1818574949&Signature=UPGobkdFbnRXfd8Y3VXa~tO6303yySc5XgE3Zs4gjQFIId7lU4xAB-0mvYdTpj7v7zjWJ6vbtm3sn3Dtk6Ir9te-gLrUzQJ2jpFsTyJz1xnAuBCagh5sEjOOFGGUOWTOEgLlxUxz4UN6bCXYNg8MjwnCKEbCk9DIwCmCctnYByNTe9UwuyBJQCI9Gd8SfISEFNwepcdG1NgbzDS6WrM2OJDUTitEiAa0IbZhemBqjpCia8hLgyvw675VjyRURBR2FRFL1X7--~1RD5blQB6buP6km2t3Gpyoc8YZUpoMP8LxXQDiWU0tzWCRePvclQ5wVBVbGFpTlPY2U6aRSGRbug__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/28819/poster/vertical/en/240.jpg?Expires=1845091988&Signature=Tb-JoTP0ABAzBY7~z5Pnl-Ycw2-sxYZb9fkx8~T38y0qt3NlfXqhILyeRxBu7ONLhRNGDQYGP-Bi8i45sFlOKniPmZ3Z-m8~uAsGqKpvyClATMAmxmobFyyC5Ielu6VslHmOFgYqEhRNRZW2VkWnePKa-jxTl4nGmGAdPzCsWVLBCYnhQmy3V6ANU1m9fPvqyZ7iJq7iPXFn0hMoAUB9TFU40IzbbGyLPWZ~9rzzd6fW~ZgcQ9wOvmI-HkuolFWQAJeB5L33XS0O8TndYfpP719alSMFucF9642l1TwbMeZ2x1yAqrJpHDeZELbMwanoGZwRXQ~-SWxPVvAEknkR3g__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -2740,11 +2740,11 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/lyle-lyle-crocodile/umc.cmc.6kky7ogmpd0213u43c1zd7asm?playableId=tvs.sbd.9001%3A1646645635",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-12T21:24:52.486701+00:00",
+      "last_checked": "2026-12-20T11:28:29.483234+00:00",
       "runtime": 106,
       "release_date": "2022-10-07"
     },
@@ -2765,28 +2765,28 @@
       ],
       "overview": "Ida must transfer to a new school, where she soon realizes the students are unkind to each other. However, that all changes when a new teacher, Miss Cornfield, begins to educate them on the value o...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "subscription",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1fa6477a-4b60-4c53-9b6c-c2ebdf5a98e8"
-        },
-        "roku": {
-          "service": "roku",
-          "serviceName": "Roku",
-          "type": "free",
-          "link": "https://therokuchannel.roku.com/details/85c45a8e011a5968aff315c7dcd53017",
-          "quality": "hd"
-        },
         "tubi": {
           "service": "tubi",
           "serviceName": "Tubi",
           "type": "free",
           "link": "https://tubitv.com/movies/100033317/school-of-magical-animals",
           "quality": "hd"
+        },
+        "roku": {
+          "service": "roku",
+          "serviceName": "Roku",
+          "type": "free",
+          "link": "https://app.roku.com/details/85c45a8e011a5968aff315c7dcd53017",
+          "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "subscription",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1fa6477a-4b60-4c53-9b6c-c2ebdf5a98e8"
         }
       },
-      "last_checked": "2026-12-12T21:24:52.885853+00:00",
+      "last_checked": "2026-12-20T11:28:29.844947+00:00",
       "runtime": 93,
       "release_date": "2023-03-24"
     },
@@ -2799,7 +2799,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/8855886/poster/vertical/en/240.jpg?Expires=1820750358&Signature=KQ2L-TmizBcZWs8qWv63q8iPK3uUxoqUxKtbqIrQtdNDC5~5suw5AupT2uyOu0D2wPYiNvzYQqYeaLcsWxfZPg~0QSpZ0DIhUUnFhQMIYkT-6eBZc-D8fd3F6umjE6-2cj-yBnec3p0kysM8UYnhKfuraF44GnRpPwat-LrGmtVIPPoGb7mRcxZDnkEjWBlnNpBAYcws0DmRDBwwWQ0N9lRJVKJRZ7vuYtYBD-okpCANLNNkSYuKwGx0gMEiT-ohpyXVOtx36CspIbZgRDbEDrQwN4H9q1j4NNzQi3ANgl28qyl7k02j9gzfXckd-RD14dcPjlFWngjU2KTy6obQ6A__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/8855886/poster/vertical/en/240.jpg?Expires=1845092674&Signature=WDbXC9I8dTtPRcARx8O7LW4UJ9ZRt6Tj18wi0jlO8hG1-QIz~YP2ZAv89u78eWupNFhPQM7yp7J0hKScarNCkf5hJEdg2-IYis9cLH49vL3zlh-0X3wnoAOQ~zKz9-s5RCIPQZ01BtM1WPKiKK0G4WQKT707ztXLlt85TuWplUFoyYp5LwdSrROObO~0WHud3a-kCSJrgx8iGBze3GCskElN7hURjhlKMjLMuUY0JkjQjdyGNsbELm0f~cyVZsjoe7Quh9UclAT~oqQHgaePhHFP0PnIoJppg~wzmG49~M-kxYCCmCO9nazS-HOPFe6J256mjbkaQP-~fuHykBjKGQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Documentary"
@@ -2814,7 +2814,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-12T21:24:53.433423+00:00",
+      "last_checked": "2026-12-20T11:28:30.433712+00:00",
       "runtime": 89,
       "release_date": "2024-04-22"
     },
@@ -2827,7 +2827,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/8947383/poster/vertical/en/240.jpg?Expires=1820169303&Signature=PPfGBGruYgm1AEssG-gP7z9RGEZQ8wj-4pvTHUPXxQzdo~MXNUSRM0eRs6rSghOQ0D7xsz18yNRWMzyFrhlOk8oQHr1K6MLaFGn1KVHzXWTE4vI121JXVjTwDxLmQUEa6ngOIfZ9yUpcwpFvwR2DWOuvrO5qPq7MHtYuejPT2U6WTlUTM-hvJtdM~zLABwsKvSG2GoaDmASTgCcH1A7adPkCO-7siqT5K-5unVwfDPdKfmXxRGX17UtrN~r5GSGsb-0BTMO1279U4nvVVJx2yIem8QOxIMKKpZbAXRh4YY8jNg63bJzydWRR5EPDznmY9QnWp6cgkPe4vi4nK9TDwQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/8947383/poster/vertical/en/240.jpg?Expires=1845086119&Signature=bRBecXmNKYEPLdW4S1UTt8dw1aDctDEc7XIV0qQnI02Wd87F-w7JxG07I~81Mr3onlk2MYZ0SdhFvQLBige0JDtxgVnhrsgJL084-grUUN-c6~c9x41Fryjob9f0Ikqo5kt6kS-9UGl6OuTHNu8lWVnFFD9la~xQzYZ07aqC4Z5m~18iU6A3xzVOmx2nLg0wW~DYojN1dT513d4EhEtXhGyuNsOtaTrsu68A3Q9Jk47SexaHoY0lsxgXEQQdKlNjr3bBL4IPV9dQUGk1nbQWY7iXoksMfWB~Iyim~g7Sw~wEH9XmHoi246N7lskl8fvduHZM9zRq12ef6azLXFNDzg__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Documentary"
@@ -2842,7 +2842,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-12T21:24:53.788764+00:00",
+      "last_checked": "2026-12-20T11:28:30.831690+00:00",
       "runtime": 77,
       "release_date": "2024-04-22"
     },
@@ -2855,7 +2855,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/8862718/poster/vertical/en/240.jpg?Expires=1822901428&Signature=Xh2uauZn0L6IcyqbzqZxan4qp-PyBKyZK2CLlEkzXeluo6tEsOSuCq8iAqLQlkMTCH3Bs1dhcPmRdVUH1YcwMyAD1dRK1hQbTy1hTBFtSnxsTKK0VpKO3xWeCeKs9P2esc8G7W5c7TD8q1iaYkTkoYMKrE7~AaBB0K3te8p-8UsdkK-WzUnL-JhQVJN2KMAMBSFwrmPj63N4sVadoXOo6~MUlkkCAVULy5i3aUr7ChHRW9QIbeGv3IyQZvKjMsrGlsJN9CpU9uy2V0um8KQLJ1xxSqdmVz6OCudcSdGDqVtAtllIwfTCLtfhVRZWKMhWvJIkMeRzMPGk~NwXek4yHg__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/8862718/poster/vertical/en/240.jpg?Expires=1844943014&Signature=dJ5A~1c46rnnFy7YovTdw8aXbqAtmUGhlVX5IkeW4a86KYI-zHCGL7nkS8ZGEvk0yXpWyfwr-8wO~fnNejQB4pF4tpU509aG9AqMa0q9XzmYvTMhEBXe7v3PZS4F0896JGuvzi1p9nI7nouudwibTmuC45W-gYn5p9BiiapnovpDw6SYEtKwlopHpPApapJEw~NxqNnPrZhX3pKgVHFkq1gBvCeiIl-Y0B0Zu3e3ztFTEXl7jPs7DpFzlgmUjDve38ya5E0GiqQPpszBPDddkXf8cibmi4Uqpedo~jJJkpZeiXMUyyxIQ6lQhvhAzcb2w8EzTqwcmhbxl-kHvgaAlw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -2864,6 +2864,14 @@
       ],
       "overview": "Inside of his book, adventurous Harold (Zachary Levi) can make anything come to life simply by drawing it. After he grows up and draws himself off the book's pages and into the physical world, Haro...",
       "streaming": {
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/harold-and-the-purple-crayon/umc.cmc.14od4d7iieq4rnvg3a3imaa45?playableId=tvs.sbd.9001%3A1757516758",
+          "quality": "uhd",
+          "price": "3.99 USD"
+        },
         "hulu": {
           "service": "hulu",
           "serviceName": "Hulu",
@@ -2878,17 +2886,9 @@
           "link": "https://www.amazon.com/gp/video/detail/0NB8QGC6DG5QQHZ5J3DQN13H4W?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/harold-and-the-purple-crayon/umc.cmc.14od4d7iieq4rnvg3a3imaa45?playableId=tvs.sbd.9001%3A1757516758",
-          "quality": "uhd",
-          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-12T21:24:54.145356+00:00",
+      "last_checked": "2026-12-20T11:28:31.215466+00:00",
       "runtime": 90,
       "release_date": "2024-08-02"
     },
@@ -2901,7 +2901,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/3275/poster/vertical/en/240.jpg?Expires=1815779980&Signature=FnO4~xlKAt5qfG52JspSYDtMkmDPRsMEu4X6KOwX-Ji34xpeu2d66keGzt3nbZwfprJFv2Z6zo~MkRIE4DQ3S2wrmWbqWHcVgiJVb~Ig6M2svh2BzvbdxsY6rDs6JE9t0oHo50NAkyAytWWt4B5NnV3Q2NIEg0l1wTNjL2NMjGnE4CgbBjjgubDFS7aAq6QAOQEF0LB-nBWuePggx7WhWVyZEgFtUdVRIGcr8nEUpo5Smy4jmPDe4aRKhHB5oVyR2E3LFcQqiIFW6wyxPBG0VNsntVmoc-s5yqqzGdJNO9oAr4TkRFGdgzPnG-vw4OuTWvHgon-rWm7dQJhpjS7naw__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/3275/poster/vertical/en/240.jpg?Expires=1844942793&Signature=kdj9BsEjybZ9Iqlf8Ji7XdR1qIY7O6hXIl3fUq0NJDFdCGVrwPDTAousW6whxEjPOBXCKhDaYRV6SH~Jsy4NZ-dPE7WB9yFwooqLeb2Nc5IITii2LmoeZZ8Arqm4D-tGoSR7gc42gvMMOdLD2fWEh5QbhIgQ4HQWC26GqhSKk6PbUkkqDXg1sZQu9wl5z43pVezM93RE8ZE9NaGNC2gHD05FNwfvobCF61x3~Z9Mits8sPFgJrpB2usss~9TTqr3Tn5xm50EemxEJeCxkLWs8Zvl58T-O2vSorZJbXSrCGvypV4tDZ0IENHCz-5UlgIsWlslHKsZUpkXtHZtbuXmzQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Action",
@@ -2910,6 +2910,20 @@
       ],
       "overview": "The world needed a hero, we got a hedgehog. Powered with incredible speed, Sonic The Hedgehog, aka The Blue Blur, embraces his new home on Earth. That is, until he accidentally knocks out the power...",
       "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0GWHD9BUOIMVK3Q3TQPUNO38BY?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "3.99 USD"
+        },
+        "paramount": {
+          "service": "paramount",
+          "serviceName": "Paramount+",
+          "type": "subscription",
+          "link": "https://www.paramountplus.com/movies/video/5EKDXPOzdVf9voUqW6oRuocyAEeJGbEc/"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -2917,24 +2931,9 @@
           "link": "https://tv.apple.com/us/movie/sonic-the-hedgehog/umc.cmc.6gkyrgaoool7s2u24tratknbi?playableId=tvs.sbd.9001%3A1496058930",
           "quality": "uhd",
           "price": "4.99 USD"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0GWHD9BUOIMVK3Q3TQPUNO38BY?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "2.99 USD"
-        },
-        "paramount": {
-          "service": "paramount",
-          "serviceName": "Paramount+",
-          "type": "subscription",
-          "link": "https://www.paramountplus.com/movies/video/5EKDXPOzdVf9voUqW6oRuocyAEeJGbEc/",
-          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-12T21:24:54.514355+00:00",
+      "last_checked": "2026-12-20T11:28:31.570724+00:00",
       "runtime": 98,
       "release_date": "2020-02-14"
     },
@@ -2947,7 +2946,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/45525/poster/vertical/en/240.jpg?Expires=1819374725&Signature=Rbs8yy1-1KIIi9WnStfeqbF9IVycwOixLxRpoQOETyUZkETrMmnMlt9VEq~muUNQ4wPRvbxQbQojRtScQOg1yqzyb1OvAkhTswEz2j37EVh7JnBUtZtDk3IXcZSvEXtfK43fOARlRH9NaQ2W3K98oz4QVRHSXHEdajvm3XP0rnZdzPikD9wN89Jv~ZR1PtZRS6rsS9Uv5YlLrftZI2fGra76xZ8NlMyeN4hXYmRYrsex9eRFlRrN27kYo9dx1gvfXDis108~CNNRQbrTU90Ccv1FfuEyHX~Ak-fcl5au7U5wBlcgmU06OJkAHjTsS6FAeIM0SNuTXrwJ7CtkqsxK6w__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/45525/poster/vertical/en/240.jpg?Expires=1845084859&Signature=ks-dCBM6eKa59l0yAKqi8fODcFJ7LlgrIRGvt8GrPTXBNQmjhGAs6WjFpJdN31DyDQm9f20B1bMHO2JEi1ZqiAbFbWEgWnqJrbVVYcBaox4MrplGut1VkDhtRbKZ-7dOU5CepDvicArxKDY8S4bqI9sVJ162NPNy3kqmHTYj3K4omQWgr-w8u~vg76y-tZYPShSeAMGDAjL6QsgXus8jPQSy0HzGQY2wYVznrbYZgbM~OI~0XIDHK~n8iG1W7TDFJNZPdG7CliTfwg4zpHmHxcXCpeRLLiXth3wJTr1pI8saduRkqKYRiqLEn-2IwWob1Z5SNF~hGObBj8LWe5T0eg__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -2960,7 +2959,7 @@
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/timmy-failure-mistakes-were-made/umc.cmc.2fam9f115912y31oxp6hlihle?playableId=tvs.sbd.9001%3A1710343965",
-          "quality": "hd",
+          "quality": "uhd",
           "price": "3.99 USD"
         },
         "prime": {
@@ -2972,7 +2971,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-12T21:24:54.860184+00:00",
+      "last_checked": "2026-12-20T11:28:31.919375+00:00",
       "runtime": 99,
       "release_date": "2020-01-25"
     },
@@ -2992,18 +2991,18 @@
       ],
       "overview": "From filmmaker Darren Aronofsky, producer Jane Root, and host Will Smith, One Strange Rock reveals the magical twists of fate that have allowed life to thrive only on Earth. This is a story told by...",
       "streaming": {
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-2a608e05-e6b0-42f1-b5fd-acb28ee5cc7c",
-          "quality": "hd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "buy",
           "link": "https://www.amazon.com/gp/video/detail/0MVL2ARWLQ41SGLTLHAG1LXLXJ",
+          "quality": "hd"
+        },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-2a608e05-e6b0-42f1-b5fd-acb28ee5cc7c",
           "quality": "hd"
         },
         "apple": {
@@ -3014,7 +3013,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-12T21:24:55.626956+00:00",
+      "last_checked": "2026-12-20T11:28:32.751481+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -3043,7 +3042,7 @@
           "price": "2.99 USD"
         }
       },
-      "last_checked": "2026-12-12T21:24:56.153742+00:00",
+      "last_checked": "2026-12-20T11:28:33.315257+00:00",
       "runtime": 72,
       "release_date": "2024-02-21"
     },
@@ -3056,7 +3055,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://image.tmdb.org/t/p/w300/9M8tTHbYFrGxCXxNMvAkvRbhtER.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/cYUaKfIFqnhhoWsF1AX4cgcvotM.jpg",
       "rating": "",
       "genres": [
         "Adventure",
@@ -3064,13 +3063,6 @@
       ],
       "overview": "A young boy and his family set off on a sailing trip of a lifetime. Excitement turns to terror when a violent storm erupts and Michael and his dog, Stella, are swept overboard. They are washed up o...",
       "streaming": {
-        "roku": {
-          "service": "roku",
-          "serviceName": "Roku",
-          "type": "free",
-          "link": "https://therokuchannel.roku.com/details/c5e604d90fe95155bb68f0337408fcb1",
-          "quality": "hd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -3083,9 +3075,16 @@
           "type": "free",
           "link": "https://tubitv.com/movies/100051804/kensuke-s-kingdom",
           "quality": "hd"
+        },
+        "roku": {
+          "service": "roku",
+          "serviceName": "Roku",
+          "type": "free",
+          "link": "https://app.roku.com/details/c5e604d90fe95155bb68f0337408fcb1",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-12T21:24:56.688608+00:00",
+      "last_checked": "2026-12-20T11:28:33.843921+00:00",
       "runtime": 84,
       "release_date": "2024-10-18"
     },
@@ -3098,7 +3097,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/7520892/poster/vertical/en/240.jpg?Expires=1820642261&Signature=jyckhoaqokj7SGyvTFRbsTVLvenv~epWAAfm1l7pa8J6aWiry3SwRnU0~Ygr~2TOLrVdJ1yTFRY6iky-0CB0kKDp331wXz8aI09wHY27Dcr0XX0Lbn-3ePq8FFDgrur542YqLhNcHcQH9VKGFlEO5Zku0vn8i2XnJCOc3vZNZzGQESUSuLPWWY1lXMzZvzqhoTSzV~FnNoszwqTBB3Y3Smb~dzCiqZqlozL-xOKtWtVfcabClUq7PeThoStwHf6liMJ0S8EcdYGIblVv06syBBWC64YeZapte8OlnUTm7Rl74Gw-BGFLWO6mK9HRQ9q0E33StZyhqggbUdbMekZ2Hg__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/7520892/poster/vertical/en/240.jpg?Expires=1845080050&Signature=hgxVn8qCM66PZSp~AfcYJlUg2mS1dAjVe1F--NTN8KNq3FG1gYU3tiAs9~g2y3zCZyj61atUkzBon2od6CAn5AeRoPMoxsKVMsITfKRlhN8FdWCriLxLHNWfnUqpkLSSPawMvn84ZUcYz3~W~4zlSv6DF4qjOybWFPCxz4VRzLhRjlxAUc-hQkXkhwh7Ht-f1JQk-4QmpKCmciBhgMBFNEUEL0kzrF8aDAGULnnhqlW~~hxnGKLhLtcqPJkZfhdk9C1hsiL0ARSZmhDrPiRqezZFbJYMs1tBqy-JxDlWWH~3lVHowNEybKvpcceroRmtxRY3rSXAV5f6vWN3LIP7Aw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Action",
@@ -3116,7 +3115,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-12T21:24:57.208880+00:00",
+      "last_checked": "2026-12-20T11:28:34.405408+00:00",
       "runtime": 83,
       "release_date": "2024-02-02"
     },
@@ -3347,7 +3346,7 @@
         "Drama",
         "Romance"
       ],
-      "overview": "Two hockey stars bound by ambition, rivalry, and a magnetic pull neither of them fully understands.",
+      "overview": "A romance set in the world of hockey; Shane Hollander and Ilya Rozanov are two stars in Major League Hockey, bound by ambition, rivalry, and a magnetic pull neither of them fully understands.",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -3371,7 +3370,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-12T21:24:58.036351+00:00",
+      "last_checked": "2026-12-20T11:28:35.146401+00:00",
       "season_count": 1,
       "episode_count": 6
     },
@@ -3386,7 +3385,7 @@
       "priority": {
         "dad-movie": 15
       },
-      "poster": "https://image.tmdb.org/t/p/w300/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/2Aexrr55eKl75kf4SHzx0mYFEli.jpg",
       "rating": "",
       "genres": [
         "Comedy",
@@ -3394,7 +3393,7 @@
       ],
       "overview": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to brin...",
       "streaming": {},
-      "last_checked": "2026-12-12T21:24:58.563464+00:00",
+      "last_checked": "2026-12-20T11:28:35.709610+00:00",
       "release_date": "2027-04-23"
     },
     {
@@ -3423,7 +3422,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-12T21:24:59.572816+00:00",
+      "last_checked": "2026-12-20T11:28:36.626328+00:00",
       "season_count": 4,
       "episode_count": 44,
       "watched_seasons": 4
@@ -3440,7 +3439,7 @@
       "priority": {
         "dad-movie": 5
       },
-      "poster": "https://cdn.movieofthenight.com/show/1257/poster/vertical/en/240.jpg?Expires=1818350783&Signature=f6G0-B2ybkqb8A2HOFIbR5th-Hu-u~6aZCcUsDox7o5GEZWLa2XWPT5Reav-BODC3wa62S63kysVVFDJcVcJ6J5odmmDMTO6ZxN-W5sQEKHQfjaWollcocyqnrfCW~-Z92QJu2QhswZ1VDJFqcfrv2YKplcH-5VlP9pdScuxo7jhGLK7fEXBU2dipPAQ5tHykPhn96MCBXF1nzRJRZCTNfAtK93kNe8r5sDzHNQaptX2kVoeWodlsKsEpBo8F9sVyYmeJOaSmynUJS0pn60gj5IANlJJEog7-GTxKlnufYmxliYSAO9eL2VduE2tUezIsCJ5uhYZsWKSyfSudN87rw__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/1257/poster/vertical/en/240.jpg?Expires=1845032920&Signature=BBC-Zx8P1DCsfBpk63MHsvhDKd2XqNlnVbcyYkOhW9KPMX6HkKM0WBonlipxQJNqFjyn8BUUD6mv0VP1PWQOpxFD3pT-5noBgLdGcpVmQ4fuRkzNqTri08VUbeShPCQAEC2zyEn~BlepJNI7QJIbmx~SSR~buzPtNIxhVP66qKA9CyBXQ1exPs8jReLX6DbrmGbVjrMoPOqSgbV9-csIe85KoLnYwkqrMIMlCMHpMCb9~-AqtQ7tqvADJACJ4Qk5qRu0XykKf2ZDRjd9T2MOyujwQzEeY6MUjbzwbTCCpnymqqU4~hZ0f8zehshbZ5LGwCXolhL3OE-sVHLcLVs~vA__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "R",
       "genres": [
         "Drama",
@@ -3463,7 +3462,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-12T21:25:00.102186+00:00",
+      "last_checked": "2026-12-20T11:28:37.193092+00:00",
       "runtime": 97,
       "release_date": "1995-01-27"
     },
@@ -3479,7 +3478,7 @@
       "priority": {
         "dad-movie": 7
       },
-      "poster": "https://cdn.movieofthenight.com/show/2869/poster/vertical/en/240.jpg?Expires=1817912470&Signature=PN71zNZkrC3jFzpCB5ESFQSyZMYtjCy-f1QaaeaLIzLdotYmZ8b713~QcLTb-6rvqfm1VILHkVl9UnFHBc7NpnVh~IhG5kSJU1g52R3~5C2VRLalrFDKGSFN8oR6EAMPvatApvRJJj3glTyBDE40jQFr1Sjs1669u3sDW-Xmdddr3f6z12ZUIyplbLt9vycYMJ1Qe50BK03FF-WEsY8wgJxorTLtPZQi6OOtqzzhzgN01agHUctDJMbTiwqPEkhBgPwAZ7tK2S~VaMkAgheZQUQLL1siElH23vralwIKKiiUnAwRmjjDxNWbZMjd2q4B816~GgAjv9Aap02oKZYa3g__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/2869/poster/vertical/en/240.jpg?Expires=1845029999&Signature=RIg0b98pkAVi2SzGZXTyvDmf6vW~Syjfbp6FgxTFG-p~vCjK-Uf25mS0AHDPxIKVdu2RB9spcKe2WGDcgfI7PsjPnENrtmUIK8JG4EVs-U26ktYDgxLXWatCYRZJMJLAZikC7plEeLtUA4UZxBYhgoJ6MIDbPr3QrdBxtQ3hlhIqEvJ-3jfe72YEljqMT12cqys7hjL5S6cN7HxgINI87TEAOFmH4CYF1NmKvAG6pRgn3IFq1wMJKICxoho5HLSTZbh2tcz6ItvMS~VOoVgyWE5lOV5cxQfSM2GapNEkW98zJ2nNQlsGNI8FoFMkbde0QnCcYTIm4oRJ~Jdl8nW~jQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "R",
       "genres": [
         "Drama",
@@ -3496,7 +3495,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-12T21:25:00.456586+00:00",
+      "last_checked": "2026-12-20T11:28:37.546329+00:00",
       "runtime": 104,
       "release_date": "2013-06-14"
     },

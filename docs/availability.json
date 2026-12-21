@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T11:28:37.546460+00:00",
+  "last_updated": "2026-12-21T13:58:45.552776+00:00",
   "country": "us",
   "items": [
     {
@@ -808,7 +808,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-13T20:44:16.573637+00:00",
+      "last_checked": "2026-12-21T13:58:25.903026+00:00",
       "season_count": 3,
       "episode_count": 39,
       "watched_seasons": 2
@@ -941,7 +941,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-13T20:44:17.784333+00:00",
+      "last_checked": "2026-12-21T13:58:27.691047+00:00",
       "season_count": 3,
       "episode_count": 33,
       "watched_seasons": 3
@@ -1432,13 +1432,13 @@
       "priority": {
         "dad-series": 16
       },
-      "poster": "https://image.tmdb.org/t/p/w300/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/klL4yhwiU8aF4AuF5dCfJA9sRnS.jpg",
       "rating": "TV-PG",
       "genres": [
         "Comedy",
         "Romance"
       ],
-      "overview": "Modern Family views three families through a documentary-style lens.",
+      "overview": "An honest, often hilarious window into the everyday life of a 21st-century American family -- gay, straight, multicultural and multigenerational.",
       "streaming": {
         "hulu": {
           "service": "hulu",
@@ -1447,18 +1447,18 @@
           "link": "https://www.hulu.com/series/modern-family-883c414c-34a3-4fcc-b50a-0ad5a184c977",
           "quality": "hd"
         },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0IV5WZ6TUSCYEZLQCQFKSN3Z8B",
-          "quality": "hd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/modern-family/umc.cmc.cmw0vccgg7hpwfa3wgvvu5q0",
+          "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0N4OYGW2CLLQZSLPX1W45S43O0",
           "quality": "hd"
         },
         "peacock": {
@@ -1469,7 +1469,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-13T20:44:19.030539+00:00",
+      "last_checked": "2026-12-21T13:58:29.357694+00:00",
       "season_count": 11,
       "episode_count": 250
     },
@@ -1484,7 +1484,7 @@
       "priority": {
         "dad-series": 8
       },
-      "poster": "https://image.tmdb.org/t/p/w300/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "rating": "TV-14",
       "genres": [
         "Adventure",
@@ -1492,7 +1492,7 @@
       ],
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up ...",
       "streaming": {},
-      "last_checked": "2026-12-13T20:44:20.202866+00:00",
+      "last_checked": "2026-12-21T13:58:30.944763+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -1521,7 +1521,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-13T20:44:21.298535+00:00",
+      "last_checked": "2026-12-21T13:58:32.446670+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -1536,7 +1536,7 @@
       "priority": {
         "family-movie": 4
       },
-      "poster": "https://cdn.movieofthenight.com/show/19787/poster/vertical/en/240.jpg?Expires=1821647487&Signature=ax1PknOMAi-kCx289hqNliVLggxxAZDIzPLpBSH1ZhlscXbSst~A2SZEGbM6RKe7w~vTD7TLYQCOMPUzcnKoYKgnS-RyPI0bKHPFU64nbCZ2PVIQBq03O7Iq45tcs-Y4oTzyOtBjtNwM9HfTdJmfexrqrMVcuawM4vBzgFYjFOq3E825v5T1tgV4fRqnGTH-BLAHHVD97sVIrflanyOsGv~lUXkOSabxyENmCdIGgG0LLcy3~3eObYylAHM6nNhokcMUg~cA4INIBXTENCulsuogfUEp2XEqAExwSwamRe14QkzIkChQhaGLNRd11hCM3HMPHiI5u0i4u4dNga8tPQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/19787/poster/vertical/en/240.jpg?Expires=1845166534&Signature=ITXOIoVlVd7jJb6c9OLIVe7Ls4GjyX3zf0lODG8n2UFLZ0e1ezZx2aw8RWiXgt8XNPNus0VJoKeiYZXriNhWGM1Ro-GhhlT0wkuLiRTorR4totVYC~PUGaN0IghGRwSIKs~3SLOkIL0DoMhLgoZ1cJsAE8RpEtUGHruzeR-XpVdI1kf-zPyXOXLMG9ymCH4k~PyLSXw6lDn8fvbWVn9qQvJb2bg8Rx8QOQX14Nt3AZSjtE23fKlvhmIfUcW~ELKdeul02xQihDdWqFQdXiEh6tkD5POhsYTT945sDjxg0i6n6ovn~9HmDFwPUlcvLBFrMJBv872QrKVGRzWvC45e9Q__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "NR",
       "genres": [
         "Adventure",
@@ -1553,7 +1553,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-13T20:44:21.966023+00:00",
+      "last_checked": "2026-12-21T13:58:33.297678+00:00",
       "runtime": 96,
       "release_date": "1990-04-07"
     },
@@ -1568,7 +1568,7 @@
       "priority": {
         "family-movie": 7
       },
-      "poster": "https://cdn.movieofthenight.com/show/172/poster/vertical/en/240.jpg?Expires=1818351759&Signature=drRkTrO6-kVhAfL5Z77dcsx8IyRfII-~5MFEIZQXafGursOFD~iv~~QhFOvHnPqlPpYqvkYsan8Dgm6xh5iVfKOYMKwwezB63iD7gsXu8qHENHpllg~lS18nEcZ7-DXJdNj20Grj0hoV8jVxw~QTQLwculLt1Ush-qtdC4UXrrfwOu4aLtLUsqAAf83uJ1sKgCwvvKjoOOmtbnYXhO6Sc0DU86soroHJEzAOYwEuUMG64TpkiNG3TURRCr-JX8FLIFjPuX8c3~HXjMrOSBYktEgiEtcuAM~hrJo6lENV5lu41PGEv8l-PO0qfTK065R9KpRZ-Dk24gVWsxpMM~nC4Q__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/172/poster/vertical/en/240.jpg?Expires=1845019212&Signature=HW3SRclDs0VNvEQs0KQwaeZsjcapSjPf1D0grMrpxMoiQK2jS6fT3C3xE2UKQZC-dVPxtHU5lc7Dpy7Pj8OZFhcJBU2s8wuoj-GfF5~QvDHu7gNLOcVukvkcwuqNRdWicn32xPTs3QVyeRlyCrG5TknuMm-4t2AolnaTvssVqJ3pETXr520ZLF7iW1yk88Kn3jT4ejqm~3QSYk2q64xMiTUQjUTfJCCzbLVLBhCYMOFZfMii9YEq9ASU6pjMy4WcAdIQ1sAjjLBr0vqK2OtC5SVzwQIGj5vH3bgkSOCJpws8D0TmveoEos2MLVeogz0mTqQGwmNRjHq5QbgUvHZ2fg__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -1577,13 +1577,6 @@
       ],
       "overview": "Carl Fredricksen, a retired balloon salesman, is part rascal, part dreamer who is ready for his last chance at high-flying excitement. Tying thousands of balloons to his house, Carl sets off to the...",
       "streaming": {
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-f820c0a3-e646-4b75-8dd1-87f6d776c32b",
-          "quality": "uhd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -1591,6 +1584,13 @@
           "link": "https://www.amazon.com/gp/video/detail/0TABLNPBTRG498WFPDZBLU256X?ref_=atv_dp",
           "quality": "hd",
           "price": "3.99 USD"
+        },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-f820c0a3-e646-4b75-8dd1-87f6d776c32b",
+          "quality": "uhd"
         },
         "apple": {
           "service": "apple",
@@ -1601,7 +1601,7 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:22.414145+00:00",
+      "last_checked": "2026-12-21T13:58:33.937684+00:00",
       "runtime": 96,
       "release_date": "2009-05-29"
     },
@@ -1616,7 +1616,7 @@
       "priority": {
         "family-movie": 9
       },
-      "poster": "https://cdn.movieofthenight.com/show/14625585/poster/vertical/en/240.jpg?Expires=1819417376&Signature=Gxyd3kF4o2G8uSbC8XZJQ4sGC~~2ut~4IoesbbkAG9o4sMcIm6GdhNhVpJGbcehQFIHivZR9J6EWB99zmzh2TiRaZ~kZ7cE~goz4M-bQ7pWP2FLRMUTufruz9ZchWdXpGTdI2OrPL-CmEqEt5CqORBXfRGMAFWkDigeBtqedBZa7OL1hBtFU8QbuLt9sDHbV6q-TxOhvLJy8cHEM~wdHR2P3TTFT-BCyxV7nGT09DFHzxxE~Ma7hOVcbchGMWj~9EYOoxitoAO0EyJ0WgyR9P2LQUUvDxxI4op-VqkfXXjRiXSwKg4AfQ-SHrWJNSUzzeVAA4~ApRq64MTIXnSUgTQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/14625585/poster/vertical/en/240.jpg?Expires=1845086410&Signature=fbq~7TTYybjw9MXxtN9QTyN82~VczZCbCichy~fEP5wlwqvg5y5bmg~KOAQ1DU-KktIkruWQWCsOWSdEpXtdM0j6mUdHdi3szYQUyvZ9p9iDS7qwFLNhuPPYOX9dUNDI~onHO5LRkHZzGx9~EOlGLpBexPnS-JexsgHgPG1SalkFLQOkxggOM14qGQUyJCE7tD46M-Y97Q4l17Ws4BQ7Y56JsHAeaShe1gGysf2rJl3bwmTXvAsqzqGftjMI6OakowNLmCx-vBUICvA4SFIaFpbqfEDHDstQ3LKORtGrKz6Tc7EOqoAhglIBmQLbBAtURQ4tZYJVZebHEnvVBu3~eQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -1649,7 +1649,7 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:22.859799+00:00",
+      "last_checked": "2026-12-21T13:58:34.580713+00:00",
       "runtime": 98,
       "release_date": "2025-06-20"
     },
@@ -1664,7 +1664,7 @@
       "priority": {
         "family-movie": 10
       },
-      "poster": "https://cdn.movieofthenight.com/show/21714/poster/vertical/en/240.jpg?Expires=1820745313&Signature=L-XbNCANWUOPSJsZN7fEqRwUpenzM8w8Z5NWgJLVrvNfyG-tKYElQCsxO16W11gz0-Zt-qgKrYV9ACUQJDb10wfVnY8MKfAJUf2bpuiXZ3OvO4F1khJekwnL9s3E4U5MLbMLQ7jQYIYfhR7XIcFJ7wV6YHUaABDbcgxKODdSvFE9ftva0EMIgpTEc23xluNflezZOLLnerYRYuIn0h~jYmcuZAjgsHcltMROU5QOx-HykOlLOpWULwdb0Sbd2aP~dLRuLAetwZHbCEZpN62oiYzeXN515A1fLX4BKdAukq-GPM3rK-Rmu9NlVKkebqM6-7XXUyQz66arXxW00Ikatg__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/21714/poster/vertical/en/240.jpg?Expires=1845190573&Signature=VPmUgmBnzKVl4PLjPPBwv~v87w7bgtaPuLrrUF2kWs-0BmUwpbwQU0EmRyYeN81z14nGcgc3Otbioq28vsbPw6C4hituXaY9XL9jhGZiysoO9tifWQx4TIYzbNmBL7eG8KgRkdOKSa007DcaePhW5VuYy5QlalPFW8q3ys~UpLn6UJ775kZOTpYRQSudVJmf0aj49hgkDoBxD89-Gs~Pv1NJhWpSzQN4sf3EbkmL0XuA7vo6p1RAoP3KNzroU1~V~hoY~tBv5cQ3E0rii37L3oHoeeQbWFjuw0I~JfeW84UYX6KyypXUpBgWBccobe08Btehx-QU2qrtbMmgaQCW9g__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "NR",
       "genres": [
         "Adventure",
@@ -1681,7 +1681,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-13T20:44:23.322769+00:00",
+      "last_checked": "2026-12-21T13:58:35.145675+00:00",
       "runtime": 96,
       "release_date": "1990-04-07"
     },
@@ -1696,7 +1696,7 @@
       "priority": {
         "family-movie": 12
       },
-      "poster": "https://cdn.movieofthenight.com/show/8396/poster/vertical/en/240.jpg?Expires=1821744495&Signature=DipKb2ALCuNqz4LygbNvp9GDFtyri9BmWPXDGDaq8D2eMKAYqErbscDn0ETax3dwslcksM~oWntITyDv-JSH386ggob1iZgT4pgCPrPJDsbmjTOe9RYNp57aase-Vzo3MPkocq88QSm4ir751UqjQLVmlwCJwj6f5ZrdVBv6~3cdHkTnsmUqmV4Lgszfk-ZEkfWqi5ePqoedzB~OaMZ~3BsjSSNv81YQrpE-cR46KYJDV3-9WM4svc2IiiVFzwHmzTDEph7ThmSKG5En1Y0qI33ElkXtn9lrz8GWtge28bOqMHBAgNXzixNIIF705PIkOroNMcXip~TmY9ZT8EsxIQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/8396/poster/vertical/en/240.jpg?Expires=1844942650&Signature=Dm44O5s1hRtQPwMxEwl1tPyWd2rsXT-anI335nnnsVINDFbWRIpSez6S3nR2wxiGkwJbdo8eIAgOeScaESt16fUQt11L3C3PZXbF2xC6sA7k2IFwUfEh87riS~cKlRtY4ovwmuMGcDK3KRpqb52RuehFaMuQ~rfe1a4Xi4sgYQvoszMG9eIgSUPC73noZKvc-4zxnreYzODkI9DFeHcURG3e9jdC-~voN~xXmwuDtm3qZda5ON~LaiCOj~RO3lmxcPMkFNFPAcX98Bg6S96TKCGYDGlSZeQZbkJ7SY1RzNPXvNRPj3J9RqZGuDOvZ3Cc3-OLVSI6NArxEMLnbqSv1g__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "G",
       "genres": [
         "Comedy",
@@ -1714,7 +1714,7 @@
           "price": "14.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:23.731548+00:00",
+      "last_checked": "2026-12-21T13:58:35.711893+00:00",
       "runtime": 90,
       "release_date": "2007-11-16"
     },
@@ -1729,7 +1729,7 @@
       "priority": {
         "family-movie": 13
       },
-      "poster": "https://cdn.movieofthenight.com/show/16604/poster/vertical/en/240.jpg?Expires=1821615944&Signature=d1kaEV6ElLX40xeVxdBv5b~DwCF-XSUuE9~Nb20Op2YfSD19WuKaQpS0QF8M4D8OuJMId4I7g95~76PVCya7Q9x3Y5HuWjlJHxtDivyFiCkTWApmCcjkC392SNsuXWMKrzbYYCIa-eqWsiYUCTqJQ7WyyJ1WlcpT0bbpBDG5uznOuzOdGAUth68sdy1rfGcthKSzGvcUish9dL1hS3oLa-IrOGQX2ttJMRG7uWZGgwbq5b~QkZMpJIBKnDEJ1y4TeSsFzjFVE1vqCbwICUz63PrIbySfIiiPqAMqV4QN5z71xzp1jRe~r9VGjWvAzzgy4v7wE4kBdCDn0H2W~5ABmA__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/16604/poster/vertical/en/240.jpg?Expires=1845171866&Signature=CiLUA2-wWgu2hLxYH57LCPqY7MrkiScc9QfCux3x31jpT5bBJkXTIDSr9-ma-CAfGw7JZZJROhnN-VbQWi5FXqhgvfSQcVCk4VOzsnZGyJahPIj6OC1r-IO3j5ARykUsmTKFgLrp2aDL4qbxMcrhSfIKVA6U5kGO-ioq9UWuikYK39B1FzlMnkKJjPKgkI5HCHbpkWjb2PAsyRqC87g-Gk-uVCG2wnkPKwoS4rx7yVSd1WfZ~Lalr-NLPg8coSWC1QsaLQ4~WdgbJjX6QI3gGiJ~2qizma9GKaKrBTBm0bD1Z8z7cDYbYwp1sxgvLzJ3Urt3v1VnsNGAzrEfb0KapA__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "G",
       "genres": [
         "Adventure",
@@ -1746,6 +1746,13 @@
           "quality": "hd",
           "price": "3.99 USD"
         },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-abee744b-d8e6-4f7d-a9d2-1f3934877171",
+          "quality": "uhd"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -1753,16 +1760,9 @@
           "link": "https://www.amazon.com/gp/video/detail/0NLT1F7A9RLKCFXCO4CXY7LIKW?ref_=atv_dp",
           "quality": "hd",
           "price": "3.99 USD"
-        },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-abee744b-d8e6-4f7d-a9d2-1f3934877171",
-          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-13T20:44:24.177518+00:00",
+      "last_checked": "2026-12-21T13:58:36.357093+00:00",
       "runtime": 98,
       "release_date": "1981-06-26"
     },
@@ -1777,7 +1777,7 @@
       "priority": {
         "family-movie": 14
       },
-      "poster": "https://cdn.movieofthenight.com/show/1060/poster/vertical/en/240.jpg?Expires=1815910904&Signature=egwPxHTJzwOjoG~0srhh0AVyrMIbGlM-9Nn-oDGWOqCw1-k0qL7aJvvLwtKj6xj~zaq08pvj7X0izq8tTGZL5KRu8yqnmvhP6LwjftdqnEoTlYp9~UUNIskKUQdTwStC677IRIQpcC05Eb8dJAQ~SrWHDY3YkbJrAqFenkqFWwAn94FxKOjo~MESrXjYf-EBLRd01vgv48NLS17OOIqEOyUNNbO-K6NNl2CkGdbQqEC0twkGVt5cQGsVgf9QFZ2okf127fRx9axbBKMxxG1~6OYdCno0kawkDIOS2hx7FALlO9vwlXsc9y-LGC4aaeod2HEW9m-Sk-AlfFPH~DHiOA__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/1060/poster/vertical/en/240.jpg?Expires=1845032926&Signature=g1oCXhE7np2-XkBLQZ8tC9W4cBoCTGogF80gEWOfcC7wgdbOWcxWV-hewHOmAGdn-PO9I5Oh6FmoBFikjb18TfJ0nz9Kn4v8rjYiUCu2iJE8S3uPruX7pAXbyKlvg6VZKY7mL2rtdb-YVjtFjpmtoRFAWP7ZhjpzLOpXdpyPz0tQgxRPgUTUhJ6mcOcKIaBeiNXp5VQMynM2GdgSOSLFCn8QPnq-W11a4KA2owptg2KfADq1r~VxJflTIz4bVWLkmFyTJcuosZldO9yjx1fRABCzyQYJ5VyU4vpthSPhtSudY--OxB7PzUi8JzccMj0Ywe3ZNoLsIGPO~AQaL35D2g__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG-13",
       "genres": [
         "Action",
@@ -1810,7 +1810,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:24.615589+00:00",
+      "last_checked": "2026-12-21T13:58:37.000374+00:00",
       "runtime": 134,
       "release_date": "2018-05-25"
     },
@@ -1825,7 +1825,7 @@
       "priority": {
         "family-movie": 15
       },
-      "poster": "https://cdn.movieofthenight.com/show/9369/poster/vertical/en/240.jpg?Expires=1818648892&Signature=OZD0uRo0PnYGW~FAx2p5nrY5Lq721~tawUuRGTRhj3o3Pjz-9PlLyCjKDGYiTSeFzoqSTWnNeKlv58sivAPBBlwPNkI4t6XgpY2YTFbeEPz60bdDqSo8uJ69WLCnf7yB46-lzcTSLSDlbn2pcnCHqdiSFu4Z3QDM6CLT-Gu2Up5DiD0XgOfsJWQ8hM8njtXG0jKAuUK0Os-RttBgKwGU-1i1QrxYlgFO0oypOasvvd1cjOK6jTSPCFStMCXZz41CxzNyx0Xbh1WhqdCl3i~vMthVEoV22pOTuJRSLPXb2ucevAAFwDuVQ~PPirQ0yciZs~Z2HmssrpntwCDG2YRq3Q__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/9369/poster/vertical/en/240.jpg?Expires=1844942378&Signature=Fif0dAFZem~wpp10Pv0DKZ-9C71puy9mn1Bl7Vub9x1w1iBWL1wzyOlqqDivRTe~tO5bQTMJG45AvgPgB8RMoq1~Zjy3VdJP8ucbxYJNzO4VAAz3WOEzudJ~eGXdtyHQZ7EVUvdbWyNxadQoO~L8zYx07DEVCySJ7W5UqCMPfFF~ZOElr5vM8qGJW-s6dypACaUWYiA1g90~9YRtQ-l1AnhzzUcNcixFQ-n3RUGr-Z~XjJWFOhuQ8Iq8Jihk5-QTkZ7BKovbRHCZtTitmkPk9pvMuSJvmv-0z1FEbVUGhbZjgo2g541s18gyMZe0aub5O9R-vOr4fe7bcDHQ-Kmfig__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -1851,7 +1851,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:25.026448+00:00",
+      "last_checked": "2026-12-21T13:58:37.636392+00:00",
       "runtime": 97,
       "release_date": "2019-09-27"
     },
@@ -1866,7 +1866,7 @@
       "priority": {
         "family-movie": 16
       },
-      "poster": "https://cdn.movieofthenight.com/show/4987/poster/vertical/en/240.jpg?Expires=1814479375&Signature=faCOCPislMxXuYR8KCAi41ObV17T5OYGSFOb2XEAK4oOdRfzkzjtkvKM~9oo97k4c4tcpkqx~lreqJuIIRyjM64UrD-cCNguKEzr7EbjZ3C6ZOuwWWc~9LQNkLWoWaZPHUhAdv~QsheJu85aJid~EncxiWMmdMyTBVTRUftkoQHWNYT1XTCpcjkyLr54FSfVkF8vaBUJ2gfkgo~YvszwhnNlip6Y1cCSSgVwMHHpFt4dL78H92BZ3RpoHI8v-gMxelDvv4hOu2tVJ4PaaFlcmPPNmxDDOxKBbOM20gbFssD~74TWFg6hIiLid6GbF~O9Ue-6vrHXL5ZwnAJlroUdSQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/4987/poster/vertical/en/240.jpg?Expires=1845028706&Signature=iMB3u4ELyPdCE8D3fMu8CbhXppzNQFxZWatastqvBX8sFcwg8KOr9G5nr4PA36RfebB1JwyHQbG-ufqzA~ldCzfpt5~n7HbLL2cwDrL8BAxLlaGKHdl6WEWxZ30mQGrSy7333fYOjiPFGpJ5u2dgVA5sajOIOlENyiQdg~45KR62dZUWT~KMSPY~73Pv2Ux2aVZsKj9z4Wh9qKQhTWFOZ6SXcFwwKyVBQiFpfZSHcmBcxRGJoxH6WmkZaOk7nR2Kx6YgsYSH-~GrvKGm3DZjSbyGLUzsd6Z~ZNFZXWAUJAJY4OLYCJy5VQKDB-Di7mEricnry1noOsbEdVWwDSOROg__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -1875,6 +1875,13 @@
       ],
       "overview": "Walt Disney Pictures presents HOLES, the fun-filled adventure starring an amazing ensemble cast, including newcomer Shia LaBeouf and Sigourney Weaver (Galaxy Quest), Jon Voight (Pearl Harbor), Patr...",
       "streaming": {
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-43fe9e3c-abbf-436b-b8af-9741bd8f732c",
+          "quality": "hd"
+        },
         "netflix": {
           "service": "netflix",
           "serviceName": "Netflix",
@@ -1889,13 +1896,6 @@
           "quality": "hd",
           "price": "3.99 USD"
         },
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-43fe9e3c-abbf-436b-b8af-9741bd8f732c",
-          "quality": "hd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -1908,10 +1908,11 @@
           "service": "paramount",
           "serviceName": "Paramount+",
           "type": "subscription",
-          "link": "https://therokuchannel.roku.com/details/e174f1efbb935aa191af7de462328790"
+          "link": "https://www.paramountplus.com/movies/video/ALVE01KKW70XBNE65AQQ9DFGR14HVZ/",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-13T20:44:25.444699+00:00",
+      "last_checked": "2026-12-21T13:58:38.284596+00:00",
       "runtime": 118,
       "release_date": "2003-04-18"
     },
@@ -1926,7 +1927,7 @@
       "priority": {
         "family-movie": 17
       },
-      "poster": "https://cdn.movieofthenight.com/show/8947213/poster/vertical/en/240.jpg?Expires=1819282375&Signature=IU3KO2CtWWOH-cgSi5f1MiMC6DehwKzinTboHWRlpNbXOTvZG2tTU3BSfBOSOzEiiCYW5tAO-T3tMXtdzIiJ-BBIjP1cYFA9hUlSW9tg9LwUZn~TECTuDq39Q5I9mfRorKS3RGrYPyszmykE-rfXBcpVNtci20URd01MtsgrqiPRoCwUelnJTsk1Jm-3ohjKMmhyYIwz9R-kZqg3C6Z1PMPVdELnWrV~T6jpXjLMvqoUB6qEj38cD3OpTyVtBLNN47cuoLt1EjFZ4MQotkugt78UT3rh2iv11jc6Rr4uIwgWBRI4EgWgiN0-U0sSaQ36M3ahcrjW8UUvo0dN1~7ldg__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/8947213/poster/vertical/en/240.jpg?Expires=1844942521&Signature=CZ3~8xYnF-rwfo21oDeJ~zKCbeOx8~15TVQqP76EPaLw08LQEbXK3ZBZmMedKNVYNZJl31ZiQ9SochNV3OUURh3aOW8V28A9zRl28x-WLrA2goNWoteSP1sSWATz7GUkbc5EJIDBjLRj0aZs-wuUDeY1zRfCMWFf0dZjuLo0lyvlWA2grsEyCZq5rc3Z6HHZ16FvUTTXZz1MJKM2KhdakizPk~8d~VplELcEthplQg1-9TX148OsVjQ7CWMaG0rB8Lhc8HjT5T9d-u1vGBjUkrU66nMT4Lak3GtojMfvQx5GagRT2YoXV8KlTlW7V5ijoQW~bX5d3CxyaKEeCF0uqw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -1935,14 +1936,6 @@
       ],
       "overview": "When a flood of biblical proportions washes its home away, a solitary cat must seek refuge with a motley crew of animals (including a dog, a capybara, a lemur and a secretarybird), who gradually le...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0O4ID4HQRWTX3ANR58042XXJY7?ref_=atv_dp",
-          "quality": "sd",
-          "price": "2.99 USD"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -1950,9 +1943,17 @@
           "link": "https://tv.apple.com/us/movie/flow/umc.cmc.22galt2spi1jlic15bdjvf1mz?playableId=tvs.sbd.9001%3A1783709215",
           "quality": "uhd",
           "price": "3.99 USD"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0O4ID4HQRWTX3ANR58042XXJY7?ref_=atv_dp",
+          "quality": "sd",
+          "price": "2.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:25.886239+00:00",
+      "last_checked": "2026-12-21T13:58:38.928138+00:00",
       "runtime": 85,
       "release_date": "2024-12-06"
     },
@@ -1967,7 +1968,7 @@
       "priority": {
         "family-movie": 18
       },
-      "poster": "https://cdn.movieofthenight.com/show/208/poster/vertical/en/240.jpg?Expires=1816220389&Signature=Ief3VXE9qpXAZfurCYFIYgrbWDyV01YG30lLzv2EK34bykUKFsp4byZLD-v2mnyGDJ2ixMevFdoV47IB-V99P8XuiteOlHYEd-VDq8YJ5EmyvZzN0lUi7mRbrCpR7gv-bFXTA73EDQ17-xQEz7MT9d-tIbfLSo6riBFV9ttogj1POrvhQVhScn2oflhNPXDQXiJa4MXpsw99Jth2wSHV2Sxu4KkYIZ0hev-VTqIQwMvCLWQV9202jEHmbnLL6i8rvUFYh8~jIOkzNTDFn0nyHpYevLqW8-8Ea-iQ-bNNYViNLZsjpABwouLP3VoW2pRc0HC4JGsreGiVQpcQ-j3urw__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/208/poster/vertical/en/240.jpg?Expires=1845032958&Signature=N-nEOdtYln6WrinFpm6Kx6avQTELEEXQ5Aixp3tcCQm2ews5R~P9JRA8uMo9Iq6kunO0fskJZs3rEbYBch1Xl-HcClpEY~Nqvxmm5-MtlGglbMgzDRUKLsgAoL3lf8xlmF0l3f7fz3O5~psUmCBvnhUK1cDl549HJXQNRDV4QgVXEVkXpqe553rzcu6uSBcYC-HP26nvhS-SAZ0MUdseIpphf8ssrsR~Cr9Nrkby9~ZLcIHXU0FZRzkemLCW1Oj0xnoMGqHK3bnM2~B-licakyhqFfD-OkeZhZxtRri1sOXIueEIMkoycH9cd9gUGiQXdGzvcuhp4rVonyNNOcQCSA__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG-13",
       "genres": [
         "Action",
@@ -1991,6 +1992,13 @@
           "link": "https://www.disneyplus.com/browse/entity-438ec2e9-a05c-4b01-84f4-18960b363868",
           "quality": "uhd"
         },
+        "starz": {
+          "service": "starz",
+          "serviceName": "Starz",
+          "type": "subscription",
+          "link": "https://www.starz.com/us/en/movies/star-wars-the-force-awakens-26915",
+          "quality": "hd"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -1998,16 +2006,9 @@
           "link": "https://tv.apple.com/us/movie/star-wars-the-force-awakens/umc.cmc.61i3yveu7xby4chfkqved19ka?playableId=tvs.sbd.9001%3A1063466898",
           "quality": "uhd",
           "price": "3.99 USD"
-        },
-        "starz": {
-          "service": "starz",
-          "serviceName": "Starz",
-          "type": "subscription",
-          "link": "https://www.starz.com/us/en/movies/star-wars-the-force-awakens-26915",
-          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-13T20:44:26.307137+00:00",
+      "last_checked": "2026-12-21T13:58:39.564890+00:00",
       "runtime": 136,
       "release_date": "2015-12-18"
     },
@@ -2022,7 +2023,7 @@
       "priority": {
         "family-movie": 19
       },
-      "poster": "https://cdn.movieofthenight.com/show/440/poster/vertical/en/240.jpg?Expires=1816218522&Signature=P2wI5uh9sCNc85Ed85s0dbqR53p9NPOU4WrJQclHG2jNoQMTA3Y2HNZIcvq9XgHmHUdh8edrPIps5rojJ85ONFRUbukFO6yAjZ8Qi5U8zNyKRzXOONZZaoDmM-eXFmV1JyOZgeYLlcNZduCJiX0izFt6krGdJjXWGXix-q4~vUn-KyeIeR4kh~P4rPhF~qc8ctdtouxWUeJ1igZHmcH4eBxWEU-v23IXILH45w4NcNRueGJWRGtmSj2pbfLR2YWyRmXAAQlsRVOc9gdJD3dcN9CXOLowoTjcHVIAYEUeq0ONHwraR1hHP5IPvAjWhqVt9EMkFc6qh46JVJasE3yBQQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/440/poster/vertical/en/240.jpg?Expires=1845032946&Signature=MKFXq~cMmywSStN2tWKFfNSCO2IZKr3Hmd0Y9v0PEiIJQjsv8186qluXSlhKpC8sCt1MU~h8efmnHmvdpjKg93rdGbgQXvU7sJUYTe4MDUcftaj08k0Sx2jZaLitWhdP~bxb53u5aJSDuYfhhqBvH-1BqlAlPgGhxmslGQuJZhc4MQOQS2j1iqOUxeBMPxAHjwU~GSQRi4Iuc1tEVdv6fpYVYOck5NnDgJTha60ooOw8SpPhKl59MlUwVUWvTb2zJuPFe0kSG7BITOB0OC3c-fuHCU7oaiQDK6G7yCk3cowiu-DJ-7nkQBScScreAhLhMcNbiWnHvRecArNosiJ0rg__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG-13",
       "genres": [
         "Action",
@@ -2035,7 +2036,7 @@
           "service": "disney",
           "serviceName": "Disney+",
           "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-4c622e6e-6237-44e7-9aaf-db94de0edc3b",
+          "link": "https://www.disneyplus.com/browse/entity-50c1aff5-3051-4839-9ebf-e332c635e216",
           "quality": "uhd"
         },
         "prime": {
@@ -2055,7 +2056,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:26.728740+00:00",
+      "last_checked": "2026-12-21T13:58:40.206702+00:00",
       "runtime": 152,
       "release_date": "2017-12-15"
     },
@@ -2070,14 +2071,14 @@
       "priority": {
         "family-movie": 20
       },
-      "poster": "https://cdn.movieofthenight.com/show/739/poster/vertical/en/240.jpg?Expires=1815913626&Signature=h-IJ9s~1ZamWUJZhNvAHmwuKiJq5ZrUvofnZHH8nIRgPwBRIAWfs86RbJuUEbiDfIxXJFGTfEl43uKlzRywcgoGmb4gZF3WFFYM7vUR1mN7eUfQUado8BMsV6qpFuhNCAlpJ9Ev4NEYkCxxwKj9omreqD9imbeeLG4nVcHjw-vg57T2LPvYWrq22m2Di1CEW4xdJ9jIPa-idi95yb6i-buGjmnK-YAvz9LkJ4wOMdArNFBf0zxzkHCBLe6jJZBY5Mv9QxRKRsgXpHgQi~hv5Hkm1lNGe1K~G8vFAbcws~UQiekt~vu-7FYerydMPLWUM6LRzFuslWADmfTneyzTp8A__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/739/poster/vertical/en/240.jpg?Expires=1845032939&Signature=BW8-dRKXRbKiz4AJtzDMresMsnYgJ0a31eLqYNY2covPsob0Q~5uCn7gy2AsOhGISQ4xRayw9it~rMyggF6NziBb0lVXGzBeN2mFWU1BBKvi7UfE7cxyVas21jGZk9~QkHu6MO0AdfNsEKb9NsH9xntiZMItymaHLIIY87iesKoaqwD12HmRzWoRCQkHl~K4ev93tD-KXpO2ouhOz1sXpn8-QR7E3JM77P6x6MK7RKlwpd9eNiLEMf8xsXcRjaFLBOifa3zzDTDkc1pLfo3anHWgdOOGD5fBRwF0KhfcvxchVbIslx7Wh8XoMYXlgg9-EBvLQx~d7b9YVu7bZguABw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG-13",
       "genres": [
         "Action",
         "Adventure",
         "Fantasy"
       ],
-      "overview": "Lucasfilm and director J.J. Abrams join forces once more to take viewers on an epic journey to a galaxy far, far away with STAR WARS: THE RISE OF SKYWALKER. Experience the riveting conclusion of th...",
+      "overview": "In STAR WARS: THE RISE OF SKYWALKER, the riveting conclusion of the landmark Skywalker saga, new legends will be born—and the final battle for freedom is yet to come.",
       "streaming": {
         "disney": {
           "service": "disney",
@@ -2103,7 +2104,7 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:27.155649+00:00",
+      "last_checked": "2026-12-21T13:58:40.844471+00:00",
       "runtime": 141,
       "release_date": "2019-12-20"
     },
@@ -2118,7 +2119,7 @@
       "priority": {
         "family-movie": 21
       },
-      "poster": "https://cdn.movieofthenight.com/show/335/poster/vertical/en/240.jpg?Expires=1818351612&Signature=Zp8Z1V8-Q6OYUIexjAcXkndJX3mPhl24UmRKJEDQ6UVRy2Az7yehXaa8W7EVT3GSz~BYsklN2LPiDLoJXEjfYR-og5dhTSlbRucO~FsXY3xTt3hUBeNMSgsnvzwECgHXKvr1A38YISSfLTXqcDgKp2p60Jv8YakvnKpb49I9Zlah8iJhs84wAxPNTKHuY1u1VvmTOTLc-A56AVlFI7-6OpmWNmvBbk6r38L6Ee4TvTqmBlDuD0pkRrwb4JJv2dyzsg4WZcVRR-jHTj0xQ0VzdgH6Npe7fA7AozJlU3479TPrzqypHdYdM7c5hKJ4LdYcRJc519t-ZawPzZ2rWvXrbw__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/335/poster/vertical/en/240.jpg?Expires=1845032956&Signature=cgbaftplWn~DpsvlIYljJ4rESIy1Z1bTdzuD3s8ngZtpCyNrVw421PF9s701UlzmVv65o2zSy59nqkyM8D5dXTURiwRH3BodkWr-yiU8vCJSTJ9kaHAjKFXQb1U1j6QZ7xnSzsVa8XyZfm4KUF4lJPU2UJJFKlm1j6MSmt4t~v1lThj4MkRFWcfvbvx3SjP4tVm0CSD4SqBhXGEauCrORRPPhorj925BsPFed-qy1BKd-QqDUtc5BjZPRHA4R000TGLmvPhi72ctl6ShYPWbjiFSuAuZl6cXPG~7sFC4XGk6j03hTlTP66qvOhoD3f4KYr23vEc~kdl1hu~obn2z2Q__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -2151,7 +2152,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:27.633431+00:00",
+      "last_checked": "2026-12-21T13:58:41.486467+00:00",
       "runtime": 91,
       "release_date": "2015-06-19"
     },
@@ -2166,7 +2167,7 @@
       "priority": {
         "family-movie": 22
       },
-      "poster": "https://cdn.movieofthenight.com/show/8251/poster/vertical/en/240.jpg?Expires=1821668047&Signature=OC7nPb325bYWwGpF707QZh9wMBvcQF9r3rw6B~q2Js8rFARFWL5-ChX0qgob-niq1QaU7mHuZCdwLgPvg8r3Rff2QTEYVIAWFAb0PojhjPxt11On5BIFFw4iNL2RxMR3~bWNs5zaNUakZjH1bSSHVFjYzCuhM5WVR3opu3aXQz4T3uMXXlasGoYRTcrEZ89MT9E-rM7-MPY1FsWEOdQSpDNcmbMuSYFKJFOzbaoSljPXkMgFwIZmuwiR9xrEA1oI~kCNiPqHg65lFd6Qb2p9lWteMUCNq1ms4fet8OxfDN2YfbEStj6t9nu2w-s7v8vRWBYUQrtdDGtUZ9edHuSlGw__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/8251/poster/vertical/en/240.jpg?Expires=1845170802&Signature=f3RSaoy9uENeL3Zo5OZ62l-FZnwgG58p0qaaxCRwnY76V8mQVmbw1m0pzI1TSaFhfuiQgAF9Mv3dGiWlWAPuJPJSGGzJ~KO3fnHGKnuAd0w6R~QAajBBsn4UOD5EVVWhKfv4alAQek2VoOwC1JbQOBHTOjvwYBuRdPtlxxLK6xt6FsdRL691iIbVJo9732eynwtIUCWChxNHM6Bp4JX7jXv02bci20Px32vM4kkQdlop~J57rJYjivE5TGNoJlVrGutUnB7uzB0rA9luIYyxtSKezMrGnwzAf19-bwHoo3SBjBJ5iAsBypR~X7yPHW9PJ4ooZD2QcwTrpyYmLo~LtQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "G",
       "genres": [
         "Adventure",
@@ -2190,7 +2191,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:28.175446+00:00",
+      "last_checked": "2026-12-21T13:58:42.140691+00:00",
       "runtime": 84,
       "release_date": "1993-02-12"
     },
@@ -2205,7 +2206,7 @@
       "priority": {
         "family-movie": 23
       },
-      "poster": "https://cdn.movieofthenight.com/show/10913/poster/vertical/en/240.jpg?Expires=1818623068&Signature=Mvvpv9U6SOS0JRrNEYVE6f8O8yPUQiPiKFuEGQWLLUmoPHD3UrIBFT8eCiis58ykArSb4XKr8azLlXihFyQrBbulEW-m5wq~J5V~tj-ViKy4g8Yu4rKpBtoG93w86YKHpjxBY~lA1qyCgbjlD5kfrF57AJMHHMZfbhCqKBQCm6xPWgHUsZeMi-~UfaHrIJJMLXL0Emks8OyN3R9zBamX462QWbrCGzs7q0qm5AZNmJ0CpQt-j06~Fqh~tWwwdgwL0I~zHueqsBrpQY90enxy3QkcLGOAfhk0QPpO9wnqk-e7ilJq3ojfNVcKR7BfHq92GiZS~rtTnNmR1M1CCUUePA__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/10913/poster/vertical/en/240.jpg?Expires=1845089425&Signature=ZC023d6QHjJatlyb57SCEKj2Y6yqpQbAUDcTUzakWvs1rcrNl7iDz-TRBJS7Hy73CXlB2jvsaf42gCrPQ05cZpNsmG5A7xoW9eoQd~g-UWeni8V5q4TlaF5Pq94YT9LZBWeYg99wGpxr84XFVJRKAdoHcAiptOZ8DYN~fcxDDJC2AoDrw~6CDeThZLXBh~uZSZAv5sXRa3If~GtCgtL-cKQdcGWfTTXRAPKMy-QgzuwB47d8jXuaovRCxqlpmCHwPjZ7I9oo4~sFRcuTum-dbJuRLtK5pJkZgBYk23qJ8ko6jU6sX4YrYBNkZEyi1lyH8nSNcRzwnFZ3GkBFyD4LyQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Action",
@@ -2214,13 +2215,6 @@
       ],
       "overview": "Walt Disney Animation Studios’ original action-packed comedy adventure, “Strange World,” introduces us to three generations of the legendary Clade family as they attempt to band together and naviga...",
       "streaming": {
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-30c7bfa8-63f8-4bfe-b257-e64fa816c8da",
-          "quality": "uhd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -2236,9 +2230,16 @@
           "link": "https://tv.apple.com/us/movie/strange-world/umc.cmc.3shrkgkhsjs1ypmfvag6fwmlw?playableId=tvs.sbd.9001%3A1657659907",
           "quality": "uhd",
           "price": "3.99 USD"
+        },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-30c7bfa8-63f8-4bfe-b257-e64fa816c8da",
+          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-13T20:44:28.581800+00:00",
+      "last_checked": "2026-12-21T13:58:42.779993+00:00",
       "runtime": 102,
       "release_date": "2022-11-23"
     },
@@ -2253,7 +2254,7 @@
       "priority": {
         "family-movie": 24
       },
-      "poster": "https://cdn.movieofthenight.com/show/13654/poster/vertical/en/240.jpg?Expires=1821786695&Signature=gUGbaeOxpQQTUyFNzZnFh-03f4TlID8-~d0M2ESo7JKkPE7svXUjdilm59GCSF11bQx0mMXfk8rbx2SNBmk6gKKAI5xOKtEwq7wpaNr3QTs2yhel4eoiavZR5aRbWiCfQf~8hva18VpOAsllElslgxscAQF8HEw~235rM7bu0~Gd-WgFHVfVCi1~Up1mHj1qABXCnXQ9FWxXGAXD4MDaXFwo~kcJXrCe4yBBKALLzyfR-zjUnWQW~cuwozO-rCDYzhZ5Jt9UrRG6WMkYaBFFP7WtZCLhljigtTo1ivqY-EEaCov1fWsbncXEzruG7RTYpCY0Aj1Qz2JkAqFhCxkVig__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/13654/poster/vertical/en/240.jpg?Expires=1845178228&Signature=BR~Va-G-2JvDi5xjKdPrgff16ufHfA93Xa0VKjChJSKQdzYaOpH0yy8yPpU~GxJj6m~OwBOQNUC~E2eRjU4jzXLIFrpBWYFYbFGSQ0GB3oKhRFCS2TGUrJr4yxmdz9BHJZuBWK51fIkQdAdmkFFlGQ7rjds9xM~jvDSRJk3dc7GtZLq3oBCgiDYMQsjo8N6CCEiUyG5BKTYX-CJMBgGOd9GM5BB6RYN23iVlod4jn08ONr-8kneJpUIDNE2-Ele03bVtwEDIyh87~oFdspkb4OrPtwhcpgCHqXNTyM~hqn7P1S~pV9IE2Smm57xJrU8BUX1izMhYiBH0FSlJFqyK9A__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "G",
       "genres": [
         "Adventure",
@@ -2270,7 +2271,7 @@
           "price": "2.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:29.019732+00:00",
+      "last_checked": "2026-12-21T13:58:43.339126+00:00",
       "runtime": 90,
       "release_date": "1984-07-13"
     },
@@ -2285,7 +2286,7 @@
       "priority": {
         "family-movie": 25
       },
-      "poster": "https://cdn.movieofthenight.com/show/14509/poster/vertical/en/240.jpg?Expires=1821785652&Signature=gtinpP9hysg-s~4e~UffuxgK-3FT7yIrpmsOzaesDbaWEgTIZERpMgavhRAwjL5SxWHSLzSI0t5kN749bY59i1SHf4c5gOF6HVS7XYZoUFDj02flESBF8n-J9tgsaMjaaVJgWp4GlTGIKX9ZBeeflWfTqNbLzBiFVfBZCdOWF9sLfmKdEm-aCskwZNQnoB8EjySOLlwAUevHMxQRmTyA6EPLXoa5clm3pUcIhWrKAnYNYa8AV3~eGbyWbDmjtbNI-kx55OgAecqnY~xrZfmuLm6UNf82cQzbQrzbW9jFliIAx7ZibuyUkCdAIjLVarefr95U657B0r5ZomBwJkfCeg__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/14509/poster/vertical/en/240.jpg?Expires=1845189339&Signature=ZmCxmYF3BR2pdGC2FH3AB3Yj1~cRcMFgMPqpL43AX614zjQ4FPdA2gKiYNtLzabSAVn~fQq06-jlCsh0QB29nsCUVt4RKilvTmQjWAwLBfLgoJvI9dOhCuK6QltsJXulDG-B2qPZNIZZMx-Ulr5poPC3kDnJng~4Hw6Evi9jiwADziUwAH~npYyHTPX1fsQDM376aBoZvqwHq2WJWQ0F3kLPJZbA1Xa57KZwdiPLNWMC3kNYDDaeGCRocbGD7d1ljukrqhLBbl7-BnaD1DZmZAH4fN-94ZZYTRSDITEZeyiGG7W5ZLIYWTd9~ARftzcNhH9-WpHGsrlKR1KtgVcbCg__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "G",
       "genres": [
         "Adventure",
@@ -2303,7 +2304,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:29.436663+00:00",
+      "last_checked": "2026-12-21T13:58:44.005899+00:00",
       "runtime": 84,
       "release_date": "1999-07-14"
     },
@@ -2318,7 +2319,7 @@
       "priority": {
         "family-movie": 27
       },
-      "poster": "https://cdn.movieofthenight.com/show/2700450/poster/vertical/en/240.jpg?Expires=1817911665&Signature=Zq2Ns8qAYwJvdSBYPPLcV8f34peDtZ13ixrK31XNIzvB76GQPcL-BIGnL2djMxBHVBDiXGYl8SXQyk4tnpSTrWjni91BFNE6069Hdmh8r0nuVvE4W-Iu6S4iYYJXyW5VryZ14vGkfV4NbF1K9ebw5NpPtFVgFZHNvQZp7VGeal8f1t7Iz93hHSdOwLCUTddOUown9elLq4m~FfcGdIraz39kse7za475vZ265J03wzOkihLaXLj1gcoQnI-uYhxFJQwa4zAIkwgEf3IgLNQQ1qiU~SXBIZdQWdpw-Cmg2Nhbxl6CeMFdNQ7t6sWXIquQeQDk4eoORSdOI4GAnv8Xfg__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/2700450/poster/vertical/en/240.jpg?Expires=1845029718&Signature=Rh5cXhvE1BKZDBsH8WZC2OQAK6yQRajyplq7mw8UtPhQw0AZuJa9rZLCE2uPV1Mh3oIcS9xIongZpjaLVHSBk~w30-zuMUOPxADHmtlNMUX2VBxLun8h2Sp0DlfHjD6qJv-zs4k3IGSTRi-Sm5ZNOdsJEPrRl0wZUwZ3guqCjFWJ6IDEqrO6UayrfCUeDVq8b2sjCf9AZyfxU6IxCYXPit40d-Ch0D7wZgz29~dw31teglHwssJWWPpuSLW4GjWl6ldQo2ja8iiJ8TGfxWObBa5p3siwbu04jqSf~RSHgDPh4MJwJLJyeTpKPEKIsOaslyVNjcqXUCiNCvdemGhLJQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -2327,13 +2328,6 @@
       ],
       "overview": "“The Little Mermaid” is visionary filmmaker Rob Marshall’s live-action reimagining of Disney’s beloved animated musical classic, the story of Ariel, a beautiful and spirited young mermaid with a th...",
       "streaming": {
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-50d2a9c6-3c88-4329-8ba8-29f87d8ee3b1",
-          "quality": "uhd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -2341,6 +2335,13 @@
           "link": "https://www.amazon.com/gp/video/detail/0RM0H61GS3T6PEGQ1RNMZP9X1F?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
+        },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-50d2a9c6-3c88-4329-8ba8-29f87d8ee3b1",
+          "quality": "uhd"
         },
         "apple": {
           "service": "apple",
@@ -2351,7 +2352,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-13T20:44:30.316362+00:00",
+      "last_checked": "2026-12-21T13:58:44.647647+00:00",
       "runtime": 140,
       "release_date": "2023-05-26"
     },
@@ -4050,6 +4051,50 @@
       "last_checked": "2026-12-16T01:48:23.735478+00:00",
       "runtime": 192,
       "release_date": "2027-12-17"
+    },
+    {
+      "title": "Anatomy of a Fall",
+      "year": 2023,
+      "type": "movie",
+      "tmdb_id": "movie/915935",
+      "lists": [
+        "dad"
+      ],
+      "priority": {},
+      "poster": "https://image.tmdb.org/t/p/w300/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg",
+      "rating": "R",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "overview": "When her husband Samuel is mysteriously found dead in the snow below their secluded chalet, Sandra becomes the main suspect when the police begin to question whether he fell or was pushed.",
+      "streaming": {
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/anatomy-of-a-fall/umc.cmc.axfjrmbaehi02ae6q3ell0hn?playableId=tvs.sbd.9001%3A1707204672",
+          "quality": "hd",
+          "price": "3.99 USD"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0LBII7SYFQC57ND5PNNQFNJE8E?ref_=atv_dp",
+          "quality": "hd",
+          "price": "3.99 USD"
+        },
+        "hbo": {
+          "service": "hbo",
+          "serviceName": "HBO Max",
+          "type": "subscription",
+          "link": "https://play.hbomax.com/movie/fb421f78-e410-4d13-8471-45bf25723634"
+        }
+      },
+      "last_checked": "2026-12-21T13:58:45.285063+00:00",
+      "runtime": 151,
+      "release_date": "2023-10-13"
     }
   ]
 }

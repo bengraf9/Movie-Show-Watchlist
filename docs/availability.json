@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T13:58:45.552776+00:00",
+  "last_updated": "2026-12-22T13:19:10.542580+00:00",
   "country": "us",
   "items": [
     {
@@ -3515,7 +3515,7 @@
       "genres": [
         "Comedy"
       ],
-      "overview": "​​From Bill Lawrence (Shrinking, HBO Max's Clone High) and Matt Tarses (Scrubs, The Goldbergs), this comedy series centers on successful author Greg Russo (Steve Carrell) as he arrives at Ludlow Co...",
+      "overview": "​From Bill Lawrence (Shrinking, HBO Max's Clone High) and Matt Tarses (Scrubs, The Goldbergs), this comedy series centers on successful author Greg Russo (Steve Carell) as he arrives at Ludlow Coll...",
       "streaming": {
         "hbo": {
           "service": "hbo",
@@ -3524,22 +3524,22 @@
           "link": "https://play.hbomax.com/show/c775cd23-a526-4c5f-a34c-30e831edf6e4",
           "quality": "uhd"
         },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "buy",
-          "link": "https://tv.apple.com/us/show/rooster/umc.cmc.6r73tybdwwc0dpd1jvffj70q6",
-          "quality": "hd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "buy",
           "link": "https://www.amazon.com/gp/video/detail/0HHK0IZHHNXN9OKTM071KVICX0",
           "quality": "hd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "buy",
+          "link": "https://tv.apple.com/us/show/rooster/umc.cmc.6r73tybdwwc0dpd1jvffj70q6",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-15T00:08:48.329510+00:00",
+      "last_checked": "2026-12-22T13:18:49.881054+00:00",
       "season_count": 1,
       "episode_count": 10,
       "watched_seasons": 1
@@ -3569,7 +3569,7 @@
           "link": "https://www.netflix.com/title/81758849"
         }
       },
-      "last_checked": "2026-12-15T00:08:49.771352+00:00",
+      "last_checked": "2026-12-22T13:18:51.767064+00:00",
       "season_count": 1,
       "episode_count": 8,
       "watched_seasons": 1
@@ -3600,7 +3600,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-15T00:08:50.798567+00:00",
+      "last_checked": "2026-12-22T13:18:53.562038+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -3642,7 +3642,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-15T00:08:51.800692+00:00",
+      "last_checked": "2026-12-22T13:18:55.415644+00:00",
       "season_count": 1,
       "episode_count": 7
     },
@@ -3662,7 +3662,7 @@
         "Adventure",
         "Family"
       ],
-      "overview": "When Percy Jackson discovers he's the son of a Greek god, he must learn to harness his powers and embark on a quest to prevent a war among the gods.",
+      "overview": "If Percy Jackson learned anything after completing two epic quests with Annabeth Chase, it’s that he would be lost without her. So when Annabeth is captured by the forces of Kronos, Percy must emba...",
       "streaming": {
         "netflix": {
           "service": "netflix",
@@ -3670,22 +3670,22 @@
           "type": "subscription",
           "link": "https://www.netflix.com/title/81598066"
         },
-        "hulu": {
-          "service": "hulu",
-          "serviceName": "Hulu",
-          "type": "subscription",
-          "link": "https://www.hulu.com/series/percy-jackson-and-the-olympians-f1c31566-ec05-4d30-b23f-3177442233f4",
-          "quality": "uhd"
-        },
         "disney": {
           "service": "disney",
           "serviceName": "Disney+",
           "type": "subscription",
           "link": "https://www.disneyplus.com/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4",
           "quality": "uhd"
+        },
+        "hulu": {
+          "service": "hulu",
+          "serviceName": "Hulu",
+          "type": "subscription",
+          "link": "https://www.hulu.com/series/percy-jackson-and-the-olympians-f1c31566-ec05-4d30-b23f-3177442233f4",
+          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-15T00:08:52.898631+00:00",
+      "last_checked": "2026-12-22T13:18:57.372833+00:00",
       "season_count": 3,
       "episode_count": 24
     },
@@ -3698,7 +3698,7 @@
         "dad"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/24977380/poster/vertical/en/240.jpg?Expires=1827388494&Signature=MD25ybq1wjjFnSpHsv~xWm7AkC2mFJilzk1IwkfuX26MswPmfvF1F~c6pGUBHchBwCg7FN1n9x2H4VsLPsJFEHS9TX0AApwElIMoHl4IWEUbk-aOOjdPUqneQIg~d89ql~sgpQcn6dL6Ec1vjrtSGTihrB~6DUEqkOJWnTr3ZTxH~P75GjcImQ9R3q7qXnoMfmnvbwNMm~C46t~J29oRlPwWRwYhMNm7X9yBmbO41ttkSwzGdPLSexwUhbz91yMi89NjOALP6w-VRpe3WSvyqNwaxDwoMzIjdBMgdkQzm5hT22GHvmsHdtBsC4NfshWc4BzRtu8n4E3zDr~2BPqX8A__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/24977380/poster/vertical/en/240.jpg?Expires=1844942760&Signature=IuxLsWgwIEBDvK5tx8-i7a46o3KEwDBzHNyaBXzWtKr1RncFtPD7ULJ01irQkeXksDBxTn3zbmKqwjtGhCbAiQpqtsyeB~WRTbqyPCeiIkJu0y5c0yZQIhdLh~eV5Se9Wg30bRUqDnhB8wb~v049XAUCs9o99cfZ6iRt2TfuzUf7GtTi42LA3kVF~TomfQ4epMQH71qI9jK40CNyCSZfOyndo~gCMa3jiRcZ9kkMfojqzJeoKppXZxIVYGorY4brGpKTeOuf4H0i~1aZ5EAqYWdS63fJ0y2lBDUPclVU1zA5gmoaP9UfjDG~255vr3oJiqDRcGGE6D517QQSekZELg__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG-13",
       "genres": [
         "Drama",
@@ -3706,14 +3706,6 @@
       ],
       "overview": "An artificial friend watches people's actions from her perch in a store, hoping someone will soon come in and choose her.",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0H5ZUWNLPEIQZIMPM2ZCJGJ2S6?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "9.99 USD"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -3721,9 +3713,17 @@
           "link": "https://tv.apple.com/us/movie/klara-and-the-sun/umc.cmc.2yvc7n3zexxmzqe6ss6elncrt?playableId=tvs.sbd.9001%3A6820325770",
           "quality": "uhd",
           "price": "9.99 USD"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0H5ZUWNLPEIQZIMPM2ZCJGJ2S6?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "9.99 USD"
         }
       },
-      "last_checked": "2026-12-15T00:08:53.535351+00:00",
+      "last_checked": "2026-12-22T13:18:58.446918+00:00",
       "runtime": 116,
       "release_date": "2026-10-23"
     },
@@ -3745,7 +3745,7 @@
       ],
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch ...",
       "streaming": {},
-      "last_checked": "2026-12-15T00:08:53.912321+00:00",
+      "last_checked": "2026-12-22T13:18:59.222080+00:00",
       "release_date": "2026-11-25",
       "runtime": 103
     },
@@ -3767,7 +3767,7 @@
       ],
       "overview": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco, a ruthless...",
       "streaming": {},
-      "last_checked": "2026-12-15T00:08:54.504376+00:00",
+      "last_checked": "2026-12-22T13:19:00.256444+00:00",
       "release_date": "2027-03-05"
     },
     {
@@ -3779,7 +3779,7 @@
         "family"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/24600556/poster/vertical/en/240.jpg?Expires=1821596921&Signature=hybpzvnp4-muvmscm8A4cXMedUDTltM7wfcbDrVif31qRqb~lJkRY6Qkng2GrtWyYTArvq563gtagmiMhJGJne3eiryYTGHTVIrjnhR0dMeD6n7ryQhQZpTbjnMbaQbVuEbKgSvzGH3p2LOBOeay6h7HJX8swlnXjrUT4vZTycxYA2T3bzCsBeBT7pdK7NU-CU3FUdmTsyLjI9VQHeA9DoHsmyUlireLk2-rZUYKEFI8IHUU9jDsm5I3vL0kbyTQc1hpYeZLzEl2ACRMAKnruuSYVeHSUZ-336pirq8ZWMFpi4YFLDzDT-M4ruy0owNu796YFVb64J4NixWSuVUvEA__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/24600556/poster/vertical/en/240.jpg?Expires=1844942324&Signature=A~O9K5mwqbwB2p9mcvSJEFkE559ylk0POQA-SQDgBzOvTw2rh3a~CV7LihzxpiTvdofvApj2tqlIrldWNXYpPWxzEw3jS2LhoC8LnTcqdQG3YdtZYJVairj7dp7RlQsDU-a1~tvFjjIJNBVPzr1ANOrhguQ5d02zB2C4OBtgOMY3dep98loLFAWcMexNcs9Rq6P8euOng5x-RR0m7FGc4YUL95sIlZHxRyfDDDEZ3blR0cECvKIFDjHmQRmdOgtPZtUZInSk-09f3SOFkDDHkCahYMZgkMWIyejZpNW~G6gWj1~nT~Jpcq9KSTKzG9KytKt~IFJ85hFLq3GNJ0P9FA__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -3812,7 +3812,7 @@
           "price": "5.99 USD"
         }
       },
-      "last_checked": "2026-12-15T00:08:55.057493+00:00",
+      "last_checked": "2026-12-22T13:19:01.397007+00:00",
       "runtime": 90,
       "release_date": "2026-07-01"
     },
@@ -3841,7 +3841,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-15T00:08:55.876421+00:00",
+      "last_checked": "2026-12-22T13:19:03.082949+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -3870,7 +3870,7 @@
           "link": "https://www.netflix.com/title/81750702"
         }
       },
-      "last_checked": "2026-12-15T00:08:56.991166+00:00",
+      "last_checked": "2026-12-22T13:19:05.294411+00:00",
       "season_count": 2,
       "episode_count": 16,
       "watched_seasons": 2
@@ -3890,7 +3890,7 @@
         "Comedy",
         "Romance"
       ],
-      "overview": "Nikki and Jason face new parenting challenges in this heartfelt family comedy.",
+      "overview": "All Nikki and Jason want is a baby -- the one thing they can't have -- so they decide to adopt; with their dysfunctional friends, screwball families and chaotic lives, the adoption panel may not ag...",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -3900,7 +3900,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-15T00:08:58.009715+00:00",
+      "last_checked": "2026-12-22T13:19:07.436798+00:00",
       "season_count": 5,
       "episode_count": 40
     },
@@ -3949,7 +3949,7 @@
       ],
       "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic int...",
       "streaming": {},
-      "last_checked": "2026-12-15T00:08:58.573951+00:00",
+      "last_checked": "2026-12-22T13:19:08.443134+00:00",
       "release_date": "2026-10-07",
       "runtime": 105
     },
@@ -3990,7 +3990,7 @@
         "family"
       ],
       "priority": {},
-      "poster": "https://image.tmdb.org/t/p/w300/yrqR0qquy4JOfqZCsFJV7vJoOSh.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -3999,7 +3999,7 @@
       ],
       "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring...",
       "streaming": {},
-      "last_checked": "2026-12-15T00:08:59.149478+00:00",
+      "last_checked": "2026-12-22T13:19:09.445855+00:00",
       "release_date": "2027-02-12"
     },
     {
@@ -4011,7 +4011,7 @@
         "dad"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/25667191/poster/vertical/en/240.jpg?Expires=1816340136&Signature=SS6R-rUaqr310aclQz7MpvHiMFWOx7oFPiPbecazUJ-96NgyJnb7xTCx15o8pBlP~t7Fy7gb8MJHjTMT~~qsqJbria-d1h57dZWEuNpLUWU0cD8CRe5R4ah8YuVvAiPusDh8J3oIanZ0iUV-toaATfbJqHy3UFnik-tD9nA2hJ3ijPj8DofPRCX24L1grhDYih9CKVMwEzSzag~3xRYKm1FAM19GZJHd~t1jWgUpoSOXmF~FMjJjaUPRKlb7sIWkr~Z-nSfIzi5QtDus4fKr~eZEKCDlI~OwNnQEjezeP6gIuASmw17BSxAx4NU8GGf5jcWqxWFyJXJRUTntMfFcgQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/25667191/poster/vertical/en/240.jpg?Expires=1844986177&Signature=bUiMn-NkzpSB3Ss6jdio3gzwY58PYlFnsM4egnXQR3kPGdrKukBKlxJ9E47IhjHxOCOebc2DHbFS~QSQypAvCliD9-DcinEVwo3E-SAioCYMTSfhilO4LXf-ymYZjPhd~VeqLH7H-R9~a~UHZBxv4lQLtaNKNUjHcYZ6Uwexf4~0E9mLOTRyxzJ~pkd7xq7RMucqzMIb0-UJMSj968NGPzMQETg5CPKtkOU23hqRSorVuqIQJQTSDBDg9xh-5EoLTBEk1oWGMbDClXXr-nxC8n0E9gut8JOAeBBzoCrdcwQBB1c~54np5EVbpgEA4YUBjm6a5SLbwQpcIGpCH6KvRw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "R",
       "genres": [
         "Drama",
@@ -4027,7 +4027,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-15T00:08:59.715342+00:00",
+      "last_checked": "2026-12-22T13:19:10.542522+00:00",
       "runtime": 130,
       "release_date": "2026-10-24"
     },

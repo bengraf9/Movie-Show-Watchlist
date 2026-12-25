@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:03:21.962646+00:00",
+  "last_updated": "2026-12-25T12:55:39.776557+00:00",
   "country": "us",
   "items": [
     {
@@ -3146,7 +3146,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/2998/poster/vertical/en/240.jpg?Expires=1815779883&Signature=J78yHjYBMTMP4NdtTytK1WHd5iiZ-onhcu-7dyKxhf5TSDTkVTMupN44ynUA9O9mMZDOWmi4j4JLeNg351C-EP~kD0W8aYk4Z0dYF5nDXq0G~T42ik-agtyn93f8WgkvUiycTWvS9vtX0N6ISfcryyzATpCfYVeB0zUi7qM-t56OqqZ9ZJeVOwj7fXlxLf6OyCuLONZvpGxQKRaes1OGtRfoavoony5zwSTsd5xIUZZwVeaxB8dP~0s1w6IDuronGJofV5odHsWx6gKjJBBXvFq9G1FJRoylWnr6k0k81soTg4W-F6Me1sMVRf3v~MyMJiNEs-DFIBYe~aSzItlXKQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/2998/poster/vertical/en/240.jpg?Expires=1845030061&Signature=VaOpOBj2TzG~bwdr7HvyhdBCguAyfm54vrnitY5R-3T53l7jv5ZkIuMKb-OVPA4fYYe29VXxePRf500zYM9I2QVOwBmPJXXzl3wopR4PHanJcKqnRNDtsgpZzc3C8erxyOnX4DSMAdj1rmDoC5N4qYCsdb9IyWpf7aeBI0ABthcFNSm03Hv6bZ1nV4KxseJETrQ7oFMGfEuHicMqIC6nodQJWzFtDTGKMVKW49Sif-aqj~N7dvokx3EyN~7sKWy~-V7uQPx2-TlR0tBvkaAtuiEoyTtIvpsuFZ3sItllS0mOwJgI3crh5lmkn~RZ6eONXFeRgbgBS3Q9a8ZTPianxQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Action",
@@ -3155,13 +3155,6 @@
       ],
       "overview": "Long ago, humans and dragons lived together harmoniously in the world of Kumandra. But when evil threatened the land, the dragons sacrificed themselves to save humanity. Now, 500 years later, lone ...",
       "streaming": {
-        "disney": {
-          "service": "disney",
-          "serviceName": "Disney+",
-          "type": "subscription",
-          "link": "https://www.disneyplus.com/browse/entity-72aceacd-23df-4fc2-89fb-0b9595a764ca",
-          "quality": "uhd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -3177,9 +3170,16 @@
           "link": "https://www.amazon.com/gp/video/detail/0FBFRB46ZO50J8MEMCJK7TWOGM?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
+        },
+        "disney": {
+          "service": "disney",
+          "serviceName": "Disney+",
+          "type": "subscription",
+          "link": "https://www.disneyplus.com/browse/entity-72aceacd-23df-4fc2-89fb-0b9595a764ca",
+          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-18T11:51:45.204637+00:00",
+      "last_checked": "2026-12-25T12:55:33.143832+00:00",
       "runtime": 107,
       "release_date": "2021-03-05"
     },
@@ -3192,7 +3192,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/2784/poster/vertical/en/240.jpg?Expires=1817913865&Signature=cejoOIu90Jzlfo3kXbHkrwc14ibQpJL6oN8Oopyx3WEEdaWZV6rjL1E8TYDyJu2BrAr8u8D18t4CL9QNlNZD8BfOTFb4w8PF-qVHSbcQYBksXLz8W3bxtNQ~6IaxtOJvb7uXuvaI0Y9cJJrbQSP0tfRqsUsNk5-HacBkysakRrm4eUhnNnJO4R1xB-aFAA8xp6kmZqsy3EmYrm9xfyz~bLvGUabcfNlb4lYkTWJAgzCoE~LsX1HnAoILQ3ekMNGN7442x11fh5hlZ6yCMhtIsfxINxT50uijlRAxv7uP9SG02CoTzk3rEKA2Kif13PBvxjyNDUomwfanghC-1paYqQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/2784/poster/vertical/en/240.jpg?Expires=1844942248&Signature=ifQlXdHUfBym~GeeJ~4uA3NMBeMOTIKvBuadDG62ha4UhhMLo7tHAl2K5JBRdBxZyoI00XBjOUp22EE10gJ63XeWy-SISN3MQKv6727~zUsRH0-WhWFf2X1kWetJQWerX~6H02ffRoLAQd3PyRfPvyCwZrLpEOy-IU7EkpqS9~QNWxnScCNILKOIZ2jzIri7D0g7AOwjNMWO2btXCQn3-87OORiE8EOXj9h1VCSsxtDqi3yqQyzkJgBhvGRbaLa1FuacqGC-ihJzLHzGy186LADLhQZf1PtX6HANu0JQm~I09Ts84CEOJGdTlPNL-MFGrCi0eD9zVy9qeGYRilomZA__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -3200,14 +3200,6 @@
       ],
       "overview": "When ace detective Harry Goodman goes mysteriously missing, his son Tim (Justice Smith) embarks on a journey to find out what happened. Aiding in the investigation is Harry’s former Pokémon partner...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/pokemon-detective-pikachu/umc.cmc.2f3ohdbkpol7ui73lvygtcge2?playableId=tvs.sbd.9001%3A1460331265",
-          "quality": "uhd",
-          "price": "4.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -3215,9 +3207,17 @@
           "link": "https://www.amazon.com/gp/video/detail/0K1VZNF96GVK06I8KZJ1K738V0?ref_=atv_dp",
           "quality": "uhd",
           "price": "4.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/pokemon-detective-pikachu/umc.cmc.2f3ohdbkpol7ui73lvygtcge2?playableId=tvs.sbd.9001%3A1460331265",
+          "quality": "uhd",
+          "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-12-18T11:51:45.762471+00:00",
+      "last_checked": "2026-12-25T12:55:33.981287+00:00",
       "runtime": 104,
       "release_date": "2019-05-10"
     },
@@ -3230,7 +3230,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/3891/poster/vertical/en/240.jpg?Expires=1817083183&Signature=iWEQNTCvmoYpFckgRCjwZ7be1fj-An0WW2S9AJ96WbVShOKeF21Oy74C5ugxrK3bxiciUVlQGxJOa8OOgdNhX3I8Tll0f1EhJjgzdIKH5Hb24L37bWpLvW5hJzLFlcHelheVlg4ZH-AbknOLe7UtPvZQk-6v4-6EsLdh4zb~Al9gZJORTX0k00VSzSqmCZEUJQ1HnGMn5KDhrZNNuu85NAlwhyk1l6PlI-8Twnr71jeDwU3e6byuAh3n29Y8iDjbr0PWpOz6qFiZSIyQeGLXcXCAnMtPs5vDUrIxNAm4ilwVZpqZqyZHeIlSpxTObZL~WcUbvBoHYHfK8D09LFaFbw__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/3891/poster/vertical/en/240.jpg?Expires=1844942544&Signature=SenYEc7Cks2SdzaeMxdykPzI6e~Q-apOXq4Bk14JTrV4v9ux~M4maT47-2WEWZbLxu2dXDb4fiA1lpS5FPhQDGAc0q1Pmad71cKXW6nJPn2JYDqe7kbNW5Jj9OY-shumwson~Q7QUCJakbZJVrk-y8BXFfG7HNXne6IKTE0ayjsE7IvMH9J9I-~QJAHAxVWu4HQGiOKIlc7GE~3-J~OVAKOxSuUMsyJnySAoxCt8WX1p6nGMj-88VlIyEw8RhjxPnkWyOD47rUJnfEPa9oFAVZElsLEikRPSKpiyPLqdTuiwLlwTev2gxs17cdCuHQogWNnP4qimO16qKkNH3OBKAw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Action",
@@ -3256,7 +3256,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-18T11:51:46.262397+00:00",
+      "last_checked": "2026-12-25T12:55:34.783558+00:00",
       "runtime": 88,
       "release_date": "2001-03-18"
     },
@@ -3269,7 +3269,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/27116/poster/vertical/en/240.jpg?Expires=1819409738&Signature=IzHv7os7TweiDKWUhm~tnjQxEgJu-DDtVluGVulkjUp2d8lPlShAjVxuCR1Aoo17w5rfLFW~S3cyrW-tBV3UV426kThV9bhYxOOj06U8I-RSx4-7-rBpqyBXRc4iqb0pRs58otZkBY15rCHx6B~dkzwG7DniUHJY4jV2uInAmvZGnicmMByQMx7bT4T~LuRahqf88vYr9NLorkz1Ls~QL0~w9hbmJkFg4LVb87Tur5jkoIE1lkUTxFOFQC64yy3G4KVNG4kTSNztzCbaZVR5mZZhCeV91BOxDXY44jBZ6r3DXIpxccqDmnRiMuwjyYM7qAOrNFYcGjRgsKo8YI9X6A__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/27116/poster/vertical/en/240.jpg?Expires=1844943006&Signature=KCzaWNeoVHXh1v7B5dtdK~ZPb3CABNdHj2iIBQ4BMLW4sIt4U1jgOeqhUlCPpsNvnv5gqnKiuDchMwrcgArapjkhycdoaaDPIHT12zIC17xCBlSq7Ib0iUwkq6ndOzN7MNTDTjgq2p4wuc~Ov5MvvoG5c6h2gRIb8BAWJmhI~HLbemuGs7aJZkwIyHBEqcK0gi2bJ4liAuXtiQ4Z7S5zQuH34J7pw7QczoxdOf-BSRkskJieIbvYkgUee91q-MkVpn5VrlLH4i3Suu4S8Sd5vZaFRnrbwOAaHQK6Mp4zOq~H01n2IDM7UvXATGiw6OyZ3DN~h3aeRnb-1V-V~oGARw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Adventure",
@@ -3301,7 +3301,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-18T11:51:46.765837+00:00",
+      "last_checked": "2026-12-25T12:55:35.630394+00:00",
       "runtime": 87,
       "release_date": "2019-05-03"
     },
@@ -3314,7 +3314,7 @@
         "mom"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/14625266/poster/vertical/en/240.jpg?Expires=1814012521&Signature=QwKmSklfaE-hL9hcxDcnnk3sNkqAL-2gxxsHZC-9gkjBlrdDawr6X-9qQFBife4QrHixPxNBRG1PQr2JnGzuHvE-ErDq9rezPcoF78TSwSX5Fxdv0boDd-9FAwmhbOLR4QylWIq6yHpl2OVV-YtNjV9AvA-9nxqBotYwVnuVvCAcnd6AYU3MU~YMtPZmUwmsx611pDYMawQVmeUmux~IfOrtS7c7aYwtlQ1HWBJey5Z5bmaBgWCpRknJVeievWpNyoTHrGd-3DdoDAo4vMlk8rF7whjs2zaRnaHluzFCJfm06d8LewAb4nYTIqh5-GaK0xEOYy8ZoFF0O6wZufm2Zw__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/14625266/poster/vertical/en/240.jpg?Expires=1845290036&Signature=RjIm35lSNOg7oux3R8FMlsCjbZ7csKluP34HRECk3FsNoX~8WbHQfwpk2~COwE7EgYl52O8vC6bhB7HhIVU8TJlv6HgQFGi5CFAaTY2Iima3~fB2vBelzABr5tB4Eg0MydEMCW-GR9xNDIp3WvFZyL~W-LMjrdR6yTgj~PozZvDdprqKDax4j-aBYsoswCnOcE1NPtQP0smWcdihXyC-3He7wTfLoJGsN1s3~L2RSOrl6R-uA2l4DWRtYUFwbL1K01Zx0FX3MkN6dBQ10SAGp3sV2F4dmTK6eFGBNBvmmtM6fiwYNJV3K4CWKuxbmJaZDAoJGktGAfT4UKZPFynEPw__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "R",
       "genres": [
         "Horror"
@@ -3345,7 +3345,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-18T11:51:47.235827+00:00",
+      "last_checked": "2026-12-25T12:55:36.426887+00:00",
       "runtime": 137,
       "release_date": "2025-04-18"
     },
@@ -3945,7 +3945,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-18T11:51:48.470443+00:00",
+      "last_checked": "2026-12-25T12:55:38.507172+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -3993,7 +3993,7 @@
           "link": "https://www.netflix.com/title/81611105"
         }
       },
-      "last_checked": "2026-12-18T11:51:49.391186+00:00",
+      "last_checked": "2026-12-25T12:55:39.524297+00:00",
       "runtime": 126,
       "release_date": "2026-10-16"
     },

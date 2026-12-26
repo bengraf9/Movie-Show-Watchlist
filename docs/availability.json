@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T12:55:39.776557+00:00",
+  "last_updated": "2026-12-26T12:15:47.627057+00:00",
   "country": "us",
   "items": [
     {
@@ -13,7 +13,7 @@
       "priority": {
         "dad-movie": 1
       },
-      "poster": "https://image.tmdb.org/t/p/w300/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "rating": "PG-13",
       "genres": [
         "Action",
@@ -22,9 +22,9 @@
       ],
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "streaming": {},
-      "last_checked": "2026-12-19T11:20:52.935121+00:00",
-      "release_date": "2026-12-18",
-      "runtime": 152
+      "last_checked": "2026-12-26T12:15:23.640052+00:00",
+      "runtime": 166,
+      "release_date": "2026-12-18"
     },
     {
       "title": "Swiss Army Man",
@@ -142,7 +142,7 @@
           "price": "29.99 USD"
         }
       },
-      "last_checked": "2026-12-19T11:20:53.841586+00:00",
+      "last_checked": "2026-12-26T12:15:24.499948+00:00",
       "runtime": 155,
       "release_date": "20-12-18"
     },
@@ -250,7 +250,7 @@
       "priority": {
         "dad-movie": 16
       },
-      "poster": "https://cdn.movieofthenight.com/show/2655/poster/vertical/en/240.jpg?Expires=1818130971&Signature=lQx5HmDbEg217EOA15NJ7hhAazhOXp41M9tw49k7l5vA302jtTnSUVzrx2DxG4N-xc065WS0oCliSm3AiR5hjR6D~XxFeGbGLDReh5c4mUL4vXqLfm8L0RmAtzLEAQT8ytriUF2U9c6qx3gNFALAq96PfIoA~yOozv7sEAK63vyrLqBQM68J3ASiJaaHYx182kzI570QaNa7N9my1nHIM-a~eo3Gy5y4FDKC7n549W8t4eGq7UusvFGBqu0IF096bvW4YECiV4gpaaPJpJu9wFU-16qMEvWV94kpnqJwFaljQDQCYVQ2zw3vRw802QGCossLMww1wJkA87XsMWwg7A__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/2655/poster/vertical/en/240.jpg?Expires=1845030433&Signature=R-qNyxckVXo9lM5grfDzYM9X8N-H1NBym3b6RuAmqghwaOWDw7DiBfarvo~V8HPwUfTKQbLLc8qw0QbCtTVOZHPlfaNsh5ebpeu5Ssim7LGd7wg~0-86tnlwblEkBiUCoeBJ6K3FP~hI9sOC1cFGJFo8jHoQZqxA8juJQlRG0sobInTbbdgRgzGH49gO1PHWSgqbzydBhyrFTV6K3mBvDJmpRIOdt7b1~bKCqi2aoWePNh8yNb-IijJn9388T2Bf6VG-o96hk40J~NB-8r1rlqy-31JjfrX19l9pen2pSIrMgUeHK9xENb7AG-doHUFRozIzcipYgA3x~0KaEwVm8w__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "R",
       "genres": [
         "Action",
@@ -268,7 +268,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-19T11:20:54.443374+00:00",
+      "last_checked": "2026-12-26T12:15:25.388074+00:00",
       "runtime": 103,
       "release_date": "1992-09-25"
     },
@@ -595,23 +595,23 @@
       ],
       "overview": "Fifteen years after tracking down the Sword of Power, Adam is whisked back to his home planet of Eternia, now under Skeletor’s rule. With Teela and Duncan at his side, he must unlock his true power...",
       "streaming": {
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/masters-of-the-universe/umc.cmc.3uk5t0cl12ftu03kv47z7jhf3?playableId=tvs.sbd.9001%3A6823322910",
+          "quality": "uhd",
+          "price": "3.99 USD"
+        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "subscription",
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b114d3d0-114d-4873-ba9f-71d446cc9fd2",
           "quality": "uhd"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "buy",
-          "link": "https://tv.apple.com/us/movie/masters-of-the-universe/umc.cmc.3uk5t0cl12ftu03kv47z7jhf3?playableId=tvs.sbd.9001%3A6823322910",
-          "quality": "uhd",
-          "price": "14.99 USD"
         }
       },
-      "last_checked": "2026-12-19T11:20:54.964972+00:00",
+      "last_checked": "2026-12-26T12:15:26.024719+00:00",
       "runtime": 143,
       "release_date": "20-06-05"
     },
@@ -674,7 +674,7 @@
       "priority": {
         "dad-movie": 24
       },
-      "poster": "https://cdn.movieofthenight.com/show/10085/poster/vertical/en/240.jpg?Expires=1821675753&Signature=QfNSRm95Cp6WVmAAoFSMSBGFE0a-cG-XPeqg0jM-ONb47gj58mC34JQqz1jffKi03S1QQJ-2lm3niCwIN0XYPvP5P-ZGQfWPiQ5TTILFTa0R2~jZ1eFq~WzkgN7k4eJQI2mzg0Tv5y71mE~tojjv983zIlDu7Nn42Ddfacr~Vn~dIiTpMF9MCdqC4nLBM1kTdjVsvp2d~vo8RjlgperpGJjOl4XpNuT3pRbvza85GX3a5H7vJqYbNvmfzMjn24V34OtvgYxs5MwCeBzxxW-MEb~uN6JyM7vQ3eItQUwulstvLggXSDgPjdXzwnrJtD7GsE5NSjw5h-XOopdmE1G3Rg__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/10085/poster/vertical/en/240.jpg?Expires=1845185618&Signature=hQV5duGswSuo8zIos4yqN8zYxBSW4F3miDkeKwzoa~~gZjzdq-4L4MybQ8KcOZht37kfRn3Wct68Zhev2~~Sq~klObV20vllaiYMhPWxQOwjvv5Ageg0iBMJG2VKe5GDTlXfaL5yhxvirLtocMcUjf1y-gphzCI8nulONA5W-rMgjLFrqB7qnFZEkZbh5m~iA2GZ7cITtiFOmXoe30NMrtZXCoCIPxUD5ExvqHBFA-5cNxFosfsrqfyN5OPtUUkvlSW6AHTjB6BWvy7~mR0x1MaS4SF9dWtyDIsn236Qcpl6PZOAZ7NFOz6cuSO2vbpeYF1WB~KOKCKT7N2qWgAcvA__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG",
       "genres": [
         "Comedy",
@@ -692,7 +692,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-19T11:20:55.406861+00:00",
+      "last_checked": "2026-12-26T12:15:26.671434+00:00",
       "runtime": 101,
       "release_date": "1985-08-07"
     },
@@ -725,7 +725,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-19T11:20:56.307315+00:00",
+      "last_checked": "2026-12-26T12:15:28.008494+00:00",
       "season_count": 2,
       "episode_count": 19,
       "watched_seasons": 2
@@ -758,7 +758,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-19T11:20:57.459470+00:00",
+      "last_checked": "2026-12-26T12:15:29.565295+00:00",
       "season_count": 6,
       "episode_count": 60,
       "watched_seasons": 5
@@ -878,21 +878,21 @@
       ],
       "overview": "The Pizazz company is putting on a brand-new musical, The Trojan Horse. Directed by the legendary Adrian Templeton, the show will have it all--dancing soldiers, special effects, amazing vocals and ...",
       "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "subscription",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.57432f9a-fa80-4b5b-a293-b37e8a6731ae"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/happiness/umc.cmc.427uoo2a4g6bbfnjjjk1xygg8",
           "quality": "hd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "subscription",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.57432f9a-fa80-4b5b-a293-b37e8a6731ae"
         }
       },
-      "last_checked": "2026-12-19T11:20:58.604917+00:00",
+      "last_checked": "2026-12-26T12:15:31.430887+00:00",
       "season_count": 2,
       "episode_count": 12,
       "watched_seasons": 1
@@ -1083,7 +1083,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-19T11:20:59.791547+00:00",
+      "last_checked": "2026-12-26T12:15:33.465470+00:00",
       "season_count": 1,
       "episode_count": 10,
       "watched_seasons": 1
@@ -1108,22 +1108,22 @@
       ],
       "overview": "The disappearance of rich-girl-turned-political-activist Julie Mao links the lives of Ceres detective Joe Miller (Thomas Jane), accidental ship captain James Holden (Steven Strait) and U.N. politic...",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "buy",
-          "link": "https://tv.apple.com/us/show/the-expanse/umc.cmc.1ixz96nx5fk3uz3huu99vqpbs",
-          "quality": "hd"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "subscription",
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32302d41-95a7-40e0-bd3d-c6e9ba58c03f",
           "quality": "uhd"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "buy",
+          "link": "https://tv.apple.com/us/show/the-expanse/umc.cmc.1ixz96nx5fk3uz3huu99vqpbs",
+          "quality": "sd"
         }
       },
-      "last_checked": "2026-12-19T11:21:00.903915+00:00",
+      "last_checked": "2026-12-26T12:15:34.986374+00:00",
       "season_count": 6,
       "episode_count": 62
     },
@@ -1299,7 +1299,7 @@
           "link": "https://play.hbomax.com/mini-series/c967b1a4-d0e2-491e-967e-ae09f88fef62"
         }
       },
-      "last_checked": "2026-12-19T11:21:02.001530+00:00",
+      "last_checked": "2026-12-26T12:15:36.544467+00:00",
       "season_count": 1,
       "episode_count": 2
     },
@@ -1330,7 +1330,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-19T11:21:03.082530+00:00",
+      "last_checked": "2026-12-26T12:15:38.060305+00:00",
       "season_count": 6,
       "episode_count": 36
     },
@@ -1362,7 +1362,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-19T11:21:04.985271+00:00",
+      "last_checked": "2026-12-26T12:15:39.711004+00:00",
       "season_count": 3,
       "episode_count": 24,
       "watched_seasons": 2
@@ -1402,7 +1402,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-19T11:21:06.062015+00:00",
+      "last_checked": "2026-12-26T12:15:41.470912+00:00",
       "season_count": 1,
       "episode_count": 7
     },
@@ -1434,7 +1434,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-19T11:21:07.086457+00:00",
+      "last_checked": "2026-12-26T12:15:42.884780+00:00",
       "season_count": 1,
       "episode_count": 6
     },
@@ -2382,7 +2382,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/54631/poster/vertical/en/240.jpg?Expires=1820740459&Signature=JmqDl4ylaWv-srSwogfzobgtXbag1Lbr4nONFylDDhP0rIjfkXyv~iHYH6~RLWiqFf1RrueJ37ZM8sI2ecdAXxMwmQt6JEHkSNj4jAuf8hXcpbZWuwucS01iJDYvhOYTNLQredCdZlaNYaqmPC8ajVYzvbizffSj5oF-LLLxqneqQfVS5cDVC99hu~qEFh2~HgrMGxx7ISgztJcqwjGo8Tp2Vq8dk-29KEvCbKD95JM8MsEI9SWM4EeITKgQU1qihGOIYS7pw-44tGwknTlEYC6nttulsvVCXGUbgOoOXp5uktDFNF8U2ioIfyyEAAaOiFywW1YwcvyezTYsd5Nf0w__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/54631/poster/vertical/en/240.jpg?Expires=1845078829&Signature=A6N~0auZ7eEgWhJUnoctGSYgCmEk8CXQArrpvGS5JLzMzvsTJvK1howRt7c1sEziuFZd7w6puVd-LyjF7yL2SNBHKvHn6ogE~FUUZGSciPlDmO1YU~yeCi47c~P00T5tsMP7oZRR2vIdhv9HPbTgMgmcqX~wgdDBMupj0KI5t04pTOrzrgCGOmcfHTozS2RjIczIXiGBNN5bIFDSFdpLCHkNm1uENQZL1ljZoi8vPa2oFD06xW3CwtjEAs4hEDCcFSqopHgDNbOHuIXApRSUVJGakEqdKe89AxJcAU1Ov~w89obt7Ma3WAl~aPqZB05VnikrtwaPQDF55fWKgcaRrQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "G",
       "genres": [
         "Adventure",
@@ -2398,7 +2398,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-19T11:21:07.706571+00:00",
+      "last_checked": "2026-12-26T12:15:43.695928+00:00",
       "runtime": 89,
       "release_date": "2020-03-14"
     },
@@ -2411,7 +2411,7 @@
         "kids"
       ],
       "priority": {},
-      "poster": "https://cdn.movieofthenight.com/show/151050/poster/vertical/en/240.jpg?Expires=1815187226&Signature=PAzLAkAJqnolAWGgLeWZYjilUCwwNfrUD04lZ7LDcGMdsTIyK2-eU2Kk~bZYwkBWosTZEIQycenTYVvRCce5t7uIKT7k23VcDC5PsoAMxi1vPSxOUFLKYjMW-TuOzbZKVk0iEStkXFBBBxBPb~T6r6gRWw9r3wk~uwdIYu8KdqJQs6lQZSzwOocOAAcAuaKqir-s5RVngsjfuJBKsSJVVCVHd8YJIITWyrgeDL-StS4bxwGhLMKkGFB8yZWezYda1SFNSi-3tOQU0zYSrcEjK53XLDRFYFu2V4knZq8wgMKe5GRkN2h7R8QXYkEnmitXf45XjJ4K7~tDKdJ4ZiCD7A__&Key-Pair-Id=KK4HN3OO4AT5R",
+      "poster": "https://cdn.movieofthenight.com/show/151050/poster/vertical/en/240.jpg?Expires=1845089256&Signature=G7L-g3KrquUsP-xD5DiMY-fxoE~Mhl6sX-J70izLhR9AhQcJuqL5yNVhrNi9kPnmwS5E8sCJwgciu2JdHLzuWkMx31Eot1J-Cl0k3YVSwGzXk~OiGk0jYZgJZQ~u8tf8JcxhI7LdP4uCflUjiDGa8anOY8Uu~jgCUH8OK67W400eNP1sn95oH08sTAu2vaO36JuZtH3drDlK-uTizG1LjG5kGt6kEa8MdStktxctI2n~jG~1W1gUQRp5GQ--xZaAX1f1B2jJYjiV1SIb7qlvwNW-58R-LcW5eDeS2gA3kBHmYCJVtGyOa4~4fh-t0kBG5uYzk1L6xD33za8XpbevwQ__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "G",
       "genres": [
         "Animation"
@@ -2426,7 +2426,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-19T11:21:08.367744+00:00",
+      "last_checked": "2026-12-26T12:15:44.338397+00:00",
       "runtime": 38,
       "release_date": "2022-04-14"
     },
@@ -2454,7 +2454,7 @@
           "link": "https://www.netflix.com/title/81128389"
         }
       },
-      "last_checked": "2026-12-19T11:21:09.265851+00:00",
+      "last_checked": "2026-12-26T12:15:45.520388+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -2475,7 +2475,7 @@
       ],
       "overview": "It's the land we love and the land we think we know. We see America's breathtaking landscapes and wildlife as timeless, but the truth is very different. Its unique geography drives the forces of na...",
       "streaming": {},
-      "last_checked": "2026-12-19T11:21:10.447619+00:00",
+      "last_checked": "2026-12-26T12:15:47.375835+00:00",
       "season_count": 1,
       "episode_count": 6
     },

@@ -36,6 +36,7 @@ SERVICES_OF_INTEREST = [
     "netflix", "prime", "disney", "hulu", "hbo", "apple",
     "peacock", "paramount", "starz", "showtime", "mubi",
     "curiosity", "crunchyroll", "tubi", "pluto", "roku",
+    "pbs", "kanopy", "hoopla",
 ]
 
 # Normalize variant service IDs to canonical IDs
@@ -55,6 +56,7 @@ SERVICE_NAMES = {
     "peacock": "Peacock", "paramount": "Paramount+", "starz": "Starz",
     "showtime": "Showtime", "tubi": "Tubi", "roku": "Roku", "mubi": "MUBI",
     "crunchyroll": "Crunchyroll", "curiosity": "Curiosity Stream", "pluto": "Pluto TV",
+    "pbs": "PBS", "kanopy": "Kanopy", "hoopla": "Hoopla",
 }
 
 

@@ -263,7 +263,7 @@ When the Streaming Availability API doesn't cover a title, you can specify where
 
 Manual entries display with a dashed border and ✎ icon to remind you they may need periodic verification. If the API eventually finds the title on that service, the API data takes over automatically.
 
-**Service IDs:** `netflix`, `prime`, `disney`, `hulu`, `hbo`, `apple`, `peacock`, `paramount`, `starz`
+**Service IDs:** `netflix`, `prime`, `disney`, `hulu`, `hbo`, `apple`, `peacock`, `paramount`, `starz`, `pbs`, `kanopy`, `hoopla`
 
 ## Page Features
 
@@ -328,7 +328,9 @@ schedule:
 
 ### Adding/removing streaming services
 
-Edit `SERVICES_OF_INTEREST` in `update_availability.py` to add or remove service IDs.
+Edit `SERVICES_OF_INTEREST` and `SERVICE_NAMES` in `update_availability.py`, and update `serviceLabels` and the badge styles in `docs/index.html` when adding or removing services.
+
+PBS (`pbs`), Kanopy (`kanopy`), and Hoopla (`hoopla`) are supported in the US by the [Streaming Availability API](https://docs.movieofthenight.com/guide/countries-and-services#united-states). They appear automatically as titles are refreshed. Kanopy and Hoopla availability can depend on your participating library; PBS titles may require Passport access. A national catalog listing does not guarantee access for your specific account.
 
 ## How the API Budget Works
 

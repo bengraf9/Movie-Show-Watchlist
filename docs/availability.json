@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T15:20:16.962039+00:00",
+  "last_updated": "2026-12-28T17:12:01.815001+00:00",
   "country": "us",
   "items": [
     {
@@ -145,54 +145,6 @@
       "last_checked": "2026-12-26T12:15:24.499948+00:00",
       "runtime": 155,
       "release_date": "20-12-18"
-    },
-    {
-      "title": "The Life of Chuck",
-      "year": 2025,
-      "type": "movie",
-      "tmdb_id": "movie/842924",
-      "lists": [
-        "dad"
-      ],
-      "priority": {
-        "dad-movie": 10
-      },
-      "poster": "https://cdn.movieofthenight.com/show/9894297/poster/vertical/en/240.jpg?Expires=1845079792&Signature=LLkTo2J5dO74xfQqN2cN6QIjg1Rdp0Ktv2i8h1c34p8b8CbWGS0qRxYM69iT2NL9hlxhwuhFrtJfqxGFXaeCoda0Q~nQkHlCwW7KsAmqU2EVf~jdvMFkeKZ~yqE6Sdn9Kjkh3HdIl9sh-YDV5Ovs2xy5oyABUiO~eN9pHP6AmupCpNixWPK6qb27UP-MuLGuUQokt0qewUHFDV04ENAIoFA4eeRvy4OM-0Md2t11lhO8DvoyWsstBDkt9xhq1Vdo5Pw-UAJ9dg-hyodA5aM2E-B0qs23DH8UHdv0vNh3tFTvbno~6PcNXVtqch0SH2-DsqmXXZwSz3WZVljbVCLUqA__&Key-Pair-Id=KK4HN3OO4AT5R",
-      "rating": "R",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Science Fiction"
-      ],
-      "overview": "THE LIFE OF CHUCK is the tale of a seemingly unremarkable man called Charles Kranz (Tom Hiddleston). Told in reverse order, Chuck's life story unfolds over three chapters, reminding us that even th...",
-      "streaming": {
-        "hulu": {
-          "service": "hulu",
-          "serviceName": "Hulu",
-          "type": "subscription",
-          "link": "https://www.hulu.com/movie/the-life-of-chuck-aa6086a7-681c-47c3-8f3f-1461e60afffc",
-          "quality": "uhd"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0RHJNKCIHVBMCKBLWYROYYYIO1?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "3.99 USD"
-        },
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/the-life-of-chuck/umc.cmc.68ijj0xcn2bzwkt7tua8pqz5z?playableId=tvs.sbd.9001%3A1811679810",
-          "quality": "uhd",
-          "price": "4.99 USD"
-        }
-      },
-      "last_checked": "2026-12-24T13:03:10.530282+00:00",
-      "runtime": 110,
-      "release_date": "2025-06-13"
     },
     {
       "title": "The Fabelmans",
@@ -3571,36 +3523,6 @@
       "watched_seasons": 1
     },
     {
-      "title": "How to Get to Heaven from Belfast",
-      "year": 2026,
-      "type": "series",
-      "tmdb_id": "tv/233079",
-      "lists": [
-        "dad",
-        "mom"
-      ],
-      "priority": {},
-      "poster": "https://image.tmdb.org/t/p/w300/6lFI03QZgXwGZLKtzUw4L8ZnyBv.jpg",
-      "rating": "TV-MA",
-      "genres": [
-        "Comedy",
-        "Thriller"
-      ],
-      "overview": "Three lifelong galpals attempt to crack a mystery and hide an old secret in this Irish crime caper set to a soundtrack packed with '90s and '00s bangers.",
-      "streaming": {
-        "netflix": {
-          "service": "netflix",
-          "serviceName": "Netflix",
-          "type": "subscription",
-          "link": "https://www.netflix.com/title/81758849"
-        }
-      },
-      "last_checked": "2026-12-22T13:18:51.767064+00:00",
-      "season_count": 1,
-      "episode_count": 8,
-      "watched_seasons": 1
-    },
-    {
       "title": "Spider-Noir",
       "year": 2026,
       "type": "series",
@@ -3902,35 +3824,6 @@
       "watched_seasons": 2
     },
     {
-      "title": "Trying",
-      "year": 2020,
-      "type": "series",
-      "tmdb_id": "tv/98177",
-      "lists": [
-        "dad"
-      ],
-      "priority": {},
-      "poster": "https://image.tmdb.org/t/p/w300/3zsnWBpxBWpcvmFP7ueHM5sGC80.jpg",
-      "rating": "TV-14",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "overview": "All Nikki and Jason want is a baby -- the one thing they can't have -- so they decide to adopt; with their dysfunctional friends, screwball families and chaotic lives, the adoption panel may not ag...",
-      "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "subscription",
-          "link": "https://tv.apple.com/us/show/trying/umc.cmc.6muy4la7lj1omu5nci4bt2m66",
-          "quality": "uhd"
-        }
-      },
-      "last_checked": "2026-12-22T13:19:07.436798+00:00",
-      "season_count": 5,
-      "episode_count": 40
-    },
-    {
       "title": "Brothers",
       "year": 2026,
       "type": "series",
@@ -4121,6 +4014,60 @@
       "last_checked": "2026-12-28T15:20:16.962015+00:00",
       "runtime": 151,
       "release_date": "2023-10-13"
+    },
+    {
+      "title": "Small Prophets",
+      "year": 2026,
+      "type": "series",
+      "tmdb_id": "tv/312693",
+      "lists": [
+        "dad",
+        "mom"
+      ],
+      "priority": {},
+      "poster": "https://image.tmdb.org/t/p/w300/39pC4gr8GTD7dDcuoGLbbyZSyTk.jpg",
+      "rating": "TV-MA",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "overview": "The magical and the mundane unfold in a suburban shed as a lonely man stumbles into the supernatural; a recipe in an old journal promises Michael Sleep the answers he longs for.",
+      "streaming": {
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "subscription",
+          "link": "https://tv.apple.com/us/show/small-prophets/umc.cmc.6x0wb0zjilppb9tlwlva08izm",
+          "quality": "uhd"
+        }
+      },
+      "last_checked": "2026-12-28T17:12:00.752356+00:00",
+      "season_count": 1,
+      "episode_count": 6,
+      "watched_seasons": 1
+    },
+    {
+      "title": "The Legend of Zelda",
+      "year": 2027,
+      "type": "movie",
+      "tmdb_id": "movie/1177369",
+      "lists": [
+        "dad",
+        "family"
+      ],
+      "priority": {},
+      "poster": "https://image.tmdb.org/t/p/w300/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+      "rating": "",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+      "streaming": {},
+      "last_checked": "2026-12-28T17:12:01.567690+00:00",
+      "release_date": "2027-04-30"
     }
   ]
 }

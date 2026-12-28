@@ -57,20 +57,6 @@
     "rating": "PG-13"
   },
   {
-    "title": "The Life of Chuck",
-    "type": "movie",
-    "lists": [
-      "dad"
-    ],
-    "priority": {
-      "dad-movie": 10
-    },
-    "tmdb_id": "movie/842924",
-    "year": 2025,
-    "rating": "R",
-    "release_date": "2025-06-13"
-  },
-  {
     "title": "The Fabelmans",
     "type": "movie",
     "lists": [
@@ -1215,18 +1201,6 @@
     "rating": "TV-MA"
   },
   {
-    "title": "How to Get to Heaven from Belfast",
-    "type": "series",
-    "lists": [
-      "dad",
-      "mom"
-    ],
-    "tmdb_id": "tv/233079",
-    "year": 2026,
-    "watched_seasons": 1,
-    "rating": "TV-MA"
-  },
-  {
     "title": "Spider-Noir",
     "type": "series",
     "lists": [
@@ -1322,16 +1296,6 @@
     "rating": "TV-MA"
   },
   {
-    "title": "Trying",
-    "type": "series",
-    "lists": [
-      "dad"
-    ],
-    "tmdb_id": "tv/98177",
-    "year": 2020,
-    "rating": "TV-14"
-  },
-  {
     "title": "Brothers",
     "type": "series",
     "lists": [
@@ -1405,5 +1369,24 @@
     "year": 2023,
     "rating": "R",
     "release_date": "2023-10-13"
+  },
+  {
+    "title": "Small Prophets",
+    "type": "series",
+    "lists": [
+      "dad", "mom"
+    ],
+    "tmdb_id": "tv/312693",
+    "year": 2026,
+    "watched_seasons": 1
+  },
+  {
+    "title": "The Legend of Zelda",
+    "type": "movie",
+    "lists": [
+      "dad", "family"
+    ],
+    "tmdb_id": "movie/1177369",
+    "year": 2027
   }
 ]

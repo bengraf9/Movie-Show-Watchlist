@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T13:30:20.810234+00:00",
+  "last_updated": "2026-12-31T13:46:15.943007+00:00",
   "country": "us",
   "items": [
     {
@@ -69,7 +69,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-24T13:03:09.846213+00:00",
+      "last_checked": "2026-12-31T13:45:54.274179+00:00",
       "runtime": 97,
       "release_date": "2016-07-01"
     },
@@ -92,14 +92,6 @@
       ],
       "overview": "When a childless couple consisting of an ex-con and an ex-cop decide to help themselves to one of another family's quintupelets, their lives get more complicated than they anticipated.",
       "streaming": {
-        "apple": {
-          "service": "apple",
-          "serviceName": "Apple TV+",
-          "type": "rent",
-          "link": "https://tv.apple.com/us/movie/raising-arizona/umc.cmc.69uyz8qeolyklkb8y095ue9yj?playableId=tvs.sbd.9001%3A270425042",
-          "quality": "hd",
-          "price": "4.99 USD"
-        },
         "prime": {
           "service": "prime",
           "serviceName": "Prime Video",
@@ -107,9 +99,17 @@
           "link": "https://www.amazon.com/gp/video/detail/0LTUA14SORGQY8WUPE7DY4BHGN?ref_=atv_dp",
           "quality": "hd",
           "price": "4.99 USD"
+        },
+        "apple": {
+          "service": "apple",
+          "serviceName": "Apple TV+",
+          "type": "rent",
+          "link": "https://tv.apple.com/us/movie/raising-arizona/umc.cmc.69uyz8qeolyklkb8y095ue9yj?playableId=tvs.sbd.9001%3A270425042",
+          "quality": "hd",
+          "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-12-24T13:03:10.195016+00:00",
+      "last_checked": "2026-12-31T13:45:54.918726+00:00",
       "runtime": 94,
       "release_date": "1987-04-17"
     },
@@ -164,6 +164,14 @@
       ],
       "overview": "Inspired by Steven Spielberg’s own childhood, rediscover the magic of movies in The Fabelmans, a coming-of-age story about a young man uncovering a shattering family secret and the power of film an...",
       "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0R5M89EX4U1ZPCJKFMDYU4SFEF?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "3.99 USD"
+        },
         "netflix": {
           "service": "netflix",
           "serviceName": "Netflix",
@@ -177,17 +185,9 @@
           "link": "https://tv.apple.com/us/movie/the-fabelmans/umc.cmc.4lgvd75jcuqp79fuar3e9p9zh?playableId=tvs.sbd.9001%3A1655490626",
           "quality": "uhd",
           "price": "3.99 USD"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0R5M89EX4U1ZPCJKFMDYU4SFEF?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-24T13:03:10.872816+00:00",
+      "last_checked": "2026-12-31T13:45:55.573744+00:00",
       "runtime": 150,
       "release_date": "2022-11-23"
     },
@@ -252,7 +252,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-24T13:03:11.212769+00:00",
+      "last_checked": "2026-12-31T13:45:56.146512+00:00",
       "runtime": 91,
       "release_date": "1991-02-08"
     },
@@ -275,7 +275,7 @@
       ],
       "overview": "Political pundits mistake an illiterate gardener for a media genius and turn him into a national hero.",
       "streaming": {},
-      "last_checked": "2026-12-24T13:03:11.565068+00:00",
+      "last_checked": "2026-12-31T13:45:56.712934+00:00",
       "runtime": 124,
       "release_date": "1979-12-19"
     },
@@ -296,7 +296,7 @@
         "Action",
         "Adventure"
       ],
-      "overview": "Napoleon is a spectacle-filled action epic that details the checkered rise and fall of the iconic French Emperor Napoleon Bonaparte, played by Oscar®-winner Joaquin Phoenix (Best Actor, Joker, 2020).",
+      "overview": "Napoleon is a spectacle-filled action epic that details the checkered rise and fall of the iconic French Emperor Napoleon Bonaparte, played by Oscar®-winner Joaquin Phoenix (Best Actor, Joker, 2020...",
       "streaming": {
         "apple": {
           "service": "apple",
@@ -314,7 +314,7 @@
           "price": "7.99 USD"
         }
       },
-      "last_checked": "2026-12-24T13:03:11.916100+00:00",
+      "last_checked": "2026-12-31T13:45:57.379246+00:00",
       "runtime": 158,
       "release_date": "2023-11-22"
     },
@@ -353,7 +353,7 @@
           "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-12-24T13:03:12.255478+00:00",
+      "last_checked": "2026-12-31T13:45:58.018648+00:00",
       "runtime": 106,
       "release_date": "2024-03-08"
     },
@@ -376,6 +376,12 @@
       ],
       "overview": "Documentarian Marty DiBergi (Rob Reiner) follows estranged Spinal Tap bandmates David St. Hubbins, Nigel Tufnel, and Derek Smalls (Michael McKean, Christopher Guest, and Harry Shearer) as they sear...",
       "streaming": {
+        "hoopla": {
+          "service": "hoopla",
+          "serviceName": "Hoopla",
+          "type": "subscription",
+          "link": "https://www.hoopladigital.com/movie/20011087"
+        },
         "netflix": {
           "service": "netflix",
           "serviceName": "Netflix",
@@ -396,9 +402,15 @@
           "type": "free",
           "link": "https://app.roku.com/details/363fd9eb695a1b2757678bb95cb5a27c",
           "quality": "hd"
+        },
+        "kanopy": {
+          "service": "kanopy",
+          "serviceName": "Kanopy",
+          "type": "subscription",
+          "link": "https://www.kanopy.com/en/product/16475159"
         }
       },
-      "last_checked": "2026-12-24T13:03:12.597669+00:00",
+      "last_checked": "2026-12-31T13:45:58.672856+00:00",
       "runtime": 83,
       "release_date": "2025-09-12"
     },
@@ -436,9 +448,15 @@
           "link": "https://www.amazon.com/gp/video/detail/0Q7FZC1JL1C5VNIW2WV2Q82TQ4?ref_=atv_dp",
           "quality": "uhd",
           "price": "3.99 USD"
+        },
+        "hoopla": {
+          "service": "hoopla",
+          "serviceName": "Hoopla",
+          "type": "subscription",
+          "link": "https://www.hoopladigital.com/movie/16804868"
         }
       },
-      "last_checked": "2026-12-24T13:03:12.933897+00:00",
+      "last_checked": "2026-12-31T13:45:59.307937+00:00",
       "runtime": 129,
       "release_date": "1963-03-16"
     },
@@ -468,6 +486,20 @@
           "link": "https://app.roku.com/details/5db7e39d5faf59a6a84c4652880161a0",
           "quality": "hd"
         },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0RV4BHVKN4HY8PM9MNGAC0S7SB?ref_=atv_dp",
+          "quality": "hd",
+          "price": "3.99 USD"
+        },
+        "kanopy": {
+          "service": "kanopy",
+          "serviceName": "Kanopy",
+          "type": "subscription",
+          "link": "https://www.kanopy.com/en/product/16110558"
+        },
         "tubi": {
           "service": "tubi",
           "serviceName": "Tubi",
@@ -476,7 +508,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-24T13:03:13.274280+00:00",
+      "last_checked": "2026-12-31T13:45:59.874057+00:00",
       "runtime": 107,
       "release_date": "1982-01-01"
     },
@@ -499,14 +531,6 @@
       ],
       "overview": "When 93-year-old Thelma Post gets duped by a phone scammer pretending to be her grandson, she sets out on a treacherous quest across the city to reclaim what was taken from her. Based on a real-lif...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0SW6K30U5JU4SVI9MOO2RQ60CO?ref_=atv_dp",
-          "quality": "sd",
-          "price": "2.99 USD"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -521,9 +545,29 @@
           "type": "subscription",
           "link": "https://www.hulu.com/movie/thelma-661af2e5-a722-4a5d-a06f-9797f3aa398a",
           "quality": "hd"
+        },
+        "hoopla": {
+          "service": "hoopla",
+          "serviceName": "Hoopla",
+          "type": "subscription",
+          "link": "https://www.hoopladigital.com/movie/17332616"
+        },
+        "kanopy": {
+          "service": "kanopy",
+          "serviceName": "Kanopy",
+          "type": "subscription",
+          "link": "https://www.kanopy.com/en/product/15480337"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0SW6K30U5JU4SVI9MOO2RQ60CO?ref_=atv_dp",
+          "quality": "sd",
+          "price": "2.99 USD"
         }
       },
-      "last_checked": "2026-12-24T13:03:13.616666+00:00",
+      "last_checked": "2026-12-31T13:46:00.514694+00:00",
       "runtime": 98,
       "release_date": "2024-06-21"
     },
@@ -611,7 +655,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-24T13:03:13.960052+00:00",
+      "last_checked": "2026-12-31T13:46:01.153486+00:00",
       "runtime": 114,
       "release_date": "2013-12-25"
     },
@@ -743,7 +787,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-24T13:03:14.725514+00:00",
+      "last_checked": "2026-12-31T13:46:02.847921+00:00",
       "season_count": 2,
       "episode_count": 24,
       "watched_seasons": 1
@@ -806,7 +850,7 @@
           "link": "https://www.netflix.com/title/81122572"
         }
       },
-      "last_checked": "2026-12-24T13:03:15.624196+00:00",
+      "last_checked": "2026-12-31T13:46:04.288706+00:00",
       "season_count": 1,
       "episode_count": 3,
       "watched_seasons": 1
@@ -876,7 +920,7 @@
           "link": "https://www.netflix.com/title/81677257"
         }
       },
-      "last_checked": "2026-12-24T13:03:16.710051+00:00",
+      "last_checked": "2026-12-31T13:46:06.249265+00:00",
       "season_count": 2,
       "episode_count": 16,
       "watched_seasons": 2
@@ -932,14 +976,14 @@
         "Adventure",
         "Science Fiction"
       ],
-      "overview": "The series will follow Captain Pike, Science Officer Spock and Number One in the decade before Captain Kirk boarded the U.S.S. Enterprise, as they explore new worlds around the galaxy.",
+      "overview": "STAR TREK: STRANGE NEW WORLDS is based on the years Captain Christopher Pike manned the helm of the U.S.S. Enterprise. The series will follow Captain Pike, Officer Spock and Number One in the years...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0LU58CSZ179GDNU0Y30KQY3AI5",
-          "quality": "uhd"
+        "paramount": {
+          "service": "paramount",
+          "serviceName": "Paramount+",
+          "type": "subscription",
+          "link": "https://www.paramountplus.com/shows/star-trek-strange-new-worlds/",
+          "quality": "hd"
         },
         "apple": {
           "service": "apple",
@@ -948,15 +992,15 @@
           "link": "https://tv.apple.com/us/show/star-trek-strange-new-worlds/umc.cmc.1o10sclnk0t945h2mtuolocip",
           "quality": "hd"
         },
-        "paramount": {
-          "service": "paramount",
-          "serviceName": "Paramount+",
-          "type": "subscription",
-          "link": "https://www.paramountplus.com/shows/star-trek-strange-new-worlds/",
-          "quality": "hd"
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0LU58CSZ179GDNU0Y30KQY3AI5",
+          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-24T13:03:17.662107+00:00",
+      "last_checked": "2026-12-31T13:46:07.879129+00:00",
       "season_count": 4,
       "episode_count": 40
     },
@@ -978,7 +1022,7 @@
         "Adventure",
         "Drama"
       ],
-      "overview": "Retired admiral Jean-Luc Picard — still deeply affected by the loss of Lieutenant Commander Data and the destruction of Romulus — steps into the next chapter of his life.",
+      "overview": "Retired admiral Jean-Luc Picard steps into the next chapter of his life.",
       "streaming": {
         "paramount": {
           "service": "paramount",
@@ -1002,7 +1046,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-24T13:03:18.606402+00:00",
+      "last_checked": "2026-12-31T13:46:09.504814+00:00",
       "season_count": 3,
       "episode_count": 30
     },
@@ -1110,14 +1154,7 @@
           "service": "prime",
           "serviceName": "Prime Video",
           "type": "subscription",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.becfe3bb-aa35-4994-86b4-dbe233da0e7a"
-        },
-        "roku": {
-          "service": "roku",
-          "serviceName": "Roku",
-          "type": "free",
-          "link": "https://app.roku.com/details/61c636a6f9c959adbdcc0053c6e18597",
-          "quality": "hd"
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3a1daea1-007a-4ab5-bc86-a88a97395e42"
         },
         "tubi": {
           "service": "tubi",
@@ -1125,9 +1162,16 @@
           "type": "free",
           "link": "https://tubitv.com/series/300017904/american-gods",
           "quality": "hd"
+        },
+        "roku": {
+          "service": "roku",
+          "serviceName": "Roku",
+          "type": "free",
+          "link": "https://app.roku.com/details/61c636a6f9c959adbdcc0053c6e18597",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-24T13:03:19.700077+00:00",
+      "last_checked": "2026-12-31T13:46:11.409588+00:00",
       "season_count": 3,
       "episode_count": 26
     },
@@ -1149,19 +1193,19 @@
       ],
       "overview": "A documentary crew follow a historic Midwestern newspaper and the publisher trying to revive it.",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0U41UH674GU5A94PSQ75PF9M9M",
-          "quality": "hd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/the-paper/umc.cmc.1maccnluzq1eucu5xvwr345hp",
           "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0U41UH674GU5A94PSQ75PF9M9M",
+          "quality": "sd"
         },
         "peacock": {
           "service": "peacock",
@@ -1171,7 +1215,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-24T13:03:20.865838+00:00",
+      "last_checked": "2026-12-31T13:46:13.572455+00:00",
       "season_count": 2,
       "episode_count": 20
     },
@@ -1207,22 +1251,22 @@
           "link": "https://www.hulu.com/series/community-200c56d4-124c-41a1-b7d2-688f86f432bf",
           "quality": "hd"
         },
-        "peacock": {
-          "service": "peacock",
-          "serviceName": "Peacock",
-          "type": "subscription",
-          "link": "https://www.peacocktv.com/watch/asset/tv/community/8700597605358573112",
-          "quality": "uhd"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/community/umc.cmc.4nernxq22u93vwrjpt6kfk3m5",
           "quality": "hd"
+        },
+        "peacock": {
+          "service": "peacock",
+          "serviceName": "Peacock",
+          "type": "subscription",
+          "link": "https://www.peacocktv.com/watch/asset/tv/community/8700597605358573112",
+          "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-24T13:03:21.793117+00:00",
+      "last_checked": "2026-12-31T13:46:15.687069+00:00",
       "season_count": 6,
       "episode_count": 110
     },
@@ -3850,27 +3894,6 @@
       "last_checked": "2026-12-25T12:55:38.507172+00:00",
       "season_count": 1,
       "episode_count": 8
-    },
-    {
-      "title": "The Debut",
-      "year": 2026,
-      "type": "movie",
-      "tmdb_id": "movie/1391239",
-      "lists": [
-        "dad"
-      ],
-      "priority": {},
-      "poster": "https://image.tmdb.org/t/p/w300/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-      "rating": "R",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic int...",
-      "streaming": {},
-      "last_checked": "2026-12-29T14:23:09.020608+00:00",
-      "release_date": "2026-10-07",
-      "runtime": 105
     },
     {
       "title": "Norm: The Tale of Norm Macdonald",

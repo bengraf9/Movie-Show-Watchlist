@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T13:46:15.943007+00:00",
+  "last_updated": "2027-01-01T14:20:12.407897+00:00",
   "country": "us",
   "items": [
     {
@@ -3184,7 +3184,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-25T12:55:33.143832+00:00",
+      "last_checked": "2027-01-01T14:20:09.021808+00:00",
       "runtime": 107,
       "release_date": "2021-03-05"
     },
@@ -3222,7 +3222,7 @@
           "price": "4.99 USD"
         }
       },
-      "last_checked": "2026-12-25T12:55:33.981287+00:00",
+      "last_checked": "2027-01-01T14:20:09.416246+00:00",
       "runtime": 104,
       "release_date": "2019-05-10"
     },
@@ -3252,6 +3252,12 @@
           "quality": "hd",
           "price": "3.99 USD"
         },
+        "hoopla": {
+          "service": "hoopla",
+          "serviceName": "Hoopla",
+          "type": "subscription",
+          "link": "https://www.hoopladigital.com/movie/15742192"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
@@ -3259,9 +3265,15 @@
           "link": "https://tv.apple.com/us/movie/spy-kids/umc.cmc.446wylnibtaa32i84yoip4rl1?playableId=tvs.sbd.9001%3A1520498443",
           "quality": "hd",
           "price": "3.99 USD"
+        },
+        "paramount": {
+          "service": "paramount",
+          "serviceName": "Paramount+",
+          "type": "subscription",
+          "link": "https://app.roku.com/details/071ecc591fe65f39adb008f1f7af6793"
         }
       },
-      "last_checked": "2026-12-25T12:55:34.783558+00:00",
+      "last_checked": "2027-01-01T14:20:09.771825+00:00",
       "runtime": 88,
       "release_date": "2001-03-18"
     },
@@ -3298,6 +3310,12 @@
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b3c4f292-015a-4bf8-a94f-5c21bb40c729",
           "quality": "uhd"
         },
+        "hoopla": {
+          "service": "hoopla",
+          "serviceName": "Hoopla",
+          "type": "subscription",
+          "link": "https://www.hoopladigital.com/movie/20340599"
+        },
         "peacock": {
           "service": "peacock",
           "serviceName": "Peacock",
@@ -3306,7 +3324,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-25T12:55:35.630394+00:00",
+      "last_checked": "2027-01-01T14:20:10.139001+00:00",
       "runtime": 87,
       "release_date": "2019-05-03"
     },
@@ -3326,19 +3344,19 @@
       ],
       "overview": "Trying to leave their troubled lives behind, twin brothers (Jordan) return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back. “You keep da...",
       "streaming": {
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "rent",
+          "link": "https://www.amazon.com/gp/video/detail/0J21M9AM4CY8XJ74W902BIHZYM?ref_=atv_dp",
+          "quality": "uhd",
+          "price": "5.99 USD"
+        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "rent",
           "link": "https://tv.apple.com/us/movie/sinners/umc.cmc.tl0hc0j1vx7nrrz89gxzxsx9?playableId=tvs.sbd.9001%3A1803920888",
-          "quality": "uhd",
-          "price": "5.99 USD"
-        },
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "rent",
-          "link": "https://www.amazon.com/gp/video/detail/0I8SPQAADN2R3KUF4YGL5XSDA5?ref_=atv_dp",
           "quality": "uhd",
           "price": "5.99 USD"
         },
@@ -3350,7 +3368,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-25T12:55:36.426887+00:00",
+      "last_checked": "2027-01-01T14:20:10.501633+00:00",
       "runtime": 137,
       "release_date": "2025-04-18"
     },
@@ -3891,7 +3909,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-25T12:55:38.507172+00:00",
+      "last_checked": "2027-01-01T14:20:11.373114+00:00",
       "season_count": 1,
       "episode_count": 8
     },
@@ -3918,7 +3936,7 @@
           "link": "https://www.netflix.com/title/81611105"
         }
       },
-      "last_checked": "2026-12-25T12:55:39.524297+00:00",
+      "last_checked": "2027-01-01T14:20:12.232706+00:00",
       "runtime": 126,
       "release_date": "2026-10-16"
     },

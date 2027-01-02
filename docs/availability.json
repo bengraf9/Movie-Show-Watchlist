@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T14:20:12.407897+00:00",
+  "last_updated": "2027-01-02T12:53:41.853469+00:00",
   "country": "us",
   "items": [
     {
@@ -22,7 +22,7 @@
       ],
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "streaming": {},
-      "last_checked": "2026-12-26T12:15:23.640052+00:00",
+      "last_checked": "2027-01-02T12:53:21.442318+00:00",
       "runtime": 166,
       "release_date": "2026-12-18"
     },
@@ -125,24 +125,15 @@
       "priority": {
         "dad-movie": 9
       },
-      "poster": "https://image.tmdb.org/t/p/w300/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster": "https://cdn.movieofthenight.com/show/24600903/poster/vertical/en/240.jpg?Expires=1845648876&Signature=esePU7hzrliGVTqVAd7ve726DbiJmCSZSvqNJKAJ-cwa7YG3fjBF23-l~u0G8izdm2HuQR9uMWGsbTGBAWUKizMVxNICO0nR4HwcNA~RBCKuE9E59uziPgX8tk5zn5vXTZYJbGjdISI513sv7kcmUIbYV9ptKWhmXp8JnNshHqqYYfd3IIhEus6jgDSJ7BKwJrWIczSayI5NM5cvY2J8CyPESWQ7OlYKCg6EjWsEmpf3Y8eBds0kO7zs3sbX6zG9RQGUCwsbNLM6tRAFC-sGRfW~pEXS2mNUn1P8BEqVkiwZcVN47lNsBXL1OLmDPrytSAfPB0Wak973WQ7mIAa-Pg__&Key-Pair-Id=KK4HN3OO4AT5R",
       "rating": "PG-13",
       "genres": [
         "Action",
         "Adventure"
       ],
-      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge,...",
-      "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "buy",
-          "link": "https://www.amazon.com/gp/video/detail/0G1VIGGK1D754CSC91KCEZWLJE?ref_=atv_dp",
-          "quality": "uhd",
-          "price": "29.99 USD"
-        }
-      },
-      "last_checked": "2026-12-26T12:15:24.499948+00:00",
+      "overview": "Now a ruthless Emperor, Paul Atreides must face the consequences of his reign as old allies return, new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse, ...",
+      "streaming": {},
+      "last_checked": "2027-01-02T12:53:22.268090+00:00",
       "runtime": 155,
       "release_date": "20-12-18"
     },
@@ -220,8 +211,8 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-26T12:15:25.388074+00:00",
-      "runtime": 103,
+      "last_checked": "2027-01-02T12:53:22.794818+00:00",
+      "runtime": 107,
       "release_date": "1992-09-25"
     },
     {
@@ -607,7 +598,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-26T12:15:26.024719+00:00",
+      "last_checked": "2027-01-02T12:53:23.251673+00:00",
       "runtime": 143,
       "release_date": "20-06-05"
     },
@@ -688,7 +679,7 @@
           "price": "3.99 USD"
         }
       },
-      "last_checked": "2026-12-26T12:15:26.671434+00:00",
+      "last_checked": "2027-01-02T12:53:23.722147+00:00",
       "runtime": 101,
       "release_date": "1985-08-07"
     },
@@ -721,7 +712,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-26T12:15:28.008494+00:00",
+      "last_checked": "2027-01-02T12:53:24.757191+00:00",
       "season_count": 2,
       "episode_count": 19,
       "watched_seasons": 2
@@ -754,7 +745,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-26T12:15:29.565295+00:00",
+      "last_checked": "2027-01-02T12:53:26.128438+00:00",
       "season_count": 6,
       "episode_count": 60,
       "watched_seasons": 5
@@ -874,21 +865,22 @@
       ],
       "overview": "The Pizazz company is putting on a brand-new musical, The Trojan Horse. Directed by the legendary Adrian Templeton, the show will have it all--dancing soldiers, special effects, amazing vocals and ...",
       "streaming": {
-        "prime": {
-          "service": "prime",
-          "serviceName": "Prime Video",
-          "type": "subscription",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.57432f9a-fa80-4b5b-a293-b37e8a6731ae"
-        },
         "apple": {
           "service": "apple",
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/happiness/umc.cmc.427uoo2a4g6bbfnjjjk1xygg8",
           "quality": "hd"
+        },
+        "prime": {
+          "service": "prime",
+          "serviceName": "Prime Video",
+          "type": "buy",
+          "link": "https://www.amazon.com/gp/video/detail/0KBL9PT1K75QJ6K04G82FMRKBY",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-26T12:15:31.430887+00:00",
+      "last_checked": "2027-01-02T12:53:27.536553+00:00",
       "season_count": 2,
       "episode_count": 12,
       "watched_seasons": 1
@@ -1079,7 +1071,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-26T12:15:33.465470+00:00",
+      "last_checked": "2027-01-02T12:53:29.954383+00:00",
       "season_count": 1,
       "episode_count": 10,
       "watched_seasons": 1
@@ -1116,10 +1108,10 @@
           "serviceName": "Apple TV+",
           "type": "buy",
           "link": "https://tv.apple.com/us/show/the-expanse/umc.cmc.1ixz96nx5fk3uz3huu99vqpbs",
-          "quality": "sd"
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-26T12:15:34.986374+00:00",
+      "last_checked": "2027-01-02T12:53:31.393906+00:00",
       "season_count": 6,
       "episode_count": 62
     },
@@ -1293,9 +1285,16 @@
           "serviceName": "HBO Max",
           "type": "subscription",
           "link": "https://play.hbomax.com/mini-series/c967b1a4-d0e2-491e-967e-ae09f88fef62"
+        },
+        "kanopy": {
+          "service": "kanopy",
+          "serviceName": "Kanopy",
+          "type": "subscription",
+          "link": "https://www.kanopy.com/en/product/16467511",
+          "quality": "hd"
         }
       },
-      "last_checked": "2026-12-26T12:15:36.544467+00:00",
+      "last_checked": "2027-01-02T12:53:32.621665+00:00",
       "season_count": 1,
       "episode_count": 2
     },
@@ -1326,7 +1325,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-26T12:15:38.060305+00:00",
+      "last_checked": "2027-01-02T12:53:33.962595+00:00",
       "season_count": 6,
       "episode_count": 36
     },
@@ -1358,7 +1357,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-26T12:15:39.711004+00:00",
+      "last_checked": "2027-01-02T12:53:35.321466+00:00",
       "season_count": 3,
       "episode_count": 24,
       "watched_seasons": 2
@@ -1398,7 +1397,7 @@
           "quality": "hd"
         }
       },
-      "last_checked": "2026-12-26T12:15:41.470912+00:00",
+      "last_checked": "2027-01-02T12:53:36.626143+00:00",
       "season_count": 1,
       "episode_count": 7
     },
@@ -1430,7 +1429,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-26T12:15:42.884780+00:00",
+      "last_checked": "2027-01-02T12:53:37.866642+00:00",
       "season_count": 1,
       "episode_count": 6
     },
@@ -2402,7 +2401,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-26T12:15:43.695928+00:00",
+      "last_checked": "2027-01-02T12:53:38.595930+00:00",
       "runtime": 89,
       "release_date": "2020-03-14"
     },
@@ -2430,7 +2429,7 @@
           "quality": "uhd"
         }
       },
-      "last_checked": "2026-12-26T12:15:44.338397+00:00",
+      "last_checked": "2027-01-02T12:53:39.107217+00:00",
       "runtime": 38,
       "release_date": "2022-04-14"
     },
@@ -2458,7 +2457,7 @@
           "link": "https://www.netflix.com/title/81128389"
         }
       },
-      "last_checked": "2026-12-26T12:15:45.520388+00:00",
+      "last_checked": "2027-01-02T12:53:40.118756+00:00",
       "season_count": 1,
       "episode_count": 10
     },
@@ -2479,7 +2478,7 @@
       ],
       "overview": "It's the land we love and the land we think we know. We see America's breathtaking landscapes and wildlife as timeless, but the truth is very different. Its unique geography drives the forces of na...",
       "streaming": {},
-      "last_checked": "2026-12-26T12:15:47.375835+00:00",
+      "last_checked": "2027-01-02T12:53:41.637858+00:00",
       "season_count": 1,
       "episode_count": 6
     },
